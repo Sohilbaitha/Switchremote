@@ -128,7 +128,7 @@
  },
  {
   "company": "micro1",
-  "jobs": 8,
+  "jobs": 6,
   "example": "Hospitality Worker (Toast POS User)",
   "link": "https://himalayas.app/companies/micro1/jobs/hospitality-worker-toast-pos-user-6179024574?utm_source=api",
   "source": "Himalayas"
@@ -141,10 +141,24 @@
   "source": "Himalayas"
  },
  {
-  "company": "Owens & Minor",
+  "company": "QuantumLoopAI",
   "jobs": 1,
-  "example": "Junior SOC Analyst-1",
-  "link": "https://himalayas.app/companies/owensminor/jobs/junior-soc-analyst-1?utm_source=api",
+  "example": "Junior Admin Operations Associate - India Remote",
+  "link": "https://himalayas.app/companies/quantumloopai/jobs/junior-admin-operations-associate-india-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Rise Data Labs",
+  "jobs": 1,
+  "example": "Entry-Level Remote Job - Generative AI Content Reviewer",
+  "link": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "RISENLEAD Coaching Academy",
+  "jobs": 1,
+  "example": "Sales Representative – Course Sales (Remote | Commission-Based)",
+  "link": "https://himalayas.app/companies/risenlead-coaching-academy/jobs/sales-representative-course-sales-remote-commission-based?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -201,6 +215,13 @@
   "jobs": 1,
   "example": "Chat Support Specialist — Digital Media Brands",
   "link": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "YiYiEnglish",
+  "jobs": 1,
+  "example": "Teach English Online - Join YiYi Today!",
+  "link": "https://himalayas.app/companies/yiyienglish/jobs/teach-english-online-join-yiyi-today?utm_source=api",
   "source": "Himalayas"
  },
  {
