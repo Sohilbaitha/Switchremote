@@ -1,5 +1,12 @@
 [
  {
+  "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+  "jobs": 1,
+  "example": "FSP Clinical Trial Coordinator",
+  "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/fsp-clinical-trial-coordinator-2605042368?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Axipro",
   "jobs": 1,
   "example": "Junior SEO Specialist",
@@ -11,6 +18,13 @@
   "jobs": 1,
   "example": "Junior Full-Stack Developer (AI & API Integration)",
   "link": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/junior-full-stack-developer-ai-api-integration?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "ClanX",
+  "jobs": 1,
+  "example": "Social Media Intern (Instagram) - Remote",
+  "link": "https://himalayas.app/companies/clanx/jobs/social-media-intern-instagram-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -88,13 +102,6 @@
   "jobs": 1,
   "example": "Junior AI Engineer",
   "link": "https://himalayas.app/companies/hyre/jobs/junior-ai-engineer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Innovate Now",
-  "jobs": 1,
-  "example": "Junior Solution Consultant ( CRM,ERP & AI)",
-  "link": "https://himalayas.app/companies/innovate-now/jobs/junior-solution-consultant-crm-erp-ai?utm_source=api",
   "source": "Himalayas"
  },
  {
