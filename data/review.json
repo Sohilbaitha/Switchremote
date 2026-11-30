@@ -1,7 +1,7 @@
 [
  {
   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "jobs": 1,
+  "jobs": 2,
   "example": "FSP Clinical Trial Coordinator",
   "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/fsp-clinical-trial-coordinator-2605042368?utm_source=api",
   "source": "Himalayas"
@@ -22,9 +22,9 @@
  },
  {
   "company": "ClanX",
-  "jobs": 1,
-  "example": "Social Media Intern (Instagram) - Remote",
-  "link": "https://himalayas.app/companies/clanx/jobs/social-media-intern-instagram-remote?utm_source=api",
+  "jobs": 2,
+  "example": "Technical Recruiter Intern - Remote",
+  "link": "https://himalayas.app/companies/clanx/jobs/technical-recruiter-intern-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -105,6 +105,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Innovate Now",
+  "jobs": 1,
+  "example": "Junior Solution Consultant ( CRM,ERP & AI)",
+  "link": "https://himalayas.app/companies/innovate-now/jobs/junior-solution-consultant-crm-erp-ai?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "KAMI Workforce",
   "jobs": 1,
   "example": "Sales Development Representative Full-Time On-target earnings PHP130,000+/month",
@@ -121,7 +128,7 @@
  },
  {
   "company": "micro1",
-  "jobs": 7,
+  "jobs": 8,
   "example": "Hospitality Worker (Toast POS User)",
   "link": "https://himalayas.app/companies/micro1/jobs/hospitality-worker-toast-pos-user-6179024574?utm_source=api",
   "source": "Himalayas"
@@ -163,9 +170,9 @@
  },
  {
   "company": "SummitNext Technologies Sdn Bhd",
-  "jobs": 1,
-  "example": "Operation Intern | Indonesia | Remote",
-  "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-indonesia-remote?utm_source=api",
+  "jobs": 2,
+  "example": "Operation Intern | Vietnam | Remote",
+  "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-vietnam-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
