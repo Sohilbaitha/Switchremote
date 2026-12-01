@@ -14,20 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Berry Virtual | MedVirtual | AI Virtual",
-  "jobs": 1,
-  "example": "Junior Full-Stack Developer (AI & API Integration)",
-  "link": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/junior-full-stack-developer-ai-api-integration?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Broadcom",
-  "jobs": 1,
-  "example": "MFG OPS SUPPORT 1",
-  "link": "https://himalayas.app/companies/broadcom/jobs/mfg-ops-support-1-8078736118?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "ClanX",
   "jobs": 2,
   "example": "Technical Recruiter Intern - Remote",
@@ -39,13 +25,6 @@
   "jobs": 2,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/clera/jobs/sales-development-representative?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Corporate Web Solutions",
-  "jobs": 1,
-  "example": "Data Science Intern",
-  "link": "https://himalayas.app/companies/corporate-web-solutions/jobs/data-science-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -81,6 +60,13 @@
   "jobs": 1,
   "example": "Entrepreneur in Residence Intern - Ops Focus",
   "link": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "GAMURS Group",
+  "jobs": 1,
+  "example": "Junior Editorial Writer (FTC - PTC) - Weekend Focused",
+  "link": "https://himalayas.app/companies/gamurs-group/jobs/junior-editorial-writer-ftc-ptc-weekend-focused?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -135,9 +121,9 @@
  },
  {
   "company": "micro1",
-  "jobs": 6,
-  "example": "Hospitality Worker (Toast POS User)",
-  "link": "https://himalayas.app/companies/micro1/jobs/hospitality-worker-toast-pos-user-6179024574?utm_source=api",
+  "jobs": 4,
+  "example": "Junior Transactional Attorney",
+  "link": "https://himalayas.app/companies/micro1/jobs/junior-transactional-attorney-4398269174?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -152,20 +138,6 @@
   "jobs": 1,
   "example": "Sales Representative – Course Sales (Remote | Commission-Based)",
   "link": "https://himalayas.app/companies/risenlead-coaching-academy/jobs/sales-representative-course-sales-remote-commission-based?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "RustLabs",
-  "jobs": 1,
-  "example": "Native Speakers for AI Audio Conversations (DE, KO, RU, IT, JA)",
-  "link": "https://himalayas.app/companies/rustlabs/jobs/native-speakers-for-ai-audio-conversations-de-ko-ru-it-ja?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Salve.Inno Consulting",
-  "jobs": 1,
-  "example": "Junior Performance Marketing Specialist (Paid Acquisition & Growth)",
-  "link": "https://himalayas.app/companies/salve-inno-consulting/jobs/junior-performance-marketing-specialist-paid-acquisition-growth-7640827553?utm_source=api",
   "source": "Himalayas"
  },
  {
