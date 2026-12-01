@@ -7,6 +7,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "20four7VA",
+  "jobs": 2,
+  "example": "P-CPT-0025 Real Estate VA - For Pooling Purposes",
+  "link": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0025-real-estate-va-for-pooling-purposes?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "ClanX",
   "jobs": 2,
   "example": "Technical Recruiter Intern - Remote",
@@ -25,20 +32,6 @@
   "jobs": 1,
   "example": "KYC Officer (remote, Vietnam)",
   "link": "https://himalayas.app/companies/cybertexex/jobs/kyc-officer-remote-vietnam?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Cypress Global Services, Inc",
-  "jobs": 1,
-  "example": "Customer Support Rep (CSR) US Night shift - Work from home",
-  "link": "https://himalayas.app/companies/cypress-global-services-inc/jobs/customer-support-rep-csr-us-night-shift-work-from-home?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Enterprise Management Solutions, Inc.",
-  "jobs": 1,
-  "example": "Claims Processor",
-  "link": "https://himalayas.app/companies/enterprise-management-solutions-inc/jobs/claims-processor?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -107,7 +100,7 @@
  },
  {
   "company": "micro1",
-  "jobs": 4,
+  "jobs": 3,
   "example": "Junior Transactional Attorney",
   "link": "https://himalayas.app/companies/micro1/jobs/junior-transactional-attorney-4398269174?utm_source=api",
   "source": "Himalayas"
@@ -127,13 +120,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Smart Apartment Data",
-  "jobs": 1,
-  "example": "Virtual Call Center Agent (Outbound Market Research) - REMOTE PHILIPPINES",
-  "link": "https://himalayas.app/companies/smart-apartment-data/jobs/virtual-call-center-agent-outbound-market-research-remote-philippines-6781570831?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "SummitNext Technologies Sdn Bhd",
   "jobs": 2,
   "example": "Operation Intern | Vietnam | Remote",
@@ -142,9 +128,9 @@
  },
  {
   "company": "TELUS International AI Inc",
-  "jobs": 16,
-  "example": "SELFIES- Japan",
-  "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-japan?utm_source=api",
+  "jobs": 19,
+  "example": "Personalized Internet Assessor - English speakers in India",
+  "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -163,9 +149,9 @@
  },
  {
   "company": "YiYiEnglish",
-  "jobs": 1,
-  "example": "Teach English Online - Join YiYi Today!",
-  "link": "https://himalayas.app/companies/yiyienglish/jobs/teach-english-online-join-yiyi-today?utm_source=api",
+  "jobs": 2,
+  "example": "Join YiYi Today! Teach English Online with YiYiOnline",
+  "link": "https://himalayas.app/companies/yiyienglish/jobs/join-yiyi-today-teach-english-online-with-yiyionline?utm_source=api",
   "source": "Himalayas"
  }
 ]
