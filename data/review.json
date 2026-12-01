@@ -21,6 +21,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Broadcom",
+  "jobs": 1,
+  "example": "MFG OPS SUPPORT 1",
+  "link": "https://himalayas.app/companies/broadcom/jobs/mfg-ops-support-1-8078736118?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "ClanX",
   "jobs": 2,
   "example": "Technical Recruiter Intern - Remote",
@@ -36,7 +43,7 @@
  },
  {
   "company": "Corporate Web Solutions",
-  "jobs": 4,
+  "jobs": 1,
   "example": "Data Science Intern",
   "link": "https://himalayas.app/companies/corporate-web-solutions/jobs/data-science-intern?utm_source=api",
   "source": "Himalayas"
@@ -74,13 +81,6 @@
   "jobs": 1,
   "example": "Entrepreneur in Residence Intern - Ops Focus",
   "link": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Foxelli Group",
-  "jobs": 1,
-  "example": "Customer Support & Sales Agent | E-commerce | Remote",
-  "link": "https://himalayas.app/companies/foxelli-group/jobs/customer-support-sales-agent-e-commerce-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -127,24 +127,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Loopring",
+  "jobs": 1,
+  "example": "Social Media/Marketing Intern (paid)",
+  "link": "https://himalayas.app/companies/loopring/jobs/social-media-marketing-intern-paid?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "micro1",
   "jobs": 6,
   "example": "Hospitality Worker (Toast POS User)",
   "link": "https://himalayas.app/companies/micro1/jobs/hospitality-worker-toast-pos-user-6179024574?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Mindrift",
-  "jobs": 2,
-  "example": "Earn $70 Recording Videos at Home for AI",
-  "link": "https://himalayas.app/companies/mindrift/jobs/earn-70-recording-videos-at-home-for-ai-8045880984?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "QuantumLoopAI",
-  "jobs": 1,
-  "example": "Junior Admin Operations Associate - India Remote",
-  "link": "https://himalayas.app/companies/quantumloopai/jobs/junior-admin-operations-associate-india-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -190,13 +183,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "SupportNinja",
-  "jobs": 1,
-  "example": "Wholesale Support Specialist",
-  "link": "https://himalayas.app/companies/supportninja/jobs/wholesale-support-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "TELUS International AI Inc",
   "jobs": 16,
   "example": "SELFIES- Japan",
@@ -215,6 +201,13 @@
   "jobs": 1,
   "example": "Chat Support Specialist — Digital Media Brands",
   "link": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Welocalize",
+  "jobs": 1,
+  "example": "Punjabi Music Content Specialist (India)",
+  "link": "https://himalayas.app/companies/welocalize/jobs/punjabi-music-content-specialist-india?utm_source=api",
   "source": "Himalayas"
  },
  {
