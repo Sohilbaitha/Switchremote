@@ -7,13 +7,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Axipro",
-  "jobs": 1,
-  "example": "Junior SEO Specialist",
-  "link": "https://himalayas.app/companies/axipro/jobs/junior-seo-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "ClanX",
   "jobs": 2,
   "example": "Technical Recruiter Intern - Remote",
@@ -22,16 +15,9 @@
  },
  {
   "company": "Clera",
-  "jobs": 2,
-  "example": "Sales Development Representative",
-  "link": "https://himalayas.app/companies/clera/jobs/sales-development-representative?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "CoverGo",
   "jobs": 1,
-  "example": "Human Resources Intern (Immediate Hire) - Fully Remote",
-  "link": "https://himalayas.app/companies/covergo/jobs/human-resources-intern-immediate-hire-fully-remote-2857868829?utm_source=api",
+  "example": "Sales Development Associate",
+  "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-9464129786?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -70,6 +56,14 @@
   "source": "Himalayas"
  },
  {
+  "company": "Growthub Agency",
+  "jobs": 1,
+  "example": "Junior Creative Strategist",
+  "link": "https://himalayas.app/companies/growthub-agency/jobs/junior-creative-strategist?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
   "company": "Gusti Leder GmbH",
   "jobs": 1,
   "example": "HR Assistant | Remote",
@@ -91,21 +85,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Innovate Now",
-  "jobs": 1,
-  "example": "Junior Solution Consultant ( CRM,ERP & AI)",
-  "link": "https://himalayas.app/companies/innovate-now/jobs/junior-solution-consultant-crm-erp-ai?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "KAMI Workforce",
-  "jobs": 1,
-  "example": "Sales Development Representative Full-Time On-target earnings PHP130,000+/month",
-  "link": "https://himalayas.app/companies/kami-workforce/jobs/sales-development-representative-full-time-on-target-earnings-php130-000-month?utm_source=api",
-  "source": "Himalayas",
-  "note": "name looks like a staffing or outsourcing agency"
- },
- {
   "company": "Keepgo",
   "jobs": 1,
   "example": "Technical Customer Support (SaaS only)",
@@ -117,6 +96,13 @@
   "jobs": 1,
   "example": "Social Media/Marketing Intern (paid)",
   "link": "https://himalayas.app/companies/loopring/jobs/social-media-marketing-intern-paid?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Mercor",
+  "jobs": 1,
+  "example": "Bilingual Hindi Writer - Evaluator",
+  "link": "https://himalayas.app/companies/mercor/jobs/bilingual-hindi-writer-evaluator?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -162,13 +148,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Together Light Inc",
-  "jobs": 1,
-  "example": "Influencer Marketing Coordinator (Creator Operations & Ad Review)",
-  "link": "https://himalayas.app/companies/together-light-inc/jobs/influencer-marketing-coordinator-creator-operations-ad-review?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "VBuzz Marketing",
   "jobs": 1,
   "example": "Chat Support Specialist — Digital Media Brands",
@@ -187,13 +166,6 @@
   "jobs": 1,
   "example": "Teach English Online - Join YiYi Today!",
   "link": "https://himalayas.app/companies/yiyienglish/jobs/teach-english-online-join-yiyi-today?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Zeta Suite",
-  "jobs": 1,
-  "example": "Intern",
-  "link": "https://himalayas.app/companies/zeta-suite/jobs/intern?utm_source=api",
   "source": "Himalayas"
  }
 ]
