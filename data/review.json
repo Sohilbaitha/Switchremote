@@ -21,17 +21,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "ClanX",
-  "jobs": 1,
-  "example": "Technical Recruiter Intern - Remote",
-  "link": "https://himalayas.app/companies/clanx/jobs/technical-recruiter-intern-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Clera",
   "jobs": 1,
   "example": "Sales Development Associate",
   "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-9464129786?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Expedock",
+  "jobs": 1,
+  "example": "Healthcare Claims Specialist",
+  "link": "https://himalayas.app/companies/expedock/jobs/healthcare-claims-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -48,6 +48,13 @@
   "link": "https://himalayas.app/companies/growthub-agency/jobs/junior-creative-strategist?utm_source=api",
   "source": "Himalayas",
   "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
+  "company": "Lifelancer",
+  "jobs": 1,
+  "example": "CPS Quality Enablement Coordinator",
+  "link": "https://himalayas.app/companies/lifelancer/jobs/cps-quality-enablement-coordinator?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Loopring",
