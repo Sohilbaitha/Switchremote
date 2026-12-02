@@ -1,7 +1,7 @@
 [
  {
   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "jobs": 2,
+  "jobs": 1,
   "example": "FSP Clinical Trial Coordinator",
   "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/fsp-clinical-trial-coordinator-2605042368?utm_source=api",
   "source": "Himalayas"
@@ -14,8 +14,15 @@
   "source": "Himalayas"
  },
  {
+  "company": "Abbott",
+  "jobs": 1,
+  "example": "Clinical & Therapy Development Specialist",
+  "link": "https://himalayas.app/companies/abbott/jobs/clinical-therapy-development-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "ClanX",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Technical Recruiter Intern - Remote",
   "link": "https://himalayas.app/companies/clanx/jobs/technical-recruiter-intern-remote?utm_source=api",
   "source": "Himalayas"
@@ -57,27 +64,6 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
-  "company": "Hadley Designs",
-  "jobs": 1,
-  "example": "Junior Product Illustrator",
-  "link": "https://himalayas.app/companies/hadley-designs/jobs/junior-product-illustrator-3546084088?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Hyre",
-  "jobs": 1,
-  "example": "Junior AI Engineer",
-  "link": "https://himalayas.app/companies/hyre/jobs/junior-ai-engineer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Keepgo",
-  "jobs": 1,
-  "example": "Technical Customer Support (SaaS only)",
-  "link": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Loopring",
   "jobs": 1,
   "example": "Social Media/Marketing Intern (paid)",
@@ -93,9 +79,9 @@
  },
  {
   "company": "micro1",
-  "jobs": 3,
-  "example": "Junior Transactional Attorney",
-  "link": "https://himalayas.app/companies/micro1/jobs/junior-transactional-attorney-4398269174?utm_source=api",
+  "jobs": 4,
+  "example": "Parking Compliance and Citation Review Specialist",
+  "link": "https://himalayas.app/companies/micro1/jobs/parking-compliance-and-citation-review-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -121,7 +107,7 @@
  },
  {
   "company": "TELUS International AI Inc",
-  "jobs": 19,
+  "jobs": 18,
   "example": "Personalized Internet Assessor - English speakers in India",
   "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
   "source": "Himalayas"
@@ -131,13 +117,6 @@
   "jobs": 1,
   "example": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
   "link": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Welocalize",
-  "jobs": 1,
-  "example": "Punjabi Music Content Specialist (India)",
-  "link": "https://himalayas.app/companies/welocalize/jobs/punjabi-music-content-specialist-india?utm_source=api",
   "source": "Himalayas"
  },
  {
