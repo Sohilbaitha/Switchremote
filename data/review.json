@@ -57,13 +57,6 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
-  "company": "Gusti Leder GmbH",
-  "jobs": 1,
-  "example": "HR Assistant | Remote",
-  "link": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/hr-assistant-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Hadley Designs",
   "jobs": 1,
   "example": "Junior Product Illustrator",
@@ -136,7 +129,7 @@
  {
   "company": "VBuzz Marketing",
   "jobs": 1,
-  "example": "Chat Support Specialist — Digital Media Brands",
+  "example": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
   "link": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
   "source": "Himalayas"
  },
