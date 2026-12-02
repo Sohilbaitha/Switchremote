@@ -1,12 +1,5 @@
 [
  {
-  "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "jobs": 1,
-  "example": "FSP Clinical Trial Coordinator",
-  "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/fsp-clinical-trial-coordinator-2605042368?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "20four7VA",
   "jobs": 2,
   "example": "P-CPT-0025 Real Estate VA - For Pooling Purposes",
@@ -18,6 +11,13 @@
   "jobs": 1,
   "example": "Clinical & Therapy Development Specialist",
   "link": "https://himalayas.app/companies/abbott/jobs/clinical-therapy-development-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "jobs": 1,
+  "example": "Access Control Analyst - Junior+",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/access-control-analyst-junior?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -35,24 +35,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Cybertexex",
-  "jobs": 1,
-  "example": "KYC Officer (remote, Vietnam)",
-  "link": "https://himalayas.app/companies/cybertexex/jobs/kyc-officer-remote-vietnam?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Finmid",
   "jobs": 1,
   "example": "Entrepreneur in Residence Intern - Ops Focus",
   "link": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "GAMURS Group",
-  "jobs": 1,
-  "example": "Junior Editorial Writer (FTC - PTC) - Weekend Focused",
-  "link": "https://himalayas.app/companies/gamurs-group/jobs/junior-editorial-writer-ftc-ptc-weekend-focused?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -79,9 +65,9 @@
  },
  {
   "company": "micro1",
-  "jobs": 4,
-  "example": "Parking Compliance and Citation Review Specialist",
-  "link": "https://himalayas.app/companies/micro1/jobs/parking-compliance-and-citation-review-specialist?utm_source=api",
+  "jobs": 5,
+  "example": "Generalist",
+  "link": "https://himalayas.app/companies/micro1/jobs/generalist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -107,7 +93,7 @@
  },
  {
   "company": "TELUS International AI Inc",
-  "jobs": 18,
+  "jobs": 16,
   "example": "Personalized Internet Assessor - English speakers in India",
   "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
   "source": "Himalayas"
