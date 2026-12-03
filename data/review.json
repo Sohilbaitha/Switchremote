@@ -85,13 +85,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Poliedro Educação",
-  "jobs": 1,
-  "example": "Designer UX UI Júnior",
-  "link": "https://himalayas.app/companies/poliedro-educacao/jobs/designer-ux-ui-junior?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Rise Data Labs",
   "jobs": 1,
   "example": "Entry-Level Remote Job - Generative AI Content Reviewer",
@@ -117,6 +110,13 @@
   "jobs": 2,
   "example": "Operation Intern | Vietnam | Remote",
   "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-vietnam-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Teleperformance",
+  "jobs": 1,
+  "example": "Customer Service and Sales Representative - Bilinguals (Spanish) - Work from Hom",
+  "link": "https://himalayas.app/companies/teleperformanceusa/jobs/customer-service-and-sales-representative-bilinguals-spanish-work-from-hom?utm_source=api",
   "source": "Himalayas"
  },
  {
