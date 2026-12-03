@@ -14,13 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Alignerr",
-  "jobs": 1,
-  "example": "Document Review Specialist",
-  "link": "https://himalayas.app/companies/alignerr/jobs/document-review-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
   "jobs": 1,
   "example": "Access Control Analyst - Junior+",
@@ -71,6 +64,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Luxury Presence",
+  "jobs": 1,
+  "example": "Online Support Representative",
+  "link": "https://jobicy.com/jobs/158534-online-support-representative",
+  "source": "Jobicy"
+ },
+ {
   "company": "Mercor",
   "jobs": 1,
   "example": "Bilingual Hindi Writer - Evaluator",
@@ -82,6 +82,13 @@
   "jobs": 5,
   "example": "Generalist",
   "link": "https://himalayas.app/companies/micro1/jobs/generalist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Poliedro Educação",
+  "jobs": 1,
+  "example": "Designer UX UI Júnior",
+  "link": "https://himalayas.app/companies/poliedro-educacao/jobs/designer-ux-ui-junior?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -97,6 +104,13 @@
   "example": "Sales Representative – Course Sales (Remote | Commission-Based)",
   "link": "https://himalayas.app/companies/risenlead-coaching-academy/jobs/sales-representative-course-sales-remote-commission-based?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Snapscale",
+  "jobs": 1,
+  "example": "Customer Service Representative (Spanish Bilingual)",
+  "link": "https://jobicy.com/jobs/142189-customer-service-representative-spanish-bilingual",
+  "source": "Jobicy"
  },
  {
   "company": "SummitNext Technologies Sdn Bhd",
