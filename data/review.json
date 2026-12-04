@@ -1,23 +1,9 @@
 [
  {
-  "company": "20four7VA",
-  "jobs": 3,
-  "example": "CPT-11552 Medical Scribe & Clinical Documentation Virtual Assistant",
-  "link": "https://himalayas.app/companies/20four7va/jobs/cpt-11552-medical-scribe-clinical-documentation-virtual-assistant?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Abbott",
   "jobs": 1,
   "example": "Clinical & Therapy Development Specialist",
   "link": "https://himalayas.app/companies/abbott/jobs/clinical-therapy-development-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Alignerr",
-  "jobs": 1,
-  "example": "Document Review Specialist",
-  "link": "https://himalayas.app/companies/alignerr/jobs/document-review-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -56,25 +42,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Growthub Agency",
-  "jobs": 1,
-  "example": "Junior Creative Strategist",
-  "link": "https://himalayas.app/companies/growthub-agency/jobs/junior-creative-strategist?utm_source=api",
-  "source": "Himalayas",
-  "note": "name looks like a staffing or outsourcing agency"
- },
- {
   "company": "Livyo",
   "jobs": 1,
   "example": "Growth Intern (Remote, India)",
   "link": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Loopring",
-  "jobs": 1,
-  "example": "Social Media/Marketing Intern (paid)",
-  "link": "https://himalayas.app/companies/loopring/jobs/social-media-marketing-intern-paid?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -83,34 +54,6 @@
   "example": "Online Support Representative",
   "link": "https://jobicy.com/jobs/158534-online-support-representative",
   "source": "Jobicy"
- },
- {
-  "company": "Mercor",
-  "jobs": 1,
-  "example": "Bilingual Hindi Writer - Evaluator",
-  "link": "https://himalayas.app/companies/mercor/jobs/bilingual-hindi-writer-evaluator?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "micro1",
-  "jobs": 7,
-  "example": "Freight Damage Claims Examiner",
-  "link": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Oliant",
-  "jobs": 1,
-  "example": "Junior Technical QA Associate — Architecture / Engineering Background",
-  "link": "https://himalayas.app/companies/oliant-com/jobs/junior-technical-qa-associate-architecture-engineering-background?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Rise Data Labs",
-  "jobs": 1,
-  "example": "Entry-Level Remote Job - Generative AI Content Reviewer",
-  "link": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
-  "source": "Himalayas"
  },
  {
   "company": "SkyBlue Media",
@@ -125,26 +68,5 @@
   "example": "Customer Service Representative (Spanish Bilingual)",
   "link": "https://jobicy.com/jobs/142189-customer-service-representative-spanish-bilingual",
   "source": "Jobicy"
- },
- {
-  "company": "TELUS International AI Inc",
-  "jobs": 11,
-  "example": "Personalized Internet Assessor - English speakers in India",
-  "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "VBuzz Marketing",
-  "jobs": 1,
-  "example": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
-  "link": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "YiYiEnglish",
-  "jobs": 2,
-  "example": "Join YiYi Today! Teach English Online with YiYiOnline",
-  "link": "https://himalayas.app/companies/yiyienglish/jobs/join-yiyi-today-teach-english-online-with-yiyionline?utm_source=api",
-  "source": "Himalayas"
  }
 ]
