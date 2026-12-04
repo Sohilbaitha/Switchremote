@@ -1,9 +1,9 @@
 [
  {
   "company": "20four7VA",
-  "jobs": 2,
-  "example": "P-CPT-0025 Real Estate VA - For Pooling Purposes",
-  "link": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0025-real-estate-va-for-pooling-purposes?utm_source=api",
+  "jobs": 3,
+  "example": "CPT-11552 Medical Scribe & Clinical Documentation Virtual Assistant",
+  "link": "https://himalayas.app/companies/20four7va/jobs/cpt-11552-medical-scribe-clinical-documentation-virtual-assistant?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -14,17 +14,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "company": "Alignerr",
   "jobs": 1,
-  "example": "Access Control Analyst - Junior+",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/access-control-analyst-junior?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Clera",
-  "jobs": 1,
-  "example": "Sales Development Associate",
-  "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-9464129786?utm_source=api",
+  "example": "Document Review Specialist",
+  "link": "https://himalayas.app/companies/alignerr/jobs/document-review-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -57,6 +50,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Livyo",
+  "jobs": 1,
+  "example": "Growth Intern (Remote, India)",
+  "link": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Loopring",
   "jobs": 1,
   "example": "Social Media/Marketing Intern (paid)",
@@ -79,9 +79,9 @@
  },
  {
   "company": "micro1",
-  "jobs": 5,
-  "example": "Generalist",
-  "link": "https://himalayas.app/companies/micro1/jobs/generalist?utm_source=api",
+  "jobs": 7,
+  "example": "Freight Damage Claims Examiner",
+  "link": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -92,10 +92,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "RISENLEAD Coaching Academy",
+  "company": "Semmes Murphey Clinic",
   "jobs": 1,
-  "example": "Sales Representative – Course Sales (Remote | Commission-Based)",
-  "link": "https://himalayas.app/companies/risenlead-coaching-academy/jobs/sales-representative-course-sales-remote-commission-based?utm_source=api",
+  "example": "Data Entry Assistant",
+  "link": "https://himalayas.app/companies/semmes-murphey-clinic/jobs/data-entry-assistant?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "SkyBlue Media",
+  "jobs": 1,
+  "example": "Sales & Brand Partnerships - Films, OTT & TV - Delhi / NCR",
+  "link": "https://himalayas.app/companies/skyblue-media/jobs/sales-brand-partnerships-films-ott-tv-delhi-ncr?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -107,23 +114,23 @@
  },
  {
   "company": "SummitNext Technologies Sdn Bhd",
-  "jobs": 2,
-  "example": "Operation Intern | Vietnam | Remote",
-  "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-vietnam-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Teleperformance",
   "jobs": 1,
-  "example": "Customer Service and Sales Representative - Bilinguals (Spanish) - Work from Hom",
-  "link": "https://himalayas.app/companies/teleperformanceusa/jobs/customer-service-and-sales-representative-bilinguals-spanish-work-from-hom?utm_source=api",
+  "example": "Operation Intern | Indonesia | Remote",
+  "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-indonesia-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "TELUS International AI Inc",
-  "jobs": 16,
+  "jobs": 13,
   "example": "Personalized Internet Assessor - English speakers in India",
   "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "The Hartford",
+  "jobs": 1,
+  "example": "Intern, Model & AI Risk Management",
+  "link": "https://himalayas.app/companies/the-hartford/jobs/intern-model-ai-risk-management?utm_source=api",
   "source": "Himalayas"
  },
  {
