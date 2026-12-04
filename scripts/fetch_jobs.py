@@ -53,10 +53,23 @@ NOT_A_JOB = re.compile(r"talent (pool|network|community|hub)|general application
 # work-from-home even when a company ticks the "remote" box
 # Crypto companies and crypto jobs are left out completely
 CRYPTO = re.compile(r"crypto|bitcoin|blockchain|web3|\bdefi\b|\bnfts?\b|binance|coinbase|\bkraken\b|"
-                    r"\bokx\b|bybit|kucoin|certik|coindcx|coinswitch|wazirx|\btoken(s|omics)?\b", re.I)
+                    r"\bokx\b|bybit|kucoin|certik|coindcx|coinswitch|wazirx|\btoken(s|omics)?\b|"
+                    r"ethereum|solana|\bdao\b|zk[- ]?rollup|on[- ]chain|stablecoin|loopring", re.I)
+# The same, for the job description (plain words like "token" are left out here, since
+# ordinary software jobs mention auth tokens)
+CRYPTO_BODY = re.compile(r"crypto|bitcoin|blockchain|web3|\bdefi\b|ethereum|solana|stablecoin|zk[- ]?rollup", re.I)
 # Data labelling / AI annotation work is left out completely (not real fresher careers)
 ANNOTATION = re.compile(r"annotat|data[- ]?label|\blabell?(er|ers|ing)\b|\bai (trainer|tutor|rater)s?\b|"
-                        r"\braters?\b|search (quality )?evaluator|\brlhf\b|data collection|ai data", re.I)
+                        r"\braters?\b|search (quality )?evaluator|\brlhf\b|data collection|ai data|"
+                        r"\bevaluators?\b|\bassessors?\b|ai (content )?review|content reviewer|"
+                        r"ai training|training data|transcri(ber|ption)", re.I)
+# Tutoring and teaching-English-online gigs are left out too
+TUTOR = re.compile(r"\btutor(s|ing)?\b|teach(ing)? english|english teacher|esl teacher|"
+                   r"online (english )?teacher|language teacher", re.I)
+# The same work, spotted in the job description
+ANNOTATION_BODY = re.compile(r"annotat|data[- ]?label|\brlhf\b|train(ing)? (ai|llm|language) models?|"
+                             r"ai training data|evaluate ai|rate ai|improve ai models?|ai model responses|"
+                             r"search (quality )?evaluat", re.I)
 # Company boards say "remote" in different ways (Canonical writes "Home based - Worldwide")
 REMOTE_WORDS = re.compile(r"remote|home[- ]?based|work from home|work-from-home|\bwfh\b|telecommut", re.I)
 FIELD_JOB = re.compile(r"\bfield\b|door[- ]to[- ]door|\bfos\b|on[- ]ground", re.I)
@@ -120,7 +133,7 @@ def title_ok(title):
     """Fresher board rule for titles: no senior roles, no experience-only roles,
     and technical roles only when the title itself says junior/intern/trainee."""
     t = (title or "").lower()
-    if has(t, SENIOR) or NOT_A_JOB.search(t) or FIELD_JOB.search(t) or CRYPTO.search(t) or ANNOTATION.search(t):
+    if has(t, SENIOR) or NOT_A_JOB.search(t) or FIELD_JOB.search(t) or CRYPTO.search(t) or ANNOTATION.search(t) or TUTOR.search(t):
         return False
     if (has(t, TECH) or has(t, EXPERIENCED)) and not has(t, FRESHER):
         return False
@@ -307,7 +320,8 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
         if need_remote and not REMOTE_WORDS.search(location + " " + title):
             return None
         body = (title + " " + full).lower()
-        if not title_ok(title) or not level_ok(level) or has(body, BAD) or SCAM.search(body) or commission_only(body):
+        if not title_ok(title) or not level_ok(level) or has(body, BAD) or SCAM.search(body) or commission_only(body) or \
+                ANNOTATION_BODY.search(body) or CRYPTO_BODY.search(body):
             return None
         # Read the whole listing (requirements are often near the end): fresher jobs only,
         # and nothing posted by an agency for a hidden "client"
@@ -762,7 +776,7 @@ def final_pass(all_jobs, cfg, now):
         if any(b.search(name) for b in blocked) or bad_link(job.get("url")):
             dropped += 1
             continue
-        if job.get("source") != "Employer" and (CRYPTO.search(name) or ANNOTATION.search(name)):
+        if job.get("source") != "Employer" and (CRYPTO.search(name) or ANNOTATION.search(name) or TUTOR.search(name)):
             dropped += 1
             continue
         # Past the closing date the source gave us
