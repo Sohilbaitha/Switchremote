@@ -21,6 +21,27 @@
   "source": "Himalayas"
  },
  {
+  "company": "Atlys",
+  "jobs": 1,
+  "example": "Growth Intern",
+  "link": "https://himalayas.app/companies/atlys/jobs/growth-intern-2609981605?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Bosch Group",
+  "jobs": 1,
+  "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
+  "link": "https://himalayas.app/companies/bosch-group/jobs/digital-customer-service-center-specialist-mobility-aftermarket-division?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Clera",
+  "jobs": 1,
+  "example": "Sales Development Associate",
+  "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Expedock",
   "jobs": 1,
   "example": "Healthcare Claims Specialist",
@@ -85,17 +106,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Oliant",
+  "jobs": 1,
+  "example": "Junior Technical QA Associate — Architecture / Engineering Background",
+  "link": "https://himalayas.app/companies/oliant-com/jobs/junior-technical-qa-associate-architecture-engineering-background?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Rise Data Labs",
   "jobs": 1,
   "example": "Entry-Level Remote Job - Generative AI Content Reviewer",
   "link": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Semmes Murphey Clinic",
-  "jobs": 1,
-  "example": "Data Entry Assistant",
-  "link": "https://himalayas.app/companies/semmes-murphey-clinic/jobs/data-entry-assistant?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -113,24 +134,10 @@
   "source": "Jobicy"
  },
  {
-  "company": "SummitNext Technologies Sdn Bhd",
-  "jobs": 1,
-  "example": "Operation Intern | Indonesia | Remote",
-  "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-indonesia-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "TELUS International AI Inc",
-  "jobs": 13,
+  "jobs": 11,
   "example": "Personalized Internet Assessor - English speakers in India",
   "link": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-english-speakers-in-india-6204521175?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "The Hartford",
-  "jobs": 1,
-  "example": "Intern, Model & AI Risk Management",
-  "link": "https://himalayas.app/companies/the-hartford/jobs/intern-model-ai-risk-management?utm_source=api",
   "source": "Himalayas"
  },
  {
