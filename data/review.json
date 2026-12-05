@@ -1,12 +1,5 @@
 [
  {
-  "company": "Abbott",
-  "jobs": 1,
-  "example": "Clinical & Therapy Development Specialist",
-  "link": "https://himalayas.app/companies/abbott/jobs/clinical-therapy-development-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Atlys",
   "jobs": 1,
   "example": "Growth Intern",
@@ -49,6 +42,21 @@
   "source": "Himalayas"
  },
  {
+  "company": "Lifelancer",
+  "jobs": 1,
+  "example": "CPS Quality Enablement Coordinator",
+  "link": "https://himalayas.app/companies/lifelancer/jobs/cps-quality-enablement-coordinator?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Linkserve Solutions BPO Inc",
+  "jobs": 1,
+  "example": "Junior Web Developer (WFH)",
+  "link": "https://himalayas.app/companies/linkserve-solutions-bpo-inc/jobs/junior-web-developer-wfh?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
   "company": "Livyo",
   "jobs": 1,
   "example": "Growth Intern (Remote, India)",
@@ -56,24 +64,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Luxury Presence",
-  "jobs": 1,
-  "example": "Online Support Representative",
-  "link": "https://jobicy.com/jobs/158534-online-support-representative",
-  "source": "Jobicy"
- },
- {
   "company": "Mindrift",
-  "jobs": 1,
-  "example": "Earn $70 Recording Videos at Home for AI",
-  "link": "https://himalayas.app/companies/mindrift/jobs/earn-70-recording-videos-at-home-for-ai-1991693816?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Pontoon Solutions",
-  "jobs": 1,
-  "example": "Supplier Operations Advisor",
-  "link": "https://himalayas.app/companies/pontoon-solutions/jobs/supplier-operations-advisor?utm_source=api",
+  "jobs": 3,
+  "example": "Record Videos at Home for AI - $70 One-Time Task",
+  "link": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-3030312805?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -84,11 +78,11 @@
   "source": "Himalayas"
  },
  {
-  "company": "Snapscale",
+  "company": "Solvo Global",
   "jobs": 1,
-  "example": "Customer Service Representative (Spanish Bilingual)",
-  "link": "https://jobicy.com/jobs/142189-customer-service-representative-spanish-bilingual",
-  "source": "Jobicy"
+  "example": "Healthcare Recruiter #",
+  "link": "https://himalayas.app/companies/solvo-global/jobs/healthcare-recruiter?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Volga Partners",
