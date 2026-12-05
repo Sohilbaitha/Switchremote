@@ -21,13 +21,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Expedock",
-  "jobs": 1,
-  "example": "Healthcare Claims Specialist",
-  "link": "https://himalayas.app/companies/expedock/jobs/healthcare-claims-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Finmid",
   "jobs": 1,
   "example": "Entrepreneur in Residence Intern - Ops Focus",
@@ -43,9 +36,9 @@
  },
  {
   "company": "Lifelancer",
-  "jobs": 1,
-  "example": "CPS Quality Enablement Coordinator",
-  "link": "https://himalayas.app/companies/lifelancer/jobs/cps-quality-enablement-coordinator?utm_source=api",
+  "jobs": 2,
+  "example": "Clinical Payments Associate",
+  "link": "https://himalayas.app/companies/lifelancer/jobs/clinical-payments-associate?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -79,9 +72,9 @@
  },
  {
   "company": "Solvo Global",
-  "jobs": 1,
-  "example": "Healthcare Recruiter #",
-  "link": "https://himalayas.app/companies/solvo-global/jobs/healthcare-recruiter?utm_source=api",
+  "jobs": 2,
+  "example": "AutoCAD Drafter / Architectural Intern",
+  "link": "https://himalayas.app/companies/solvo-global/jobs/autocad-drafter-architectural-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
