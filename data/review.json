@@ -1,5 +1,12 @@
 [
  {
+  "company": "Astreya",
+  "jobs": 1,
+  "example": "Project & Program Management I",
+  "link": "https://himalayas.app/companies/astreya/jobs/project-program-management-i-6365901940?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Atlys",
   "jobs": 1,
   "example": "Growth Intern",
@@ -50,13 +57,6 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
-  "company": "Livyo",
-  "jobs": 1,
-  "example": "Growth Intern (Remote, India)",
-  "link": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Mindrift",
   "jobs": 3,
   "example": "Record Videos at Home for AI - $70 One-Time Task",
@@ -64,10 +64,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "SkyBlue Media",
+  "company": "Motorola Solutions",
   "jobs": 1,
-  "example": "Sales & Brand Partnerships - Films, OTT & TV - Delhi / NCR",
-  "link": "https://himalayas.app/companies/skyblue-media/jobs/sales-brand-partnerships-films-ott-tv-delhi-ncr?utm_source=api",
+  "example": "Solutions Specialist  I",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -76,6 +76,13 @@
   "example": "AutoCAD Drafter / Architectural Intern",
   "link": "https://himalayas.app/companies/solvo-global/jobs/autocad-drafter-architectural-intern?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Testlio",
+  "jobs": 1,
+  "example": "QA Tester (Future Roles)",
+  "link": "https://jobicy.com/jobs/152401-qa-tester-future-roles",
+  "source": "Jobicy"
  },
  {
   "company": "Volga Partners",
