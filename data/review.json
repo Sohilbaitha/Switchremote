@@ -28,6 +28,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "CrewBloom",
+  "jobs": 1,
+  "example": "Client Operations and Outreach Coordinator",
+  "link": "https://himalayas.app/companies/crewbloom/jobs/client-operations-and-outreach-coordinator?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Finmid",
   "jobs": 1,
   "example": "Entrepreneur in Residence Intern - Ops Focus",
@@ -68,13 +75,6 @@
   "jobs": 1,
   "example": "Solutions Specialist  I",
   "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Pontoon Solutions",
-  "jobs": 1,
-  "example": "Supplier Operations Advisor",
-  "link": "https://himalayas.app/companies/pontoon-solutions/jobs/supplier-operations-advisor?utm_source=api",
   "source": "Himalayas"
  },
  {
