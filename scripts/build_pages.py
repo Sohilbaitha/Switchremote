@@ -373,7 +373,11 @@ LIST = r'<main id="list">.*?</main>'
 def list_ld(rows, url, name):
     """Tells search engines and AI tools what this page lists and when it last changed."""
     items = []
+    # Jobs from job feeds stay out of this data: Himalayas and Remotive ask that their jobs are
+    # not passed on to job search engines, so only company-site and employer jobs are listed here
     for j in rows:
+        if j.get("source") not in OWN_SOURCES:
+            continue
         page = page_name(j)
         items.append({"@type": "ListItem", "position": len(items) + 1,
                       "name": f"{title_safe(short_title(j))} at {j.get('company', '')}",
