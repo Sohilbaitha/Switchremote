@@ -1,19 +1,5 @@
 [
  {
-  "company": "Astreya",
-  "jobs": 1,
-  "example": "Project & Program Management I",
-  "link": "https://himalayas.app/companies/astreya/jobs/project-program-management-i-6365901940?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Atlys",
-  "jobs": 1,
-  "example": "Growth Intern",
-  "link": "https://himalayas.app/companies/atlys/jobs/growth-intern-2609981605?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -32,13 +18,6 @@
   "jobs": 1,
   "example": "Client Operations and Outreach Coordinator",
   "link": "https://himalayas.app/companies/crewbloom/jobs/client-operations-and-outreach-coordinator?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Finmid",
-  "jobs": 1,
-  "example": "Entrepreneur in Residence Intern - Ops Focus",
-  "link": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -72,9 +51,9 @@
  },
  {
   "company": "Mindrift",
-  "jobs": 3,
-  "example": "Record Videos at Home for AI - $70 One-Time Task",
-  "link": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-3030312805?utm_source=api",
+  "jobs": 2,
+  "example": "Record Videos at Home with Your iPhone - Get $70",
+  "link": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-with-your-iphone-get-70-1294094308?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -82,6 +61,13 @@
   "jobs": 1,
   "example": "Solutions Specialist  I",
   "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Pontoon Solutions",
+  "jobs": 1,
+  "example": "Supplier Operations Advisor",
+  "link": "https://himalayas.app/companies/pontoon-solutions/jobs/supplier-operations-advisor?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -111,6 +97,13 @@
   "example": "QA Tester (Future Roles)",
   "link": "https://jobicy.com/jobs/152401-qa-tester-future-roles",
   "source": "Jobicy"
+ },
+ {
+  "company": "TJX",
+  "jobs": 1,
+  "example": "Source to Contract Specialist",
+  "link": "https://himalayas.app/companies/tjx/jobs/source-to-contract-specialist-4915796166?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Volga Partners",
