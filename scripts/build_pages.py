@@ -24,9 +24,6 @@ PAGES = [
     ("Philippines", "remote-jobs-philippines.html", "in the Philippines"),
     ("Thailand", "remote-jobs-thailand.html", "in Thailand"),
     ("India", "remote-jobs-india.html", "in India"),
-    ("Singapore", "remote-jobs-singapore.html", "in Singapore"),
-    ("Sri Lanka", "remote-jobs-sri-lanka.html", "in Sri Lanka"),
-    ("Nepal", "remote-jobs-nepal.html", "in Nepal"),
     ("Worldwide", "remote-jobs-worldwide.html", "open worldwide"),
     ("Internships", "remote-internships.html", ""),
 ]
@@ -70,9 +67,9 @@ def source_tag(source):
 # Jobs from job boards stay on job.html (not indexed): Remotive asks that its jobs are never
 # sent to Google Jobs, and Himalayas asks that its jobs are not passed on to other platforms.
 OWN_SOURCES = {"Company site", "Employer"}
-TARGETS = ["India", "Philippines", "Indonesia", "Vietnam", "Malaysia", "Thailand", "Singapore", "Sri Lanka", "Nepal"]
+TARGETS = ["India", "Philippines", "Indonesia", "Vietnam", "Malaysia", "Thailand"]
 COUNTRY_CODES = {"India": "IN", "Philippines": "PH", "Indonesia": "ID", "Vietnam": "VN",
-                 "Malaysia": "MY", "Thailand": "TH", "Singapore": "SG", "Sri Lanka": "LK", "Nepal": "NP"}
+                 "Malaysia": "MY", "Thailand": "TH"}
 KEEP_DAYS = 14
 EMPLOYMENT = {"intern": "INTERN", "full": "FULL_TIME", "part": "PART_TIME", "contract": "CONTRACTOR",
               "temporary": "TEMPORARY", "freelance": "CONTRACTOR"}

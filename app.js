@@ -11,9 +11,6 @@ const PLACES = [
   ['Vietnam', '\u{1F1FB}\u{1F1F3} Vietnam'],
   ['Malaysia', '\u{1F1F2}\u{1F1FE} Malaysia'],
   ['Thailand', '\u{1F1F9}\u{1F1ED} Thailand'],
-  ['Singapore', '\u{1F1F8}\u{1F1EC} Singapore'],
-  ['Sri Lanka', '\u{1F1F1}\u{1F1F0} Sri Lanka'],
-  ['Nepal', '\u{1F1F3}\u{1F1F5} Nepal'],
   // Jobs open to people in any country
   ['Worldwide', '\u{1F30D} Anywhere']
 ];
@@ -28,10 +25,7 @@ const PAGES = {
   Malaysia: 'remote-jobs-malaysia.html',
   Philippines: 'remote-jobs-philippines.html',
   Thailand: 'remote-jobs-thailand.html',
-  India: 'remote-jobs-india.html',
-  Singapore: 'remote-jobs-singapore.html',
-  'Sri Lanka': 'remote-jobs-sri-lanka.html',
-  Nepal: 'remote-jobs-nepal.html'
+  India: 'remote-jobs-india.html'
 };
 // Each job feed asks us to credit it and link back, so the source label is a link
 const SOURCE_SITES = { Remotive: 'https://remotive.com', Jobicy: 'https://jobicy.com', Himalayas: 'https://himalayas.app', 'Remote OK': 'https://remoteok.com' };
