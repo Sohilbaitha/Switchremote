@@ -50,6 +50,13 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
+  "company": "Medical Wizard",
+  "jobs": 2,
+  "example": "Virtual Assistant",
+  "link": "https://himalayas.app/companies/medical-wizard/jobs/virtual-assistant?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Mindrift",
   "jobs": 2,
   "example": "Record Videos at Home with Your iPhone - Get $70",
