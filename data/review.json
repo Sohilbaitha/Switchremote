@@ -51,7 +51,7 @@
  },
  {
   "company": "Mindrift",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Record Videos at Home with Your iPhone - Get $70",
   "link": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-with-your-iphone-get-70-1294094308?utm_source=api",
   "source": "Himalayas"
@@ -90,6 +90,13 @@
   "example": "AutoCAD Drafter / Architectural Intern",
   "link": "https://himalayas.app/companies/solvo-global/jobs/autocad-drafter-architectural-intern?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Spiralyze",
+  "jobs": 1,
+  "example": "Junior Talent Recruiter",
+  "link": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+  "source": "Remote OK"
  },
  {
   "company": "Testlio",
