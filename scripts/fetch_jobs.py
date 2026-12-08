@@ -28,6 +28,9 @@ COUNTRIES = {
     "Malaysia": ["malaysia", "kuala lumpur", "penang", "johor"],
     "Philippines": ["philippines", "manila", "cebu", "makati"],
     "Thailand": ["thailand", "bangkok", "chiang mai"],
+    "Singapore": ["singapore"],
+    "Sri Lanka": ["sri lanka", "srilanka", "colombo", "kandy"],
+    "Nepal": ["nepal", "kathmandu", "lalitpur", "pokhara"],
     "India": ["india", "bengaluru", "bangalore", "mumbai", "delhi", "hyderabad",
               "pune", "chennai", "gurgaon", "gurugram", "noida"],
 }
@@ -389,7 +392,8 @@ def jobicy():
 # Himalayas API terms: use applicationLink unchanged for Apply, show Himalayas as the source,
 # show the jobs only on our own site (never in feeds or on other platforms), remove expired jobs.
 HIMALAYAS = "https://himalayas.app/jobs/api"
-HIMALAYAS_PLACES = ["Indonesia", "Vietnam", "Malaysia", "Philippines", "Thailand", "India"]
+HIMALAYAS_PLACES = ["Indonesia", "Vietnam", "Malaysia", "Philippines", "Thailand", "India",
+                    "Singapore", "Sri Lanka", "Nepal"]
 
 
 def himalayas_get(url):
@@ -597,7 +601,7 @@ def recruitee(slug):
 
 
 SR_COUNTRIES = {"in": "India", "id": "Indonesia", "ph": "Philippines", "vn": "Vietnam",
-                "my": "Malaysia", "th": "Thailand"}
+                "my": "Malaysia", "th": "Thailand", "sg": "Singapore", "lk": "Sri Lanka", "np": "Nepal"}
 
 
 def smartrecruiters(slug):
@@ -635,7 +639,8 @@ def smartrecruiters(slug):
 EMPLOYER_MAX_AGE_DAYS = MAX_AGE_DAYS   # employer jobs follow the same 14-day rule
 FORM_COUNTRIES = {"worldwide": "Worldwide", "indonesia": "Indonesia", "vietnam": "Vietnam",
                   "malaysia": "Malaysia", "philippines": "Philippines",
-                  "thailand": "Thailand", "india": "India", "philipines": "Philippines"}
+                  "thailand": "Thailand", "india": "India", "philipines": "Philippines",
+                  "singapore": "Singapore", "sri lanka": "Sri Lanka", "nepal": "Nepal"}
 
 
 def get_text(url):

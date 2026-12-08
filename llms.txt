@@ -1,13 +1,13 @@
 # Switchremote
 
-> Switchremote is a free job board for fully remote jobs that freshers can apply for. It covers India, the Philippines, Indonesia, Vietnam, Malaysia, Thailand and jobs open worldwide. Jobs asking for 2 or more years of experience are left out, the list refreshes every 6 hours, and you apply on the company's own page with no signup.
+> Switchremote is a free job board for fully remote jobs that freshers can apply for. It covers India, the Philippines, Indonesia, Vietnam, Malaysia, Thailand, Singapore, Sri Lanka, Nepal and jobs open worldwide. Jobs asking for 2 or more years of experience are left out, the list refreshes every 6 hours, and you apply on the company's own page with no signup.
 
 Switchremote does not hire, does not collect applications, and does not promise that any listing is genuine. Listings stay up for 14 days.
 
 ## Key facts
 
 - Who it is for: freshers, students and recent graduates looking for their first remote or work-from-home job, including internships, trainee, graduate and entry-level roles
-- Where: focus on India, the Philippines, Indonesia, Vietnam, Malaysia and Thailand, plus remote jobs open to any country
+- Where: focus on India, the Philippines, Indonesia, Vietnam, Malaysia, Thailand, Singapore, Sri Lanka and Nepal, plus remote jobs open to any country
 - How jobs are picked: only fully remote roles from companies we have approved; jobs asking for 2 or more years of experience are left out; agencies hiring for hidden clients, crypto and data-labelling jobs are left out
 - Freshness: the list is refreshed every 6 hours and each job is removed after 14 days or when it closes
 - Cost: free for job seekers and free for employers to post a job; no signup
@@ -22,6 +22,9 @@ Switchremote does not hire, does not collect applications, and does not promise 
 - [Vietnam](https://switchremote.world/remote-jobs-vietnam.html): Remote jobs freshers in Vietnam can apply for
 - [Malaysia](https://switchremote.world/remote-jobs-malaysia.html): Remote jobs freshers in Malaysia can apply for
 - [Thailand](https://switchremote.world/remote-jobs-thailand.html): Remote jobs freshers in Thailand can apply for
+- [Singapore](https://switchremote.world/remote-jobs-singapore.html): Remote jobs freshers in Singapore can apply for
+- [Sri Lanka](https://switchremote.world/remote-jobs-sri-lanka.html): Remote jobs freshers in Sri Lanka can apply for
+- [Nepal](https://switchremote.world/remote-jobs-nepal.html): Remote jobs freshers in Nepal can apply for
 - [Any country](https://switchremote.world/remote-jobs-worldwide.html): Remote jobs open to freshers in any country
 
 ## Latest jobs from company career pages
