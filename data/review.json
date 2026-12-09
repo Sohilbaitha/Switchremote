@@ -1,5 +1,12 @@
 [
  {
+  "company": "Amar Bank",
+  "jobs": 1,
+  "example": "MSME Business Analyst Intern",
+  "link": "https://jobicy.com/jobs/168135-msme-business-analyst-intern",
+  "source": "Jobicy"
+ },
+ {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -66,8 +73,8 @@
  {
   "company": "Motorola Solutions",
   "jobs": 1,
-  "example": "Solutions Specialist  I",
-  "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i?utm_source=api",
+  "example": "Solutions Specialist I",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i-8522080334?utm_source=api",
   "source": "Himalayas"
  },
  {
