@@ -1,12 +1,5 @@
 [
  {
-  "company": "Atlys",
-  "jobs": 1,
-  "example": "Growth Intern",
-  "link": "https://himalayas.app/companies/atlys/jobs/growth-intern-2609981605?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -25,6 +18,13 @@
   "jobs": 1,
   "example": "Client Operations and Outreach Coordinator",
   "link": "https://himalayas.app/companies/crewbloom/jobs/client-operations-and-outreach-coordinator?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Deccan AI",
+  "jobs": 1,
+  "example": "Mobile QA Tester – AI Agent Evaluation (Freelance)",
+  "link": "https://himalayas.app/companies/deccan-ai/jobs/mobile-qa-tester-ai-agent-evaluation-freelance?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -58,9 +58,9 @@
  },
  {
   "company": "Mindrift",
-  "jobs": 1,
-  "example": "Earn $70 Recording Videos at Home for AI",
-  "link": "https://himalayas.app/companies/mindrift/jobs/earn-70-recording-videos-at-home-for-ai-4814407651?utm_source=api",
+  "jobs": 2,
+  "example": "Record Videos at Home for AI - $70 One-Time Task",
+  "link": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-4266998361?utm_source=api",
   "source": "Himalayas"
  },
  {
