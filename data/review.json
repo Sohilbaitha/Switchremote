@@ -1,5 +1,12 @@
 [
  {
+  "company": "Atlys",
+  "jobs": 1,
+  "example": "Growth Intern",
+  "link": "https://himalayas.app/companies/atlys/jobs/growth-intern-2609981605?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -51,7 +58,7 @@
  },
  {
   "company": "Mindrift",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Earn $70 Recording Videos at Home for AI",
   "link": "https://himalayas.app/companies/mindrift/jobs/earn-70-recording-videos-at-home-for-ai-4814407651?utm_source=api",
   "source": "Himalayas"
