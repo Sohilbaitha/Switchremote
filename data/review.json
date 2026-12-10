@@ -14,24 +14,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Clera",
-  "jobs": 1,
-  "example": "Sales Development Associate",
-  "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "CrewBloom",
   "jobs": 1,
   "example": "Client Operations and Outreach Coordinator",
   "link": "https://himalayas.app/companies/crewbloom/jobs/client-operations-and-outreach-coordinator?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Deccan AI",
-  "jobs": 1,
-  "example": "Mobile QA Tester – AI Agent Evaluation (Freelance)",
-  "link": "https://himalayas.app/companies/deccan-ai/jobs/mobile-qa-tester-ai-agent-evaluation-freelance?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -104,6 +90,13 @@
   "example": "Junior Talent Recruiter",
   "link": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
   "source": "Remote OK"
+ },
+ {
+  "company": "SupportNinja",
+  "jobs": 1,
+  "example": "Junior Industrial Designer",
+  "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Testlio",
