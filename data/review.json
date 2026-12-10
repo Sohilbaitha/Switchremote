@@ -28,10 +28,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Jabil",
+  "company": "LegalMatch.com",
   "jobs": 1,
-  "example": "Buyer I",
-  "link": "https://himalayas.app/companies/jabil/jobs/buyer-i-6461643370?utm_source=api",
+  "example": "Consultation Appointment Specialist - Legal Intake",
+  "link": "https://himalayas.app/companies/legalmatch-com/jobs/consultation-appointment-specialist-legal-intake?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -61,6 +61,13 @@
   "jobs": 1,
   "example": "Solutions Specialist I",
   "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i-8522080334?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Motu Novu LLC",
+  "jobs": 2,
+  "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
+  "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
   "source": "Himalayas"
  },
  {
