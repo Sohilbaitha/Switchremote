@@ -14,24 +14,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Cityscope",
-  "jobs": 1,
-  "example": "Campus Ambassador",
-  "link": "https://himalayas.app/companies/cityscope/jobs/campus-ambassador?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "CrewBloom",
-  "jobs": 1,
-  "example": "Client Operations and Outreach Coordinator",
-  "link": "https://himalayas.app/companies/crewbloom/jobs/client-operations-and-outreach-coordinator?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Fusion Growth Partners",
   "jobs": 1,
   "example": "Virtual Assistant",
   "link": "https://himalayas.app/companies/fusion-growth-partners/jobs/virtual-assistant-5674516033?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Hello English",
+  "jobs": 1,
+  "example": "Consumer Sales Associate (Female)",
+  "link": "https://himalayas.app/companies/hello-english/jobs/consumer-sales-associate-female?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -82,6 +75,13 @@
   "jobs": 2,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
   "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Pixellot",
+  "jobs": 1,
+  "example": "Operations Coordinator Basketball Coverage",
+  "link": "https://himalayas.app/companies/pixellot/jobs/operations-coordinator-basketball-coverage?utm_source=api",
   "source": "Himalayas"
  },
  {
