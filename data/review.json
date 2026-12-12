@@ -28,6 +28,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Expedock",
+  "jobs": 1,
+  "example": "Selfie Video Collection Contributor",
+  "link": "https://himalayas.app/companies/expedock/jobs/selfie-video-collection-contributor?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Fusion Growth Partners",
   "jobs": 1,
   "example": "Virtual Assistant",
@@ -84,6 +91,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Peakflo",
+  "jobs": 1,
+  "example": "Sales Development Representative Intern (Paid - India/Remote)",
+  "link": "https://himalayas.app/companies/peakflo/jobs/sales-development-representative-intern-paid-india-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Pixellot",
   "jobs": 1,
   "example": "Operations Coordinator Basketball Coverage",
@@ -119,13 +133,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Solvo Global",
-  "jobs": 2,
-  "example": "AutoCAD Drafter / Architectural Intern",
-  "link": "https://himalayas.app/companies/solvo-global/jobs/autocad-drafter-architectural-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "SupportNinja",
   "jobs": 1,
   "example": "Junior Industrial Designer",
@@ -140,6 +147,14 @@
   "source": "Himalayas"
  },
  {
+  "company": "Vector Outsourcing Solutions Phils. Inc.",
+  "jobs": 1,
+  "example": "Medical Billing Specialist | Work from Home",
+  "link": "https://himalayas.app/companies/vector-outsourcing-solutions-phils-inc/jobs/medical-billing-specialist-work-from-home-9700503809?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
   "company": "Volga Partners",
   "jobs": 1,
   "example": "Finance & Insurance SME - Customer Service Reps | T2",
@@ -151,6 +166,13 @@
   "jobs": 1,
   "example": "Talent Operations Intern",
   "link": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Welo Global",
+  "jobs": 1,
+  "example": "Bellatrix: English > Indonesian Lyric Translation Reviewer",
+  "link": "https://himalayas.app/companies/welo-global/jobs/bellatrix-english-indonesian-lyric-translation-reviewer?utm_source=api",
   "source": "Himalayas"
  }
 ]
