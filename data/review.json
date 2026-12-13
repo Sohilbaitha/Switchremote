@@ -1,12 +1,5 @@
 [
  {
-  "company": "Amar Bank",
-  "jobs": 1,
-  "example": "MSME Business Analyst Intern",
-  "link": "https://jobicy.com/jobs/168135-msme-business-analyst-intern",
-  "source": "Jobicy"
- },
- {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -18,6 +11,13 @@
   "jobs": 1,
   "example": "Media Intelligence Associate (Part-Time, Weekend Coverage) - India",
   "link": "https://himalayas.app/companies/clipbook-com/jobs/media-intelligence-associate-part-time-weekend-coverage-india-5882108528?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Dragonfly Homes by Mindy, LLC",
+  "jobs": 1,
+  "example": "Live Chat Agent",
+  "link": "https://himalayas.app/companies/dragonfly-homes-by-mindy-llc/jobs/live-chat-agent?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -42,6 +42,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Give",
+  "jobs": 1,
+  "example": "Creative Intern",
+  "link": "https://himalayas.app/companies/give/jobs/creative-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Hello English",
   "jobs": 1,
   "example": "Consumer Sales Associate (Female)",
@@ -60,13 +67,6 @@
   "jobs": 1,
   "example": "Entry Level Mandarin-English Interpreter",
   "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Lifelancer",
-  "jobs": 1,
-  "example": "Country Approval Specialist",
-  "link": "https://himalayas.app/companies/lifelancer/jobs/country-approval-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -99,7 +99,7 @@
  },
  {
   "company": "Sago",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Panel Helpdesk Trainee (Voice)",
   "link": "https://himalayas.app/companies/sago/jobs/panel-helpdesk-trainee-voice-8884545269?utm_source=api",
   "source": "Himalayas"
@@ -116,6 +116,20 @@
   "jobs": 1,
   "example": "Junior Boomi Developer",
   "link": "https://himalayas.app/companies/solvative/jobs/junior-boomi-developer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Stereoking",
+  "jobs": 1,
+  "example": "Remote Customer Service",
+  "link": "https://himalayas.app/companies/stereoking/jobs/remote-customer-service?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "SupplyHouse.com",
+  "jobs": 1,
+  "example": "Junior Accountant",
+  "link": "https://himalayas.app/companies/supplyhouse-com/jobs/junior-accountant-3628071017?utm_source=api",
   "source": "Himalayas"
  },
  {
