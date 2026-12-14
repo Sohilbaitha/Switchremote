@@ -14,13 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Expedock",
-  "jobs": 1,
-  "example": "Selfie Video Collection Contributor",
-  "link": "https://himalayas.app/companies/expedock/jobs/selfie-video-collection-contributor?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
@@ -63,13 +56,6 @@
   "source": "Jobicy"
  },
  {
-  "company": "Mindrift",
-  "jobs": 1,
-  "example": "Health Lab Test Results - Freelance Document Data Contributor",
-  "link": "https://himalayas.app/companies/mindrift/jobs/health-lab-test-results-freelance-document-data-contributor-8838138115?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Motorola Solutions",
   "jobs": 1,
   "example": "Solutions Specialist I",
@@ -82,6 +68,14 @@
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
   "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Offshore 247 Pty Ltd",
+  "jobs": 1,
+  "example": "SMSF Administrator",
+  "link": "https://himalayas.app/companies/offshore-247-pty-ltd/jobs/smsf-administrator?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
  },
  {
   "company": "Pixellot",
@@ -138,13 +132,6 @@
   "jobs": 1,
   "example": "Talent Operations Intern",
   "link": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Welo Global",
-  "jobs": 1,
-  "example": "Bellatrix: English > Indonesian Lyric Translation Reviewer",
-  "link": "https://himalayas.app/companies/welo-global/jobs/bellatrix-english-indonesian-lyric-translation-reviewer?utm_source=api",
   "source": "Himalayas"
  },
  {
