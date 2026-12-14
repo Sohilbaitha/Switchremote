@@ -1,30 +1,9 @@
 [
  {
-  "company": "Benchmark Construction Technology Corp",
-  "jobs": 1,
-  "example": "Junior Software Engineer - Backend and Optimisation",
-  "link": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-software-engineer-backend-and-optimisation?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
   "link": "https://himalayas.app/companies/bosch-group/jobs/digital-customer-service-center-specialist-mobility-aftermarket-division?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Clipbook",
-  "jobs": 1,
-  "example": "Media Intelligence Associate (Part-Time, Weekend Coverage) - India",
-  "link": "https://himalayas.app/companies/clipbook-com/jobs/media-intelligence-associate-part-time-weekend-coverage-india-5882108528?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Dragonfly Homes by Mindy, LLC",
-  "jobs": 1,
-  "example": "Live Chat Agent",
-  "link": "https://himalayas.app/companies/dragonfly-homes-by-mindy-llc/jobs/live-chat-agent?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -42,24 +21,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Fusion Growth Partners",
-  "jobs": 1,
-  "example": "Virtual Assistant",
-  "link": "https://himalayas.app/companies/fusion-growth-partners/jobs/virtual-assistant-5674516033?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Hello English",
-  "jobs": 1,
-  "example": "Consumer Sales Associate (Female)",
-  "link": "https://himalayas.app/companies/hello-english/jobs/consumer-sales-associate-female?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/ignitvio/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Keepgo",
+  "jobs": 1,
+  "example": "Customer Support (SaaS/Ukraine only)",
+  "link": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -68,6 +40,27 @@
   "example": "Entry Level Mandarin-English Interpreter",
   "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Lifelancer",
+  "jobs": 1,
+  "example": "CPS Quality Enablement Coordinator",
+  "link": "https://himalayas.app/companies/lifelancer/jobs/cps-quality-enablement-coordinator?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Livyo",
+  "jobs": 1,
+  "example": "Growth Intern (Remote, India)",
+  "link": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Luxury Presence",
+  "jobs": 1,
+  "example": "Junior Media Specialist",
+  "link": "https://jobicy.com/jobs/161793-junior-media-specialist-2",
+  "source": "Jobicy"
  },
  {
   "company": "Mindrift",
@@ -91,24 +84,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Percpktika Brand Lab",
-  "jobs": 1,
-  "example": "Business Development Internship",
-  "link": "https://himalayas.app/companies/percpktika-brand-lab/jobs/business-development-internship?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Pixellot",
   "jobs": 1,
   "example": "Operations Coordinator Basketball Coverage",
   "link": "https://himalayas.app/companies/pixellot/jobs/operations-coordinator-basketball-coverage?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "PODCRAFT LABS PRIVATE LIMITED",
-  "jobs": 1,
-  "example": "Product Designer (0–2 Years)",
-  "link": "https://himalayas.app/companies/podcraft-labs-private-limited/jobs/product-designer-0-2-years?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -126,13 +105,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Stereoking",
-  "jobs": 1,
-  "example": "Remote Customer Service",
-  "link": "https://himalayas.app/companies/stereoking/jobs/remote-customer-service?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "SupplyHouse.com",
   "jobs": 1,
   "example": "Junior Accountant",
@@ -144,13 +116,6 @@
   "jobs": 1,
   "example": "Junior Industrial Designer",
   "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "TJX",
-  "jobs": 1,
-  "example": "Source to Contract Specialist",
-  "link": "https://himalayas.app/companies/tjx/jobs/source-to-contract-specialist-4915796166?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -183,10 +148,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "ZeroRisk Labs",
+  "company": "Xperteez Technology",
   "jobs": 1,
-  "example": "Cyber Security Intern",
-  "link": "https://himalayas.app/companies/zerorisk-labs/jobs/cyber-security-intern?utm_source=api",
+  "example": "🌍 Junior Machine Learning Engineer, Remote- Contract",
+  "link": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract?utm_source=api",
   "source": "Himalayas"
  }
 ]
