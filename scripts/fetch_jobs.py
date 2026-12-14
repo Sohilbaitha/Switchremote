@@ -62,7 +62,7 @@ CRYPTO_BODY = re.compile(r"crypto|bitcoin|blockchain|web3|\bdefi\b|ethereum|sola
 ANNOTATION = re.compile(r"annotat|data[- ]?label|\blabell?(er|ers|ing)\b|\bai (trainer|tutor|rater)s?\b|"
                         r"\braters?\b|search (quality )?evaluator|\brlhf\b|data collection|ai data|"
                         r"\bevaluators?\b|\bassessors?\b|ai (content )?review|content reviewer|"
-                        r"ai training|training data|transcri(ber|ption)", re.I)
+                        r"ai training|training data|transcri(ber|ption)|(data|video|audio|selfie|collection) contributor", re.I)
 # Tutoring and teaching-English-online gigs are left out too
 TUTOR = re.compile(r"\btutor(s|ing)?\b|teach(ing)? english|english teacher|esl teacher|"
                    r"online (english )?teacher|language teacher", re.I)
