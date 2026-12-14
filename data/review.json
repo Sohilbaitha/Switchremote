@@ -1,19 +1,5 @@
 [
  {
-  "company": "Abbott",
-  "jobs": 1,
-  "example": "Clinical & Therapy Development Specialist",
-  "link": "https://himalayas.app/companies/abbott/jobs/clinical-therapy-development-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Atlys",
-  "jobs": 1,
-  "example": "Growth Intern",
-  "link": "https://himalayas.app/companies/atlys/jobs/growth-intern-2609981605?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Bosch Group",
   "jobs": 1,
   "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -21,24 +7,45 @@
   "source": "Himalayas"
  },
  {
-  "company": "Clera",
+  "company": "etaily",
   "jobs": 1,
-  "example": "Sales Development Associate",
-  "link": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
+  "example": "Video Editor",
+  "link": "https://himalayas.app/companies/etaily/jobs/video-editor?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "Expedock",
   "jobs": 1,
-  "example": "Healthcare Claims Specialist",
-  "link": "https://himalayas.app/companies/expedock/jobs/healthcare-claims-specialist?utm_source=api",
+  "example": "Selfie Video Collection Contributor",
+  "link": "https://himalayas.app/companies/expedock/jobs/selfie-video-collection-contributor?utm_source=api",
   "source": "Himalayas"
  },
  {
-  "company": "Finmid",
+  "company": "Ignitvio",
   "jobs": 1,
-  "example": "Entrepreneur in Residence Intern - Ops Focus",
-  "link": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus?utm_source=api",
+  "example": "Sales Development Representative",
+  "link": "https://himalayas.app/companies/ignitvio/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Keepgo",
+  "jobs": 1,
+  "example": "Customer Support (SaaS/Ukraine only)",
+  "link": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Kreato Global",
+  "jobs": 1,
+  "example": "Entry Level Mandarin-English Interpreter",
+  "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Lifelancer",
+  "jobs": 1,
+  "example": "CPS Quality Enablement Coordinator",
+  "link": "https://himalayas.app/companies/lifelancer/jobs/cps-quality-enablement-coordinator?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -51,22 +58,100 @@
  {
   "company": "Luxury Presence",
   "jobs": 1,
-  "example": "Online Support Representative",
-  "link": "https://jobicy.com/jobs/158534-online-support-representative",
+  "example": "Junior Media Specialist",
+  "link": "https://jobicy.com/jobs/161793-junior-media-specialist-2",
   "source": "Jobicy"
  },
  {
-  "company": "SkyBlue Media",
+  "company": "Mindrift",
   "jobs": 1,
-  "example": "Sales & Brand Partnerships - Films, OTT & TV - Delhi / NCR",
-  "link": "https://himalayas.app/companies/skyblue-media/jobs/sales-brand-partnerships-films-ott-tv-delhi-ncr?utm_source=api",
+  "example": "Health Lab Test Results - Freelance Document Data Contributor",
+  "link": "https://himalayas.app/companies/mindrift/jobs/health-lab-test-results-freelance-document-data-contributor-8838138115?utm_source=api",
   "source": "Himalayas"
  },
  {
-  "company": "Snapscale",
+  "company": "Motorola Solutions",
   "jobs": 1,
-  "example": "Customer Service Representative (Spanish Bilingual)",
-  "link": "https://jobicy.com/jobs/142189-customer-service-representative-spanish-bilingual",
-  "source": "Jobicy"
+  "example": "Solutions Specialist I",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i-8522080334?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Motu Novu LLC",
+  "jobs": 2,
+  "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
+  "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Pixellot",
+  "jobs": 1,
+  "example": "Operations Coordinator Basketball Coverage",
+  "link": "https://himalayas.app/companies/pixellot/jobs/operations-coordinator-basketball-coverage?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Sika AG",
+  "jobs": 1,
+  "example": "Management Trainee – Target Market Flooring",
+  "link": "https://himalayas.app/companies/sika-ag/jobs/management-trainee-target-market-flooring?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Solvative",
+  "jobs": 1,
+  "example": "Junior Boomi Developer",
+  "link": "https://himalayas.app/companies/solvative/jobs/junior-boomi-developer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "SupplyHouse.com",
+  "jobs": 1,
+  "example": "Junior Accountant",
+  "link": "https://himalayas.app/companies/supplyhouse-com/jobs/junior-accountant-3628071017?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "SupportNinja",
+  "jobs": 1,
+  "example": "Junior Industrial Designer",
+  "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Vector Outsourcing Solutions Phils. Inc.",
+  "jobs": 1,
+  "example": "Medical Billing Specialist | Work from Home",
+  "link": "https://himalayas.app/companies/vector-outsourcing-solutions-phils-inc/jobs/medical-billing-specialist-work-from-home-9700503809?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
+  "company": "Volga Partners",
+  "jobs": 1,
+  "example": "Finance & Insurance SME - Customer Service Reps | T2",
+  "link": "https://himalayas.app/companies/volga-partners/jobs/finance-insurance-sme-customer-service-reps-t2?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Weekday",
+  "jobs": 1,
+  "example": "Talent Operations Intern",
+  "link": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Welo Global",
+  "jobs": 1,
+  "example": "Bellatrix: English > Indonesian Lyric Translation Reviewer",
+  "link": "https://himalayas.app/companies/welo-global/jobs/bellatrix-english-indonesian-lyric-translation-reviewer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Xperteez Technology",
+  "jobs": 1,
+  "example": "🌍 Junior Machine Learning Engineer, Remote- Contract",
+  "link": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract?utm_source=api",
+  "source": "Himalayas"
  }
 ]
