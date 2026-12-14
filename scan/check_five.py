@@ -6,7 +6,7 @@ src = open("scripts/fetch_jobs.py").read().split("\nif __name__")[0]
 src = src.split("\ndef main(")[0]
 ns = {"__name__": "fj", "__file__": "scripts/fetch_jobs.py"}
 exec(compile(src, "fetch_jobs.py", "exec"), ns)
-WANT = ["atlys", "bosch", "abbott", "luxury presence", "finmid"]
+WANT = ["luxury presence", "weekday", "motorola"]
 seen = set()
 def show(src_name, title, company, extra, desc):
     key = (company, title)
