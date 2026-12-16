@@ -71,6 +71,13 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
+  "company": "PATH",
+  "jobs": 1,
+  "example": "Data Analytics & AI Intern (Monitoring & Evaluation)",
+  "link": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Pixellot",
   "jobs": 1,
   "example": "Operations Coordinator Basketball Coverage",
