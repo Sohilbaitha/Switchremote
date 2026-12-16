@@ -28,6 +28,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Kodland",
+  "jobs": 1,
+  "example": "APAC | Roblox  ( Philippines,Indonesia,Malaysia )",
+  "link": "https://himalayas.app/companies/kodland/jobs/apac-roblox-philippines-indonesia-malaysia?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Kreato Global",
   "jobs": 1,
   "example": "Entry Level Mandarin-English Interpreter",
@@ -56,6 +63,13 @@
   "source": "Jobicy"
  },
  {
+  "company": "Motorola Solutions",
+  "jobs": 1,
+  "example": "Business Analyst - Intern",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/business-analyst-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Motu Novu LLC",
   "jobs": 2,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
@@ -69,13 +83,6 @@
   "link": "https://himalayas.app/companies/offshore-247-pty-ltd/jobs/smsf-administrator?utm_source=api",
   "source": "Himalayas",
   "note": "name looks like a staffing or outsourcing agency"
- },
- {
-  "company": "PATH",
-  "jobs": 1,
-  "example": "Data Analytics & AI Intern (Monitoring & Evaluation)",
-  "link": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
-  "source": "Himalayas"
  },
  {
   "company": "Pixellot",
