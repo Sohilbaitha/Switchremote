@@ -14,6 +14,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Foxelli Group",
+  "jobs": 1,
+  "example": "Customer Support & Sales Agent | E-commerce | Remote",
+  "link": "https://himalayas.app/companies/foxelli-group/jobs/customer-support-sales-agent-e-commerce-remote-2668814381?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
@@ -35,13 +42,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Kreato Global",
-  "jobs": 1,
-  "example": "Entry Level Mandarin-English Interpreter",
-  "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Luxury Presence",
   "jobs": 1,
   "example": "Junior Media Specialist",
@@ -50,9 +50,9 @@
  },
  {
   "company": "Motorola Solutions",
-  "jobs": 4,
-  "example": "Internship Trainee - Data Infrastructure",
-  "link": "https://himalayas.app/companies/motorola-solutions/jobs/internship-trainee-data-infrastructure?utm_source=api",
+  "jobs": 5,
+  "example": "GenAI & Machine Learning Intern",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/genai-machine-learning-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -96,13 +96,6 @@
   "jobs": 1,
   "example": "Junior Industrial Designer",
   "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Vahan",
-  "jobs": 1,
-  "example": "Graphic Design Intern",
-  "link": "https://himalayas.app/companies/vahan/jobs/graphic-design-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
