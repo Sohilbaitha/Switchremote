@@ -42,13 +42,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Livyo",
-  "jobs": 1,
-  "example": "Growth Intern (Remote, India)",
-  "link": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Luxury Presence",
   "jobs": 1,
   "example": "Junior Media Specialist",
@@ -57,9 +50,9 @@
  },
  {
   "company": "Motorola Solutions",
-  "jobs": 2,
-  "example": "Oracle Incentive compensation Trainee",
-  "link": "https://himalayas.app/companies/motorola-solutions/jobs/oracle-incentive-compensation-trainee?utm_source=api",
+  "jobs": 4,
+  "example": "Internship Trainee - Data Infrastructure",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/internship-trainee-data-infrastructure?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -103,6 +96,13 @@
   "jobs": 1,
   "example": "Junior Industrial Designer",
   "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Vahan",
+  "jobs": 1,
+  "example": "Graphic Design Intern",
+  "link": "https://himalayas.app/companies/vahan/jobs/graphic-design-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
