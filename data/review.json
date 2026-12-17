@@ -7,6 +7,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Deccan AI",
+  "jobs": 2,
+  "example": "Native Canadian French Speakers - Remote Freelance Project",
+  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "etaily",
   "jobs": 1,
   "example": "Video Editor",
@@ -30,7 +37,7 @@
  {
   "company": "Keepgo",
   "jobs": 1,
-  "example": "Customer Support (SaaS/Ukraine only)",
+  "example": "Customer Support (SaaS only)",
   "link": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
   "source": "Himalayas"
  },
