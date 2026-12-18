@@ -1,16 +1,9 @@
 [
  {
-  "company": "Bosch Group",
-  "jobs": 1,
-  "example": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
-  "link": "https://himalayas.app/companies/bosch-group/jobs/digital-customer-service-center-specialist-mobility-aftermarket-division?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Deccan AI",
-  "jobs": 2,
-  "example": "Native Canadian French Speakers - Remote Freelance Project",
-  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project?utm_source=api",
+  "jobs": 8,
+  "example": "Native Australian English Speakers - Remote Freelance Project",
+  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-australian-english-speakers-remote-freelance-project-1697826395?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -21,24 +14,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Foxelli Group",
-  "jobs": 1,
-  "example": "Customer Support & Sales Agent | E-commerce | Remote",
-  "link": "https://himalayas.app/companies/foxelli-group/jobs/customer-support-sales-agent-e-commerce-remote-2668814381?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/ignitvio/jobs/sales-development-representative?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Keepgo",
-  "jobs": 1,
-  "example": "Customer Support (SaaS only)",
-  "link": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
   "source": "Himalayas"
  },
  {
