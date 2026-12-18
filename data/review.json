@@ -28,13 +28,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Luxury Presence",
-  "jobs": 1,
-  "example": "Junior Media Specialist",
-  "link": "https://jobicy.com/jobs/161793-junior-media-specialist-2",
-  "source": "Jobicy"
- },
- {
   "company": "Motorola Solutions",
   "jobs": 5,
   "example": "GenAI & Machine Learning Intern",
@@ -46,6 +39,13 @@
   "jobs": 2,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
   "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Netziah",
+  "jobs": 1,
+  "example": "Junior Video Editor (Remote – Philippines)",
+  "link": "https://himalayas.app/companies/netziah/jobs/junior-video-editor-remote-philippines?utm_source=api",
   "source": "Himalayas"
  },
  {
