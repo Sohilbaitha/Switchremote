@@ -180,8 +180,10 @@
     "Avery Dennison",
     "Babbel",
     "Backblaze",
+    "Bjak",
     "Bloomberg",
     "Booking.com",
+    "Bored Panda",
     "Bosch",
     "Branch International",
     "Buffer",
@@ -268,6 +270,7 @@
     "Lazada",
     "Lenovo",
     "Level AI",
+    "Luxury Presence",
     "Mastercard",
     "MAX Security Solutions",
     "Maya",
@@ -289,6 +292,8 @@
     "OpenSesame",
     "OpenTable",
     "Oracle",
+    "Outright International",
+    "Papaya Global",
     "PayMongo",
     "PayPal",
     "Paytm",
@@ -326,6 +331,7 @@
     "Tata Consultancy Services",
     "TCS",
     "Tech Mahindra",
+    "TechnologyAdvice",
     "Think Academy",
     "Think Academy US",
     "Thomson Reuters",
@@ -353,11 +359,6 @@
     "Zendesk",
     "Zoho",
     "Zomato",
-    "Zoom",
-    "Bjak",
-    "Papaya Global",
-    "Bored Panda",
-    "TechnologyAdvice",
-    "Outright International"
+    "Zoom"
   ]
 }
