@@ -21,6 +21,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "GE Vernova",
+  "jobs": 1,
+  "example": "GE Vernova Commercial Development Program - Vietnam - 2027",
+  "link": "https://himalayas.app/companies/ge-vernova/jobs/ge-vernova-commercial-development-program-vietnam-2027?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
@@ -39,13 +46,6 @@
   "jobs": 1,
   "example": "Entry Level Mandarin-English Interpreter",
   "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Motorola Solutions",
-  "jobs": 1,
-  "example": "Sales Cloud Intern",
-  "link": "https://himalayas.app/companies/motorola-solutions/jobs/sales-cloud-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
