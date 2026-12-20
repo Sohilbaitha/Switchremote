@@ -1,5 +1,12 @@
 [
  {
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "jobs": 1,
+  "example": "Product Security Engineer - Junior+",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Business Financial Group",
   "jobs": 1,
   "example": "Accounts Assistant",
@@ -8,9 +15,9 @@
  },
  {
   "company": "Deccan AI",
-  "jobs": 8,
-  "example": "Native Australian English Speakers - Remote Freelance Project",
-  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-australian-english-speakers-remote-freelance-project-1697826395?utm_source=api",
+  "jobs": 10,
+  "example": "Native Australian English Speakers - Remote Freelance Audio Project",
+  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-australian-english-speakers-remote-freelance-audio-project?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -39,13 +46,6 @@
   "jobs": 1,
   "example": "APAC | Roblox  ( Philippines,Indonesia,Malaysia )",
   "link": "https://himalayas.app/companies/kodland/jobs/apac-roblox-philippines-indonesia-malaysia?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Kreato Global",
-  "jobs": 1,
-  "example": "Entry Level Mandarin-English Interpreter",
-  "link": "https://himalayas.app/companies/kreato-global/jobs/entry-level-mandarin-english-interpreter?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -78,17 +78,24 @@
   "source": "Himalayas"
  },
  {
+  "company": "ProArch",
+  "jobs": 1,
+  "example": "Trainee Security Analyst",
+  "link": "https://himalayas.app/companies/proarch/jobs/trainee-security-analyst?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Rezifi",
+  "jobs": 8,
+  "example": "Fresher Content Writer",
+  "link": "https://himalayas.app/companies/rezifi/jobs/fresher-content-writer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Sika AG",
   "jobs": 1,
   "example": "Management Trainee – Target Market Flooring",
   "link": "https://himalayas.app/companies/sika-ag/jobs/management-trainee-target-market-flooring?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Solvative",
-  "jobs": 1,
-  "example": "Junior Boomi Developer",
-  "link": "https://himalayas.app/companies/solvative/jobs/junior-boomi-developer?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -99,10 +106,24 @@
   "source": "Himalayas"
  },
  {
+  "company": "The Lonely Entrepreneur",
+  "jobs": 2,
+  "example": "Small Business Sales Specialist",
+  "link": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Touch Support",
   "jobs": 1,
   "example": "Junior IT Support Specialist",
   "link": "https://himalayas.app/companies/touch-support/jobs/junior-it-support-specialist-9102585598?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Valsoft Corporation",
+  "jobs": 1,
+  "example": "Onboarding Specialist, Hotels (APAC, Full-time Contract)",
+  "link": "https://himalayas.app/companies/valsoft-corporation/jobs/onboarding-specialist-hotels-apac-full-time-contract?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -112,19 +133,5 @@
   "link": "https://himalayas.app/companies/vector-outsourcing-solutions-phils-inc/jobs/medical-billing-specialist-work-from-home-9700503809?utm_source=api",
   "source": "Himalayas",
   "note": "name looks like a staffing or outsourcing agency"
- },
- {
-  "company": "Weekday",
-  "jobs": 1,
-  "example": "Talent Operations Intern",
-  "link": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Xperteez Technology",
-  "jobs": 1,
-  "example": "🌍 Junior Machine Learning Engineer, Remote- Contract",
-  "link": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract?utm_source=api",
-  "source": "Himalayas"
  }
 ]
