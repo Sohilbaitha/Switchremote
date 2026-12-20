@@ -35,6 +35,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Give",
+  "jobs": 1,
+  "example": "Creative Intern",
+  "link": "https://himalayas.app/companies/give/jobs/creative-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Ignitvio",
   "jobs": 1,
   "example": "Sales Development Representative",
@@ -71,10 +78,24 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
+  "company": "PATH",
+  "jobs": 1,
+  "example": "Data Analytics & AI Intern (Monitoring & Evaluation)",
+  "link": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Pixellot",
   "jobs": 1,
   "example": "Operations Coordinator Basketball Coverage",
   "link": "https://himalayas.app/companies/pixellot/jobs/operations-coordinator-basketball-coverage?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Pontoon Solutions",
+  "jobs": 1,
+  "example": "Supplier Operations Advisor",
+  "link": "https://himalayas.app/companies/pontoon-solutions/jobs/supplier-operations-advisor?utm_source=api",
   "source": "Himalayas"
  },
  {
