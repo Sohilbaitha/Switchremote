@@ -56,6 +56,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Motorola Solutions",
+  "jobs": 1,
+  "example": "Solutions Specialist I",
+  "link": "https://himalayas.app/companies/motorola-solutions/jobs/solutions-specialist-i-4807056034?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Motu Novu LLC",
   "jobs": 2,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
@@ -81,7 +88,7 @@
   "company": "One World Global Services",
   "jobs": 1,
   "example": "Korean interpreter",
-  "link": "https://himalayas.app/companies/one-world-global-services/jobs/korean-interpreter-8673315014?utm_source=api",
+  "link": "https://himalayas.app/companies/one-world-global-services/jobs/korean-interpreter-1168568849?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -131,20 +138,6 @@
   "jobs": 2,
   "example": "Small Business Sales Specialist",
   "link": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Touch Support",
-  "jobs": 1,
-  "example": "Junior IT Support Specialist",
-  "link": "https://himalayas.app/companies/touch-support/jobs/junior-it-support-specialist-9102585598?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Unschool",
-  "jobs": 1,
-  "example": "Youth Influencer",
-  "link": "https://himalayas.app/companies/unschool/jobs/youth-influencer?utm_source=api",
   "source": "Himalayas"
  },
  {
