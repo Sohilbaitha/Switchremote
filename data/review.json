@@ -35,6 +35,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "FOURESS SYNERGY",
+  "jobs": 1,
+  "example": "Junior AI and Business Systems Associate",
+  "link": "https://himalayas.app/companies/fouress-synergy/jobs/junior-ai-and-business-systems-associate?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "GE Vernova",
   "jobs": 1,
   "example": "GE Vernova Commercial Development Program - Vietnam - 2027",
@@ -92,13 +99,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "PATH",
-  "jobs": 1,
-  "example": "Data Analytics & AI Intern (Monitoring & Evaluation)",
-  "link": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Pixellot",
   "jobs": 1,
   "example": "Operations Coordinator Basketball Coverage",
@@ -120,6 +120,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Satellite Office",
+  "jobs": 1,
+  "example": "L1 Service Desk Agent",
+  "link": "https://himalayas.app/companies/satellite-office/jobs/l1-service-desk-agent?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Sika AG",
   "jobs": 1,
   "example": "Management Trainee – Target Market Flooring",
@@ -127,17 +134,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "SupportNinja",
-  "jobs": 1,
-  "example": "Junior Industrial Designer",
-  "link": "https://himalayas.app/companies/supportninja/jobs/junior-industrial-designer?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "The Lonely Entrepreneur",
   "jobs": 2,
   "example": "Small Business Sales Specialist",
   "link": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "TransPerfect",
+  "jobs": 1,
+  "example": "Junior Instructional Designer",
+  "link": "https://himalayas.app/companies/transperfect/jobs/junior-instructional-designer?utm_source=api",
   "source": "Himalayas"
  },
  {
