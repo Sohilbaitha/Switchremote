@@ -482,8 +482,8 @@ def build(template, jobs, place, name, where):
     if place == "Internships":
         title = "Remote Internships for Freshers - Work From Home | Switchremote"
         h1 = "Remote internships"
-        desc = ("Remote and work from home internships for students and freshers in India, the Philippines, "
-                "Southeast Asia and worldwide. Free, no signup.")
+        desc = ("Remote and work from home internships for students and freshers around the world. "
+                "Free, no signup, updated every 6 hours.")
         sub = "Work-from-home internships for students and freshers. Free, no signup, and you apply on the company's own page."
     elif place == "Worldwide":
         title = "Remote Jobs for Freshers Worldwide - Work From Home | Switchremote"
