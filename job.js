@@ -183,6 +183,16 @@
       });
       box.append(ml);
     }
+    // Back to the full list for this job's country
+    var UP = { India: 'remote-jobs-india.html', Philippines: 'remote-jobs-philippines.html', Indonesia: 'remote-jobs-indonesia.html',
+      Vietnam: 'remote-jobs-vietnam.html', Malaysia: 'remote-jobs-malaysia.html', Thailand: 'remote-jobs-thailand.html' };
+    var home = j.countries.filter(function (c) { return UP[c]; })[0];
+    if (home) {
+      var up = el('p', 'jd-up'), ua = el('a', null, 'Remote jobs for freshers in ' + (home === 'Philippines' ? 'the Philippines' : home));
+      ua.href = UP[home];
+      up.append(ua);
+      box.append(up);
+    }
     if (window.track) track('job_view', { job_title: j.title, company: j.company, source: j.source });
   }
 

@@ -242,6 +242,8 @@ a.chip{text-decoration:none}
 
 /* job page */
 .jd{max-width:720px;margin:0 auto;padding:20px 0 12px}
+/* Keeps the footer below the screen while the job loads, so nothing jumps */
+.jd:has(.jd-back){min-height:100vh}
 .jd-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;color:#3d4954;font-size:.8125rem;font-weight:500;text-decoration:none}
 .jd-back::before{content:"";width:7px;height:7px;border-left:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
 .jd-back:hover{color:#000}
@@ -265,6 +267,8 @@ a.chip{text-decoration:none}
 .jd-tips ul{margin:0;padding-left:20px}
 .jd-tips li{margin-bottom:6px}
 .jd-more{display:grid;gap:10px}
+.jd-up{margin:22px 0 0;font-size:.875rem}
+.jd-up a{color:inherit;text-underline-offset:3px}
 .jd-row{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none;transition:border-color .2s}
 .jd-row:hover,.jd-row:focus-visible{border-color:var(--blue);outline:none}
 .jd-row-t{display:flex;flex-direction:column;min-width:0}

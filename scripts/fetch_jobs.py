@@ -289,10 +289,31 @@ def bad_link(*links):
 
 # ---------- small extras shown on the job page ----------
 
+# Headings that start the part about the job itself. Listings usually open with a company
+# introduction, which tells a job seeker nothing about the work. The first group is tried first.
+ROLE_STARTS = [re.compile(p) for p in (
+    r"(?:About (?:the|this) (?:[Rr]ole|[Jj]ob|[Pp]osition|[Oo]pportunity|[Ii]nternship)|(?:Role|Job|Position|Internship) (?:[Oo]verview|[Ss]ummary|[Pp]urpose)"
+    r"|ABOUT THE (?:ROLE|JOB|POSITION)|(?:ROLE|JOB|POSITION) (?:OVERVIEW|SUMMARY)|The (?:Role|Opportunity)|THE ROLE)\s*[:\-]?\s+(?=[A-Z\u2022])",
+    r"(?:What [Yy]ou(?:['\u2019]ll| [Ww]ill) (?:[Dd]o|[Bb]e [Dd]oing|[Ww]ork [Oo]n)|WHAT YOU(?:['\u2019]LL| WILL) (?:DO|BE DOING)"
+    r"|(?:Key |Your |Main |Core )?Responsibilities(?: [Ii]nclude)?|(?:KEY )?RESPONSIBILITIES|WHAT YOU\u2019LL BE RESPONSIBLE FOR)\s*[:\-]?\s+(?=[A-Z\u2022*\-])",
+)]
+
+
+def role_part(text):
+    """The listing from the point where it describes the job, or "" when that is not clear."""
+    for start in ROLE_STARTS:
+        m = start.search(text or "")
+        if m:
+            rest = re.sub(r"^[\s\u2022*\-]+", "", text[m.end():])
+            if len(rest) >= 60:
+                return re.sub(r"\s*[\u2022]\s*", " ", rest)
+    return ""
+
+
 def summary_of(text, limit=220):
     """A short extract from the listing, so people can decide whether to open it.
     Kept short on purpose: the full text stays with the employer or job board."""
-    t = re.sub(r"\s+", " ", text or "").strip()
+    t = re.sub(r"[\s\u2022]+", " ", text or "").strip()   # list dots read as clutter in a short extract
     if len(t) < 60:
         return ""
     if len(t) <= limit:
@@ -357,6 +378,7 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
         countries = countries_for(location)
         if not countries:
             return None
+        short = summary_of(role_part(full) or about or text)
         return {
             "title": title.strip(),
             "company": (company or "Company").strip(),
@@ -367,7 +389,7 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
             "rules": RULES,
             **({"logo": logo} if isinstance(logo, str) and logo.startswith("https://") else {}),
             **({"expires": parse_date(expires).isoformat()} if expires else {}),
-            **({"summary": summary_of(about or text)} if summary_of(about or text) else {}),
+            **({"summary": short} if short else {}),
             **({"kind": kind_of(kind)} if kind_of(kind) else {}),
             **({"pay": pay} if isinstance(pay, str) and pay else {}),
         }

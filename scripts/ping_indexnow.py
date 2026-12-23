@@ -6,11 +6,18 @@ the same key sits in a text file on the site, which proves the ping comes from t
 import json
 import re
 import urllib.request
+from datetime import datetime, timezone
 
 HOST = "switchremote.world"
 KEY = "c822d02a8cafe8e9a8d98aa83a5c0b54"
 
-urls = re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml", encoding="utf-8").read())
+# Only pages that changed today: IndexNow asks sites not to resend pages that stayed the same
+today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+urls = [u for u, day in re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", open("sitemap.xml", encoding="utf-8").read())
+        if day == today]
+if not urls:
+    print("IndexNow: nothing changed today")
+    raise SystemExit
 body = json.dumps({
     "host": HOST,
     "key": KEY,

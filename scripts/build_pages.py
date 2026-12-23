@@ -128,6 +128,14 @@ def short_title(j):
     return ", ".join(parts)
 
 
+def parent_page(j):
+    """The list this job belongs to: its country's page, or the page for jobs open to anyone."""
+    for place, name, where in PAGES:
+        if place in j.get("countries", []):
+            return ("Remote jobs for freshers worldwide" if place == "Worldwide" else f"Remote jobs for freshers {where}"), name
+    return "Remote jobs for freshers", "./"
+
+
 def search_title(title, company):
     """Page title for Google, kept short enough to show whole. The full job title,
     with every requirement, stays in the page heading and the description."""
@@ -209,6 +217,7 @@ def build_job_page(template, j, name):
     title = short_title(j)
     company = j.get("company", "")
     where = where_text(j)
+    up_name, up_page = parent_page(j)
     seo = search_title(title, company)
     full = seo.replace(" | Switchremote", "")
     desc = f"{title} at {company}. Remote job for freshers, {where}. Apply free on the company's own page."
@@ -227,19 +236,19 @@ def build_job_page(template, j, name):
              '<script type="application/ld+json">' + json.dumps({
                  "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                      {"@type": "ListItem", "position": 1, "name": "Switchremote", "item": SITE},
-                     {"@type": "ListItem", "position": 2, "name": title_safe(f"{title} at {company}"), "item": url}]},
+                     {"@type": "ListItem", "position": 2, "name": up_name, "item": SITE + up_page.replace("./", "")},
+                     {"@type": "ListItem", "position": 3, "name": title_safe(f"{title} at {company}"), "item": url}]},
                  ensure_ascii=False) + "</script>")
     rel = "noopener noreferrer nofollow"
     static = (f'<a class="jd-back" href="./">All jobs</a>'
               f'<h1>{escape(title)}</h1><p class="jd-co">{escape(company)}</p>'
               f'<p>Remote, {escape(where)}.</p>'
               + (f'<p>{escape(j["summary"])}</p>' if j.get("summary") else "")
-              + f'<a class="apply" href="{escape(j["url"], quote=True)}" target="_blank" rel="{rel}">Apply on the company site</a>')
+              + f'<a class="apply" href="{escape(j["url"], quote=True)}" target="_blank" rel="{rel}">Apply on the company site</a>'
+              + f'<p class="jd-up"><a href="{up_page}">{escape(up_name)}</a></p>')
     h = swap(h, r'<p class="status">Loading this job\.\.\.</p>', static)
     h = swap(h, r'<script src="job.js"></script>', f'<script>window.SR_JOB_ID={json.dumps(job_id(j))};</script>\n<script src="job.js"></script>')
-    path = ROOT / name
-    if not path.exists() or path.read_text(encoding="utf-8") != h:
-        path.write_text(h, encoding="utf-8")
+    save_page(name, h)
 
 
 def update_llms(jobs):
@@ -422,9 +431,21 @@ def build_home(jobs):
     html = path.read_text(encoding="utf-8")
     new = swap(html, LIST, '<main id="list">' + "".join(card(j) for j in jobs[:MAX_STATIC]) + "</main>")
     new = put_list_ld(new, list_ld(jobs[:MAX_STATIC], SITE, "Remote jobs for freshers"))
-    if new != html:
-        path.write_text(new, encoding="utf-8")
+    save_page("index.html", new)
     return min(len(jobs), MAX_STATIC)
+
+
+CHANGED = set()   # pages whose content changed in this run, for an honest "last changed" date in the sitemap
+STAMP = re.compile(r'"dateModified": "[^"]*"')
+
+
+def save_page(name, html):
+    """Write a page only when something on it changed, not just the time of the refresh."""
+    path = ROOT / name
+    if path.exists() and STAMP.sub("", path.read_text(encoding="utf-8")) == STAMP.sub("", html):
+        return
+    path.write_text(html, encoding="utf-8")
+    CHANGED.add(name)
 
 
 def swap(html, pattern, new):
@@ -541,7 +562,7 @@ def build(template, jobs, place, name, where):
     h = swap(h, LIST, '<main id="list">' + "".join(card(j) for j in rows) + "</main>")
     h = swap(h, r'<script src="app.js"></script>',
              f'<script>window.SR_PLACE={json.dumps(place)};</script>\n<script src="app.js"></script>')
-    (ROOT / name).write_text(h, encoding="utf-8")
+    save_page(name, h)
     return len(rows)
 
 
@@ -549,8 +570,9 @@ def write_sitemap(jobs=()):
     path = ROOT / "sitemap.xml"
     old = dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", path.read_text())) if path.exists() else {}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    urls = [(SITE, today, "daily", "1.0")]
-    urls += [(SITE + name, today, "daily", "0.8") for _, name, _ in PAGES]
+    changed = lambda name, url: today if name in CHANGED else old.get(url, today)
+    urls = [(SITE, changed("index.html", SITE), "daily", "1.0")]
+    urls += [(SITE + name, changed(name, SITE + name), "daily", "0.8") for _, name, _ in PAGES]
     for page, pri in (("post-a-job.html", "0.6"), ("companies.html", "0.6"), ("about.html", "0.5"),
                       ("contact.html", "0.4"), ("terms.html", "0.3"), ("privacy.html", "0.3"),
                       ("disclaimer.html", "0.3")):
@@ -559,7 +581,7 @@ def write_sitemap(jobs=()):
     for j in jobs:
         name = page_name(j)
         if name:
-            urls.append((SITE + name, (j.get("posted") or today)[:10], "weekly", "0.7"))
+            urls.append((SITE + name, changed(name, SITE + name), "weekly", "0.7"))
     body = "".join(
         f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{mod}</lastmod>\n"
         f"    <changefreq>{freq}</changefreq>\n    <priority>{pri}</priority>\n  </url>\n"
