@@ -44,13 +44,13 @@ for _name, _code, _words in WORLD:
 # Place names that contain another country's name, rewritten before we look for countries
 PLACE_FIXES = [(r"new mexico", "united states"), (r"new jersey", "united states"), (r"northern ireland", "united kingdom"),
                (r"papua new guinea", "papua-ng"), (r"equatorial guinea", "equatorial-g"), (r"guinea[- ]bissau", "bissau-g"),
-               (r"south sudan", "s-sudan"), (r"north korea", "n-korea"), (r"dr congo|democratic republic of the congo", "dr-congo"),
+               (r"south sudan", "southsudan"), (r"north korea", "northkorea"), (r"dr congo|democratic republic of the congo", "dr-congo"),
                (r"(atlanta|savannah|augusta),? georgia", "united states"), (r"georgia,? (usa?|united states)", "united states")]
 COUNTRIES["Papua New Guinea"] = ["papua-ng"]
 COUNTRIES["Equatorial Guinea"] = ["equatorial-g"]
 COUNTRIES["Guinea-Bissau"] = ["bissau-g"]
-COUNTRIES["South Sudan"] = ["s-sudan"]
-COUNTRIES["North Korea"] = ["n-korea"]
+COUNTRIES["South Sudan"] = ["southsudan"]
+COUNTRIES["North Korea"] = ["northkorea"]
 COUNTRIES["DR Congo"] = ["dr-congo"]
 GLOBAL = ["worldwide", "anywhere", "global"]
 # Asia-only jobs get their own honest label instead of "Anywhere in the World"
