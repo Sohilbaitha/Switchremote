@@ -118,6 +118,19 @@ def short_title(j):
     return ", ".join(parts)
 
 
+def search_title(title, company):
+    """Page title for Google, kept short enough to show whole. The full job title,
+    with every requirement, stays in the page heading and the description."""
+    brand = " | Switchremote"
+    full = title_safe(f"{title} at {company}") + " - remote job for freshers"
+    if len(full + brand) <= 70:
+        return full + brand
+    core = re.sub(r"\s*\([^)]*\)", "", title)
+    core = re.sub(r"[\s,-]*\b(fully )?remote\b\s*$", "", core, flags=re.I).strip(" ,-") or title
+    full = title_safe(f"{core} at {company}") + " - remote job for freshers"
+    return full + brand if len(full + brand) <= 70 else full
+
+
 def clean_title(t):
     t = re.sub(r"\s+-\s+", " ", t)                    # "Backend - Intern" reads as "Backend Intern"
     t = re.sub(r"\s*[\u2013\u2014]\s*", " - ", t)       # long dashes become a plain " - "
@@ -186,11 +199,12 @@ def build_job_page(template, j, name):
     title = short_title(j)
     company = j.get("company", "")
     where = where_text(j)
-    full = title_safe(f"{title} at {company}") + " - remote job for freshers"
-    desc = f"{title} at {company}. Remote work from home job for freshers, {where}. Free to apply on the company's own page, no signup."
+    seo = search_title(title, company)
+    full = seo.replace(" | Switchremote", "")
+    desc = f"{title} at {company}. Remote job for freshers, {where}. Apply free on the company's own page."
     url = SITE + name
     h = template
-    h = swap(h, r"<title>.*?</title>", f"<title>{escape(full)} | Switchremote</title>")
+    h = swap(h, r"<title>.*?</title>", f"<title>{escape(seo)}</title>")
     h = swap(h, r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow, max-image-preview:large">')
     h = swap(h, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{escape(desc, quote=True)}">')
     h = swap(h, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{escape(full, quote=True)}">')
@@ -302,7 +316,7 @@ def build_companies(jobs):
     url = SITE + "companies.html"
     title = "Remote Jobs for Freshers by Company | Switchremote"
     desc = (f"{len(names)} companies whose remote jobs for freshers we list on Switchremote, including Canonical, SAP, Paytm "
-            "and Canva. See which companies have remote fresher jobs and internships open right now.")
+            "and Canva. See which are hiring freshers now.")
     body = (f'<main class="wrap legal companies">\n  <h1>Companies on Switchremote</h1>\n'
             f'  <p>We list remote jobs for freshers from these {len(names)} companies whenever they have one open. '
             f'Tap a company with live jobs to see them, or tap any company below to open its official careers page.</p>\n'            f'  <p class="meta">Switchremote is not affiliated with, endorsed by or sponsored by any of these companies. '
@@ -458,20 +472,20 @@ def build(template, jobs, place, name, where):
     if place == "Internships":
         title = "Remote Internships for Freshers - Work From Home | Switchremote"
         h1 = "Remote internships"
-        desc = ("Remote and work from home internships for students and freshers in India, the Philippines, Southeast Asia "
-                "and worldwide. No experience needed. Free, no signup, updated every 6 hours.")
+        desc = ("Remote and work from home internships for students and freshers in India, the Philippines, "
+                "Southeast Asia and worldwide. Free, no signup.")
         sub = "Work-from-home internships for students and freshers. Free, no signup, and you apply on the company's own page."
     elif place == "Worldwide":
         title = "Remote Jobs for Freshers Worldwide - Work From Home | Switchremote"
         h1 = "Remote jobs for freshers, open to any country"
-        desc = ("Remote and work from home jobs for freshers in any country. Internships, trainee, graduate and "
-                "entry-level roles for people with little or no experience. Free, no signup, updated every 6 hours.")
+        desc = ("Remote and work from home jobs for freshers in any country. Internships and entry-level roles. "
+                "Free, no signup, updated every 6 hours.")
         sub = "Remote jobs open to freshers in any country. Free, no signup, and you apply on the company's own page."
     else:
         title = f"Remote Jobs for Freshers {where} - Work From Home | Switchremote"
         h1 = f"Remote jobs for freshers {where}"
-        desc = (f"Remote and work from home jobs for freshers {where}. Internships, trainee, graduate and entry-level "
-                "roles for people with little or no experience. Free, no signup, updated every 6 hours.")
+        desc = (f"Remote and work from home jobs for freshers {where}. Internships and entry-level roles. "
+                "Free, no signup, updated every 6 hours.")
         sub = f"Work-from-home jobs that freshers {where} can apply for. Free, no signup, and you apply on the company's own page."
     rows = [j for j in jobs if in_place(j, place)][:MAX_STATIC]
     crumbs = json.dumps({
