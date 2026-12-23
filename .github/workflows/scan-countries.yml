@@ -1,0 +1,20 @@
+name: Scan countries
+on:
+  push:
+    branches: [scan-countries]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/fetch_jobs.py
+      - run: |
+          python -c "
+          import json
+          print('RESULTJSON', open('data/jobs.json').read())
+          for x in json.load(open('data/review.json')): print('REVIEW', x['company'],'|',x['jobs'],'|',x['example'],'|',x.get('note',''))"
