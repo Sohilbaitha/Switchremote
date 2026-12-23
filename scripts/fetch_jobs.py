@@ -4,11 +4,16 @@ import io
 import json
 import os
 import re
+import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from world import WORLD
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "jobs.json"
@@ -31,6 +36,22 @@ COUNTRIES = {
     "India": ["india", "bengaluru", "bangalore", "mumbai", "delhi", "hyderabad",
               "pune", "chennai", "gurgaon", "gurugram", "noida"],
 }
+HOME_COUNTRIES = list(COUNTRIES)
+CODES = {"Indonesia": "ID", "Vietnam": "VN", "Malaysia": "MY", "Philippines": "PH", "Thailand": "TH", "India": "IN"}
+for _name, _code, _words in WORLD:
+    COUNTRIES[_name] = _words
+    CODES[_name] = _code
+# Place names that contain another country's name, rewritten before we look for countries
+PLACE_FIXES = [(r"new mexico", "united states"), (r"new jersey", "united states"), (r"northern ireland", "united kingdom"),
+               (r"papua new guinea", "papua-ng"), (r"equatorial guinea", "equatorial-g"), (r"guinea[- ]bissau", "bissau-g"),
+               (r"south sudan", "s-sudan"), (r"north korea", "n-korea"), (r"dr congo|democratic republic of the congo", "dr-congo"),
+               (r"(atlanta|savannah|augusta),? georgia", "united states"), (r"georgia,? (usa?|united states)", "united states")]
+COUNTRIES["Papua New Guinea"] = ["papua-ng"]
+COUNTRIES["Equatorial Guinea"] = ["equatorial-g"]
+COUNTRIES["Guinea-Bissau"] = ["bissau-g"]
+COUNTRIES["South Sudan"] = ["s-sudan"]
+COUNTRIES["North Korea"] = ["n-korea"]
+COUNTRIES["DR Congo"] = ["dr-congo"]
 GLOBAL = ["worldwide", "anywhere", "global"]
 # Asia-only jobs get their own honest label instead of "Anywhere in the World"
 ASIA = ["apac", "asia", "asia pacific", "asia-pacific", "southeast asia", "south east asia"]
@@ -119,6 +140,8 @@ def clean(text):
 
 def countries_for(location):
     t = (location or "").lower()
+    for pattern, plain in PLACE_FIXES:
+        t = re.sub(r"\b(" + pattern + r")\b", plain, t)
     found = [c for c, w in COUNTRIES.items() if has(t, w)]
     # "Anywhere in France" means France only, not the whole world
     t = re.sub(r"\banywhere in (?!the world)[a-z]+", " ", t)
@@ -390,6 +413,13 @@ def jobicy():
 # show the jobs only on our own site (never in feeds or on other platforms), remove expired jobs.
 HIMALAYAS = "https://himalayas.app/jobs/api"
 HIMALAYAS_PLACES = ["Indonesia", "Vietnam", "Malaysia", "Philippines", "Thailand", "India"]
+# Other countries that hire remotely most often. Jobs for the rest still arrive through the
+# newest-jobs list, the other feeds and the company career pages.
+HIMALAYAS_MORE = ["United States", "Canada", "United Kingdom", "Ireland", "Germany", "Netherlands", "France", "Spain",
+                  "Portugal", "Italy", "Poland", "Romania", "Ukraine", "Turkey", "Brazil", "Mexico", "Colombia",
+                  "Argentina", "Chile", "Peru", "Nigeria", "Kenya", "South Africa", "Egypt", "Ghana", "Pakistan",
+                  "Bangladesh", "Sri Lanka", "Nepal", "Singapore", "Japan", "South Korea", "Australia", "New Zealand",
+                  "United Arab Emirates"]
 
 
 def himalayas_get(url):
@@ -430,10 +460,12 @@ def himalayas():
 
 def himalayas_search():
     """Entry-level jobs for each of our countries, plus entry-level jobs open worldwide."""
-    queries = [("country=" + urllib.parse.quote(c)) for c in HIMALAYAS_PLACES] + ["worldwide=true"]
+    queries = [("country=" + urllib.parse.quote(c), 2) for c in HIMALAYAS_PLACES] + [("worldwide=true", 2)]
+    queries += [("country=" + urllib.parse.quote(c), 1) for c in HIMALAYAS_MORE]
     worked = 0
-    for q in queries:
-        for page in (1, 2):
+    for q, pages in queries:
+        for page in range(1, pages + 1):
+            time.sleep(0.6)   # go easy on their free API
             try:
                 d = himalayas_get(f"{HIMALAYAS}/search?{q}&seniority=Entry-level&sort=recent&page={page}")
             except Exception as e:
@@ -596,8 +628,7 @@ def recruitee(slug):
                    clean(j.get("description")) + " " + clean(j.get("requirements")), need_remote=True)
 
 
-SR_COUNTRIES = {"in": "India", "id": "Indonesia", "ph": "Philippines", "vn": "Vietnam",
-                "my": "Malaysia", "th": "Thailand"}
+SR_COUNTRIES = {code.lower(): name for name, code in CODES.items()}
 
 
 def smartrecruiters(slug):
@@ -635,7 +666,8 @@ def smartrecruiters(slug):
 EMPLOYER_MAX_AGE_DAYS = MAX_AGE_DAYS   # employer jobs follow the same 14-day rule
 FORM_COUNTRIES = {"worldwide": "Worldwide", "indonesia": "Indonesia", "vietnam": "Vietnam",
                   "malaysia": "Malaysia", "philippines": "Philippines",
-                  "thailand": "Thailand", "india": "India", "philipines": "Philippines"}
+                  "thailand": "Thailand", "india": "India", "philipines": "Philippines",
+                  **{name.lower().replace(" ", ""): name for name in CODES}}
 
 
 def get_text(url):
@@ -904,7 +936,10 @@ def main():
         return
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(
-        {"updated": datetime.now(timezone.utc).isoformat(), "jobs": jobs}, ensure_ascii=False))
+        {"updated": datetime.now(timezone.utc).isoformat(),
+         # Two-letter codes of the countries in this list, so the site can show their flags
+         "codes": {c: CODES[c] for j in jobs for c in j["countries"] if c in CODES},
+         "jobs": jobs}, ensure_ascii=False))
     print(len(jobs), "jobs saved")
     # Companies waiting for a check. Add a name to "approved_companies" in sources.json to show its jobs.
     REVIEW_OUT.write_text(json.dumps(

@@ -30,6 +30,7 @@ const PAGES = {
 // Each job feed asks us to credit it and link back, so the source label is a link
 const SOURCE_SITES = { Remotive: 'https://remotive.com', Jobicy: 'https://jobicy.com', Himalayas: 'https://himalayas.app', 'Remote OK': 'https://remoteok.com' };
 let jobs = [];
+let codes = {};
 // Country pages (remote-jobs-india.html and so on) set SR_PLACE so they open on that country
 const HOME = window.SR_PLACE || '';
 let place = HOME;
@@ -59,6 +60,7 @@ fetch('data/jobs.json?v=' + Date.now())
   .then(r => r.json())
   .then(d => {
     jobs = d.jobs || [];
+    codes = d.codes || {};
     // A saved job that is no longer listed (closed or past 14 days) is dropped from the saved list
     const live = new Set(jobs.map(jobId));
     saved.forEach(id => { if (!live.has(id)) saved.delete(id); });
@@ -83,7 +85,7 @@ fetch('data/jobs.json?v=' + Date.now())
   .catch(() => { statusEl.textContent = 'Could not load jobs. Please try again later.'; });
 
 function shareJob(j) {
-  const where = j.countries.includes('Worldwide') ? 'open to any country' : j.countries.map(placeName).join(', ');
+  const where = j.countries.includes('Worldwide') ? 'open to any country' : shortPlaces(j).join(', ');
   const url = 'https://switchremote.world/' + jobUrl(j);
   const text = j.title + ' at ' + j.company + ' (remote, ' + where + '). Free remote jobs for freshers on Switchremote.';
   if (window.track) track('share_click', { job_title: j.title, company: j.company });
@@ -151,6 +153,12 @@ function placeName(x) {
   return x === 'Worldwide' ? 'Any country' : x === 'Asia' ? 'Asia-Pacific' : x;
 }
 
+// A job open to many countries shows the first three; its own page lists them all
+function shortPlaces(j) {
+  const all = j.countries.map(placeName);
+  return all.length > 4 ? all.slice(0, 3).concat((all.length - 3) + ' more countries') : all;
+}
+
 function age(iso) {
   const d = Math.floor((Date.now() - new Date(iso)) / 864e5);
   return d <= 0 ? 'Today' : d + 'd';
@@ -197,14 +205,26 @@ const FLAGS_OK = (() => {
   return false;
 })();
 
+// Countries without a page of their own get a chip only while they have jobs
+function otherCountries() {
+  const n = {};
+  jobs.forEach(j => { if (j.countries.length <= 4) j.countries.forEach(c => { n[c] = (n[c] || 0) + 1; }); });
+  const flag = c => (codes[c] || '').replace(/./g, x => String.fromCodePoint(127397 + x.charCodeAt(0)));
+  return Object.keys(n).filter(c => !(c in PAGES) && c !== 'Asia')
+    .sort((a, b) => n[b] - n[a] || a.localeCompare(b)).slice(0, 8)
+    .map(c => [c, (flag(c) + ' ' + c).trim()]);
+}
+
 function drawChips() {
   chipsEl.replaceChildren();
-  const base = INTERN_PAGE ? [['Internships', 'All internships'], ...PLACES.slice(1)] : PLACES;
+  // The home and internships pages show every country that has jobs right now
+  const places = HOME && !INTERN_PAGE ? PLACES : [...PLACES.slice(0, -1), ...otherCountries(), PLACES[PLACES.length - 1]];
+  const base = INTERN_PAGE ? [['Internships', 'All internships'], ...places.slice(1)] : places;
   const all = saved.size ? [base[0], ['saved', 'Saved'], ...base.slice(1)] : base;
   all.forEach(([value, label]) => {
     // The chip for this page and "New today" filter in place. Every other chip opens that country's page.
     // On the internships page every chip filters in place.
-    const isLink = !INTERN_PAGE && value !== 'new' && value !== 'saved' && value !== HOME;
+    const isLink = !INTERN_PAGE && value !== 'new' && value !== 'saved' && value !== HOME && value in PAGES;
     const b = document.createElement(isLink ? 'a' : 'button');
     b.className = 'chip' + (value === place ? ' on' : '');
     if (isLink) {
@@ -303,7 +323,7 @@ function render() {
     tags.className = 'tags';
     tags.append(tag('Remote', true));
     if (j.kind) tags.append(tag(j.kind));
-    j.countries.forEach(x => tags.append(tag(placeName(x))));
+    shortPlaces(j).forEach(x => tags.append(tag(x)));
     tags.append(sourceTag(j.source));
     // The card opens the job page; applying happens there, next to the summary and safety tips
     const apply = document.createElement('a');

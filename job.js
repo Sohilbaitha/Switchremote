@@ -17,6 +17,10 @@
     if (text != null) e.textContent = text;
     return e;
   }
+  function shortPlaces(j) {
+    var all = j.countries.map(placeName);
+    return (all.length > 4 ? all.slice(0, 3).concat((all.length - 3) + ' more countries') : all).join(', ');
+  }
   function placeName(x) { return x === 'Worldwide' ? 'Any country' : x === 'Asia' ? 'Asia-Pacific' : x; }
   function days(iso) { return Math.floor((Date.now() - new Date(iso)) / 864e5); }
   function postedText(iso) {
@@ -173,7 +177,7 @@
         var a = el('a', 'jd-row');
         a.href = x.page || 'job.html?id=' + jobId(x);
         var t = el('span', 'jd-row-t');
-        t.append(el('b', null, x.title), el('span', null, x.company + ' · ' + x.countries.map(placeName).join(', ')));
+        t.append(el('b', null, x.title), el('span', null, x.company + ' · ' + shortPlaces(x)));
         a.append(avatar(x), t);
         ml.append(a);
       });

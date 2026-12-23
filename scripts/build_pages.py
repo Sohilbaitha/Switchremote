@@ -10,7 +10,11 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 from html import escape
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from world import WORLD
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://switchremote.world/"
@@ -44,6 +48,12 @@ def in_place(job, place):
     return place in c or "Worldwide" in c or "Asia" in c
 
 
+def short_places(countries):
+    """A job open to many countries shows the first three; its own page lists them all."""
+    names = [place_name(c) for c in countries]
+    return names[:3] + [f"{len(names) - 3} more countries"] if len(names) > 4 else names
+
+
 def place_name(x):
     return {"Worldwide": "Any country", "Asia": "Asia-Pacific"}.get(x, x)
 
@@ -69,7 +79,7 @@ def source_tag(source):
 OWN_SOURCES = {"Company site", "Employer"}
 TARGETS = ["India", "Philippines", "Indonesia", "Vietnam", "Malaysia", "Thailand"]
 COUNTRY_CODES = {"India": "IN", "Philippines": "PH", "Indonesia": "ID", "Vietnam": "VN",
-                 "Malaysia": "MY", "Thailand": "TH"}
+                 "Malaysia": "MY", "Thailand": "TH", **{name: code for name, code, _ in WORLD}}
 KEEP_DAYS = 14
 EMPLOYMENT = {"intern": "INTERN", "full": "FULL_TIME", "part": "PART_TIME", "contract": "CONTRACTOR",
               "temporary": "TEMPORARY", "freelance": "CONTRACTOR"}
@@ -145,7 +155,7 @@ def where_text(j):
         return "open to any country"
     if "Asia" in c:
         return "open across Asia-Pacific"
-    return "in " + ", ".join(c)
+    return "in " + ", ".join(short_places(c))
 
 
 def job_ld(j):
@@ -363,7 +373,7 @@ def build_job_pages(jobs):
 
 
 def card(j):
-    tags = "".join(f'<span class="tag">{escape(place_name(c))}</span>' for c in j.get("countries", []))
+    tags = "".join(f'<span class="tag">{escape(c)}</span>' for c in short_places(j.get("countries", [])))
     rel = "noopener" if j.get("source") == "Remote OK" else "noopener noreferrer nofollow"
     return (
         '<article class="job">'
