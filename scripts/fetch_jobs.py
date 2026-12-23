@@ -123,6 +123,10 @@ def commission_only(text):
     return bool(RECRUIT_EARN.search(text)) or (bool(COMMISSION_PAY.search(text)) and not FIXED_PAY.search(text))
 
 
+# Adverts for possible future jobs, with no open role behind them
+NOT_OPEN = re.compile(r"advertis\w+ potential (job|career|employment) opportunit|not an? (actual|active|current) (job )?(opening|vacancy)", re.I)
+
+
 def get(url, headers=None):
     req = urllib.request.Request(url, headers={**HEADERS, **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -344,7 +348,7 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
             return None
         body = (title + " " + full).lower()
         if not title_ok(title) or not level_ok(level) or has(body, BAD) or SCAM.search(body) or commission_only(body) or \
-                ANNOTATION_BODY.search(body) or CRYPTO_BODY.search(body):
+                ANNOTATION_BODY.search(body) or CRYPTO_BODY.search(body) or NOT_OPEN.search(body):
             return None
         # Read the whole listing (requirements are often near the end): fresher jobs only,
         # and nothing posted by an agency for a hidden "client"
