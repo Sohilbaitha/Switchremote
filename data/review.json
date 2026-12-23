@@ -14,13 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Business Financial Group",
-  "jobs": 1,
-  "example": "Accounts Assistant",
-  "link": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Deccan AI",
   "jobs": 10,
   "example": "Native Australian English Speakers - Remote Freelance Audio Project",
@@ -117,6 +110,13 @@
   "jobs": 1,
   "example": "L1 Service Desk Agent",
   "link": "https://himalayas.app/companies/satellite-office/jobs/l1-service-desk-agent?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Summa Linguae Technologies",
+  "jobs": 1,
+  "example": "Paid opportunity - Object Photography Collection (Mobile-Friendly)",
+  "link": "https://himalayas.app/companies/summa-linguae-technologies/jobs/paid-opportunity-object-photography-collection-mobile-friendly?utm_source=api",
   "source": "Himalayas"
  },
  {
