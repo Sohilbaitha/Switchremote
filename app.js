@@ -177,7 +177,7 @@ function tag(text, withSwitch) {
 }
 
 function sourceTag(source) {
-  if (source === 'Employer') return tag('Posted by employer');
+  if (source === 'Employer') { const t = tag('Posted by employer'); const st = document.createElement('i'); st.className = 'star'; t.prepend(st); return t; }
   const site = SOURCE_SITES[source];
   if (!site) return tag(source);
   const a = document.createElement('a');
