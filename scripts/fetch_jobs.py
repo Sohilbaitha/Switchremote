@@ -126,6 +126,28 @@ def commission_only(text):
 # Adverts for possible future jobs, with no open role behind them
 NOT_OPEN = re.compile(r"advertis\w+ potential (job|career|employment) opportunit|not an? (actual|active|current) (job )?(opening|vacancy)", re.I)
 
+# A training course is not a job: it says so itself, and it offers a certificate instead of pay
+NO_JOB_AT_END = re.compile(r"(program|programme|course|training) does not guarantee (you )?(a |any )?(job|employment|position|placement)", re.I)
+CERTIFICATE = re.compile(r"certificat", re.I)
+
+
+def is_course(body):
+    return bool(NO_JOB_AT_END.search(body) and CERTIFICATE.search(body))
+
+
+def readable(title):
+    """The site is in English, so a title in another script (Japanese, Arabic...) tells our readers nothing."""
+    letters = [c for c in title if c.isalpha()]
+    return bool(letters) and sum(ord(c) < 0x250 or 0x1E00 <= ord(c) < 0x1F00 for c in letters) * 2 >= len(letters)
+
+
+def tidy_title(title):
+    """Drop internal codes and office codes that some employers put in the title, e.g. "IND_75802732_"
+    at the start and "(Lagos, NG, 101001)" or "(IN, India, Virtual, APAC)" at the end."""
+    t = re.sub(r"^[A-Z]{2,4}_\d{4,}_\s*", "", title.strip())
+    t = re.sub(r"\s*\((?:[^()]*, [A-Z]{2}, [\d-]{3,}|[A-Z]{2}, [A-Z][a-z][^()]*, (?:Virtual|APAC|EMEA|NOAM|LATAM)[^()]*)\)$", "", t)
+    return t.strip() or title.strip()
+
 
 def get(url, headers=None):
     req = urllib.request.Request(url, headers={**HEADERS, **(headers or {})})
@@ -369,7 +391,8 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
             return None
         body = (title + " " + full).lower()
         if not title_ok(title) or not level_ok(level) or has(body, BAD) or SCAM.search(body) or commission_only(body) or \
-                ANNOTATION_BODY.search(body) or CRYPTO_BODY.search(body) or NOT_OPEN.search(body):
+                ANNOTATION_BODY.search(body) or CRYPTO_BODY.search(body) or NOT_OPEN.search(body) or \
+                is_course(body) or not readable(title):
             return None
         # Read the whole listing (requirements are often near the end): fresher jobs only,
         # and nothing posted by an agency for a hidden "client"
@@ -380,7 +403,7 @@ def make(title, company, location, url, posted, source, text, need_remote=False,
             return None
         short = summary_of(role_part(full) or about or text)
         return {
-            "title": title.strip(),
+            "title": tidy_title(title),
             "company": (company or "Company").strip(),
             "countries": countries,
             "url": url,

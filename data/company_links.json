@@ -11,6 +11,10 @@
   "domain": "adobe.com",
   "careers": "https://careers.adobe.com/"
  },
+ "Aflatoun International": {
+  "domain": "aflatoun.org",
+  "careers": "https://aflatoun.bamboohr.com/careers"
+ },
  "Agoda": {
   "domain": "agoda.com",
   "careers": "https://careersatagoda.com/"
@@ -55,6 +59,10 @@
   "domain": "archipelagointernational.com",
   "careers": "https://www.archipelagointernational.com/careers"
  },
+ "Arista Networks": {
+  "domain": "arista.com",
+  "careers": "https://www.arista.com/en/careers"
+ },
  "Asana": {
   "domain": "asana.com",
   "careers": "https://asana.com/jobs"
@@ -82,6 +90,10 @@
  "Backblaze": {
   "domain": "backblaze.com",
   "careers": "https://www.backblaze.com/company/jobs"
+ },
+ "BCD Travel": {
+  "domain": "bcdtravel.com",
+  "careers": "https://www.bcdtravel.com/jobs/"
  },
  "Bjak": {
   "domain": "bjak.my",
@@ -570,6 +582,10 @@
  "PriceLabs": {
   "domain": "pricelabs.co",
   "careers": "https://hello.pricelabs.co/careers/"
+ },
+ "ProArch": {
+  "domain": "proarch.com",
+  "careers": "https://www.proarch.com/career"
  },
  "PwC": {
   "domain": "pwc.com",

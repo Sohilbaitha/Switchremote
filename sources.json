@@ -62,7 +62,8 @@
     "https://jobs.ashbyhq.com/preply",
     "https://careers.smartrecruiters.com/Canva",
     "https://careers.smartrecruiters.com/Freshworks",
-    "https://apply.workable.com/bjak-1"
+    "https://apply.workable.com/bjak-1",
+    "https://apply.workable.com/proarch-3"
   ],
   "sheet": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQqZkwYt_DpIDUXIZtepwwSxzNdZWzCqWB48ysDd9mox7pyDhziRU8qaeiLZ2HYwtBeBiD_4d99Yxn/pub?gid=1560256108&single=true&output=csv",
   "blocked_companies": [
@@ -156,12 +157,14 @@
     "contentsquare": "contentsquare.com",
     "g2": "g2.com",
     "interview-kickstart": "interviewkickstart.com",
-    "bjak-1": "bjak.my"
+    "bjak-1": "bjak.my",
+    "proarch-3": "proarch.com"
   },
   "approved_companies": [
     "Accenture",
     "Acquia",
     "Adobe",
+    "Aflatoun International",
     "Agoda",
     "AirAsia",
     "Airbnb",
@@ -173,6 +176,7 @@
     "Anthropic",
     "Apollo.io",
     "Archipelago International",
+    "Arista Networks",
     "Asana",
     "Ashby",
     "Atlassian",
@@ -180,6 +184,7 @@
     "Avery Dennison",
     "Babbel",
     "Backblaze",
+    "BCD Travel",
     "Bjak",
     "Bloomberg",
     "Booking.com",
@@ -305,6 +310,7 @@
     "Postman",
     "Preply",
     "PriceLabs",
+    "ProArch",
     "PwC",
     "Razorpay",
     "Red Hat",
