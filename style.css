@@ -388,7 +388,7 @@ a.chip{text-decoration:none}
 [data-theme="dark"] .companies .co-logo{background:#0d2230;color:#6fcaff}
 
 /* Pay on the job card, only when the source states it */
-.job .pay{margin:4px 0 0;font-size:.875rem;font-weight:600;color:#000}
+.job .pay{margin:-2px 0 10px;font-size:.875rem;font-weight:600;color:#000}
 [data-theme="dark"] .job .pay{color:#fff}
 .job .actions .apply{flex:none;white-space:nowrap}
 @media (min-width:1100px){.job .actions{gap:10px}}
