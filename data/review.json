@@ -14,13 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "AIR",
-  "jobs": 1,
-  "example": "Analista de Sustentação AEM (Java /Vue.js) | Junior (Remoto)",
-  "link": "https://himalayas.app/companies/aircompany/jobs/analista-de-sustentacao-aem-java-vue-js-junior-remoto?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "All Right",
   "jobs": 1,
   "example": "Lehrkraft für deutschsprachige Probestunden",
@@ -56,10 +49,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Atento",
+  "company": "Asaas",
   "jobs": 1,
-  "example": "Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200",
-  "link": "https://himalayas.app/companies/atento/jobs/todo-remoto-solo-lunes-a-sabado-con-o-sin-experiencia-call-center-gana-s-200-9497630827?utm_source=api",
+  "example": "Analista de Pré-Vendas Júnior (Inbound)",
+  "link": "https://himalayas.app/companies/asaas/jobs/analista-de-pre-vendas-junior-inbound?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -182,17 +175,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Experian",
+  "jobs": 1,
+  "example": "Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres",
+  "link": "https://himalayas.app/companies/experian/jobs/desenvolvedora-python-junior-vaga-afirmativa-para-mulheres?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "FamFluence",
   "jobs": 1,
   "example": "Associate Talent Coordinator (Influencer Marketing)",
   "link": "https://himalayas.app/companies/famfluence/jobs/associate-talent-coordinator-influencer-marketing?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Feng Tao",
-  "jobs": 1,
-  "example": "Backoffice-Mitarbeiter / Büroassistenz (m/w/d) – Minijob im Homeoffice",
-  "link": "https://himalayas.app/companies/feng-tao/jobs/backoffice-mitarbeiter-buroassistenz-m-w-d-minijob-im-homeoffice?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -246,6 +239,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Hrmony",
+  "jobs": 1,
+  "example": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home",
+  "link": "https://himalayas.app/companies/hrmony/jobs/werkstudent-user-support-m-w-d-15-bis-20-std-woche-deutschlandweit-im-home?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "HypeOn AI",
   "jobs": 1,
   "example": "Founding GTM (Europe)",
@@ -295,13 +295,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "LeTueLezioni",
-  "jobs": 1,
-  "example": "Insegnante per Aiuto Compiti Matematica",
-  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-aiuto-compiti-matematica-1618679322?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Mindfuel",
   "jobs": 1,
   "example": "Working Student GTM & Outreach (f/m/x)",
@@ -334,13 +327,6 @@
   "jobs": 2,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
   "link": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "MTP Métodos e Tecnologia – Brasil",
-  "jobs": 1,
-  "example": "Analista QA Junior",
-  "link": "https://himalayas.app/companies/mtp-metodos-e-tecnologia-brasil/jobs/analista-qa-junior?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -405,13 +391,6 @@
   "jobs": 1,
   "example": "SOX Intern Summer 2027 (6 months)",
   "link": "https://himalayas.app/companies/parsons-corporation/jobs/sox-intern-summer-2027-6-months?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Partner Service SAC",
-  "jobs": 1,
-  "example": "Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-de-portabilidad-desde-casa-sin-experiencia-remoto-semi-full-o-full-tim-9342898672?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -490,6 +469,13 @@
   "jobs": 1,
   "example": "Junior DevOps Engineer (IoT)",
   "link": "https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/junior-devops-engineer-iot?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Snapscale",
+  "jobs": 1,
+  "example": "Customer Service Representative (Spanish Bilingual)  - Remote",
+  "link": "https://himalayas.app/companies/snapscale/jobs/customer-service-representative-spanish-bilingual-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -591,8 +577,15 @@
   "source": "Himalayas"
  },
  {
-  "company": "V360",
+  "company": "US HealthConnect",
   "jobs": 1,
+  "example": "Social Media Intern",
+  "link": "https://himalayas.app/companies/us-healthconnect/jobs/social-media-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "V360",
+  "jobs": 2,
   "example": "Analista de Suporte Junior",
   "link": "https://himalayas.app/companies/v360/jobs/analista-de-suporte-junior?utm_source=api",
   "source": "Himalayas"
@@ -618,6 +611,13 @@
   "link": "https://himalayas.app/companies/vector-outsourcing-solutions-phils-inc/jobs/medical-billing-specialist-work-from-home-9700503809?utm_source=api",
   "source": "Himalayas",
   "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
+  "company": "Vertis Digital",
+  "jobs": 1,
+  "example": "Intern - Business Analyst",
+  "link": "https://himalayas.app/companies/vertis-digital/jobs/intern-business-analyst?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Vetta Tecnologia",
