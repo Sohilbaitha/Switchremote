@@ -386,6 +386,3 @@ a.chip{text-decoration:none}
 @media (min-width:860px){.companies .co-all{columns:3}}
 [data-theme="dark"] .companies .co-all a,[data-theme="dark"] .companies .co-plain{color:#ededed}
 [data-theme="dark"] .companies .co-logo{background:#0d2230;color:#6fcaff}
-
-/* Star on jobs posted by the employer */
-.star{display:inline-block;flex:none;width:13px;height:13px;margin-right:5px;background:var(--blue);clip-path:polygon(50% 2%,63% 36%,98% 38%,70% 60%,80% 95%,50% 75%,20% 95%,30% 60%,2% 38%,37% 36%)}

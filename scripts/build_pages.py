@@ -64,7 +64,7 @@ SOURCE_SITES = {"Remotive": "https://remotive.com", "Jobicy": "https://jobicy.co
 
 def source_tag(source):
     if source == "Employer":
-        return '<span class="tag"><i class="star"></i>Posted by employer</span>'
+        return '<span class="tag">Posted by employer</span>'
     site = SOURCE_SITES.get(source)
     if not site:
         return f'<span class="tag">{escape(source)}</span>'
