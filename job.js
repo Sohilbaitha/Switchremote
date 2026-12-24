@@ -102,12 +102,11 @@
 
     // Every job shows the same six boxes in the same order. What the source does not tell us says so.
     var dl = el('dl', 'facts');
-    fact(dl, 'You can apply from', placesValue(j));
+    fact(dl, 'Location', placesValue(j));
     fact(dl, 'Job type', j.kind || 'See the listing');
     fact(dl, 'Pay', j.pay || 'See the listing');
     fact(dl, 'Posted', postedText(j.posted));
-    var left = KEEP_DAYS - days(j.posted);
-    fact(dl, 'On Switchremote for', left > 1 ? left + ' more days' : 'Last day today');
+    fact(dl, 'Listed until', new Date(new Date(j.posted).getTime() + KEEP_DAYS * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }));
     if (j.source === 'Employer') fact(dl, 'Source', 'Employer');
     else if (SOURCE_SITES[j.source]) {
       var s = el('a', null, j.source);
