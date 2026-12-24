@@ -267,7 +267,7 @@ def update_llms(jobs):
 # Names shown once even when the approved list has two spellings of the same company
 SAME_AS = {"Cengage": "Cengage Group", "Dell": "Dell Technologies", "PhysicsWallah": "Physics Wallah",
            "TCS": "Tata Consultancy Services", "Think Academy US": "Think Academy"}
-BOARD_NAMES = {"branch": "Branch International", "gohighlevel": "HighLevel", "contentsquare": "Contentsquare"}
+BOARD_NAMES = {"apollo": "Apollo.io", "branch": "Branch International", "gohighlevel": "HighLevel", "contentsquare": "Contentsquare"}
 
 
 def all_companies():

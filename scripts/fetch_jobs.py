@@ -576,7 +576,7 @@ NAMES = {"automatticcareers": "Automattic", "wikimedia": "Wikimedia Foundation",
          "hackerrank": "HackerRank",
          "interviewkickstart": "Interview Kickstart",
          "globalizationpartners": "Globalization Partners",
-         "apolloio": "Apollo.io",
+         "apollo": "Apollo.io",
          "cloudbeds": "Cloudbeds",
          "donorbox": "Donorbox",
          "thumbtack": "Thumbtack",
@@ -656,7 +656,14 @@ def ashby(slug):
 
 
 def workable(slug):
-    d = get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+    url = f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true"
+    try:
+        d = get(url)
+    except urllib.error.HTTPError as e:
+        if e.code != 429:
+            raise
+        time.sleep(30)   # asked too often: wait as requested and try once more
+        d = get(url)
     for j in d.get("jobs", []):
         loc = ", ".join(x for x in [j.get("city"), j.get("state"), j.get("country")] if x)
         if j.get("telecommuting"):

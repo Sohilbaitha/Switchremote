@@ -2,7 +2,6 @@
   "companies": [
     "https://job-boards.greenhouse.io/gitlab",
     "https://jobs.ashbyhq.com/elevenlabs",
-    "https://jobs.ashbyhq.com/deel",
     "https://jobs.ashbyhq.com/zapier",
     "https://jobs.lever.co/gohighlevel",
     "https://jobs.lever.co/Sprinto",
@@ -10,7 +9,6 @@
     "https://job-boards.greenhouse.io/remotecom",
     "https://apply.workable.com/pricelabs",
     "https://job-boards.greenhouse.io/canonical",
-    "https://job-boards.greenhouse.io/automatticcareers",
     "https://job-boards.greenhouse.io/wikimedia",
     "https://job-boards.greenhouse.io/mozilla",
     "https://jobs.ashbyhq.com/supabase",
@@ -31,7 +29,7 @@
     "https://job-boards.greenhouse.io/hackerrank",
     "https://jobs.ashbyhq.com/interview-kickstart",
     "https://job-boards.greenhouse.io/globalizationpartners",
-    "https://job-boards.greenhouse.io/apolloio",
+    "https://jobs.ashbyhq.com/apollo",
     "https://job-boards.greenhouse.io/cloudbeds",
     "https://job-boards.greenhouse.io/donorbox",
     "https://jobs.ashbyhq.com/thumbtack",
@@ -97,7 +95,6 @@
   "company_sites": {
     "gitlab": "gitlab.com",
     "elevenlabs": "elevenlabs.io",
-    "deel": "deel.com",
     "zapier": "zapier.com",
     "gohighlevel": "gohighlevel.com",
     "sprinto": "sprinto.com",
@@ -105,7 +102,6 @@
     "remotecom": "remote.com",
     "pricelabs": "pricelabs.co",
     "canonical": "canonical.com",
-    "automatticcareers": "automattic.com",
     "wikimedia": "wikimediafoundation.org",
     "mozilla": "mozilla.org",
     "supabase": "supabase.com",
@@ -125,7 +121,6 @@
     "workstream": "workstream.us",
     "hackerrank": "hackerrank.com",
     "globalizationpartners": "g-p.com",
-    "apolloio": "apollo.io",
     "cloudbeds": "cloudbeds.com",
     "donorbox": "donorbox.org",
     "thumbtack": "thumbtack.com",
@@ -158,7 +153,8 @@
     "g2": "g2.com",
     "interview-kickstart": "interviewkickstart.com",
     "bjak-1": "bjak.my",
-    "proarch-3": "proarch.com"
+    "proarch-3": "proarch.com",
+    "apollo": "apollo.io"
   },
   "approved_companies": [
     "Accenture",
