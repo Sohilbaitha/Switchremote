@@ -168,6 +168,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Evernest",
+  "jobs": 1,
+  "example": "Sales Development Representative",
+  "link": "https://himalayas.app/companies/evernest-co/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "ExB",
   "jobs": 1,
   "example": "Werkstudent Sales Development Representative (SDR) (m/w/d) | Hybrid oder remote",
@@ -642,6 +649,13 @@
   "jobs": 1,
   "example": "Junior Graphic Designer",
   "link": "https://himalayas.app/companies/wagepoint/jobs/junior-graphic-designer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "WinRed",
+  "jobs": 1,
+  "example": "Spring 2027 Part Time Intern",
+  "link": "https://himalayas.app/companies/winred/jobs/spring-2027-part-time-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
