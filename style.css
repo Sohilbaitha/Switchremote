@@ -254,13 +254,14 @@ a.chip{text-decoration:none}
 .jd .company{margin:0;font-size:.9375rem}
 .jd h2{margin:28px 0 8px;font-size:1.0625rem;color:#000}
 .jd-lead{margin:8px 0 18px;color:#3d4954}
-.facts{margin:18px 0 0;border-top:1px solid var(--line)}
-.facts div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
-.facts dt{font-size:.875rem;color:var(--muted)}
-.facts dd{margin:0;font-size:.875rem;font-weight:500;color:#000;overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.facts div{padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.facts dt{font-size:.75rem;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-weight:600;color:#000;overflow-wrap:anywhere}
+.facts div:has(.places[open]){grid-column:1/-1}
 .places summary{cursor:pointer}
-.places span{display:block;margin-top:6px;font-weight:400;color:var(--muted)}
-.jd-sum{margin:0;color:#1b1b1b;font-size:.9375rem}
+.places span{display:block;margin-top:6px;font-size:.8125rem;font-weight:400;color:var(--muted)}
+.jd-sum{margin:0;padding:14px 16px;border-left:3px solid var(--blue);border-radius:0 14px 14px 0;background:var(--tint);color:#1b1b1b;font-size:.9375rem}
 .jd-note{margin:8px 0 0;font-size:.8125rem;color:var(--muted)}
 .jd-actions{flex-wrap:wrap;margin-top:22px}
 .jd-actions .apply{padding:10px 22px;font-size:.9375rem}
@@ -279,7 +280,7 @@ a.chip{text-decoration:none}
 .jd-row-t span{font-size:.8125rem;color:var(--muted)}
 .jd > *{animation:rise .35s ease both}
 @media (prefers-reduced-motion:reduce){.jd > *{animation:none}}
-@media (min-width:700px){.jd{padding-top:32px}.jd h1{font-size:1.75rem}.facts div{grid-template-columns:160px minmax(0,1fr)}.jd-more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:700px){.jd{padding-top:32px}.jd h1{font-size:1.75rem}.facts{grid-template-columns:repeat(3,minmax(0,1fr))}.jd-more{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Card button opens the job page */
 .job .apply::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-top:2px solid #000;border-right:2px solid #000;transform:rotate(45deg) translateY(-1px)}
@@ -324,6 +325,7 @@ a.chip{text-decoration:none}
 [data-theme="dark"] .jd-sum{color:#ededed}
 [data-theme="dark"] .search input,[data-theme="dark"] .chip,[data-theme="dark"] .social a,[data-theme="dark"] .cookie,[data-theme="dark"] .cookie .no,
 [data-theme="dark"] .chip-new,[data-theme="dark"] .age.new,[data-theme="dark"] .share,[data-theme="dark"] .formbox,[data-theme="dark"] .ghost,
+[data-theme="dark"] .facts div{background:#121212}
 [data-theme="dark"] .social a,[data-theme="dark"] .cookie .no{color:#ededed}
 [data-theme="dark"] .chip.on,[data-theme="dark"] .chip.on.chip-new{background:#fff;border-color:#fff;color:#000}
 [data-theme="dark"] .chip.on span{color:#6b6b6b}

@@ -23,9 +23,9 @@
   }
   // Long country lists stay short, with the full list one tap away
   function placesValue(j) {
-    if (j.countries.length <= 4) return 'Remote, ' + shortPlaces(j);
+    if (j.countries.length <= 4) return shortPlaces(j);
     var d = el('details', 'places');
-    d.append(el('summary', null, 'Remote, ' + shortPlaces(j)), el('span', null, j.countries.map(placeName).join(', ')));
+    d.append(el('summary', null, shortPlaces(j)), el('span', null, j.countries.map(placeName).join(', ')));
     return d;
   }
   function placeName(x) { return x === 'Worldwide' ? 'Any country' : x === 'Asia' ? 'Asia-Pacific' : x; }
@@ -94,13 +94,20 @@
     head.append(avatar(j), hb);
     box.append(head);
 
-    // Every job shows the same six rows in the same order. What the source does not tell us says so.
+    var tags = el('div', 'tags');
+    if (days(j.posted) <= 0) tags.append(el('span', 'age new', 'New'));
+    var remote = el('span', 'tag'); remote.append(el('i', 'sw'), 'Remote'); tags.append(remote);
+    if (j.kind) tags.append(el('span', 'tag', j.kind));
+    box.append(tags);
+
+    // Every job shows the same six boxes in the same order. What the source does not tell us says so.
     var dl = el('dl', 'facts');
-    fact(dl, 'Location', placesValue(j));
+    fact(dl, 'You can apply from', placesValue(j));
     fact(dl, 'Job type', j.kind || 'See the listing');
     fact(dl, 'Pay', j.pay || 'See the listing');
     fact(dl, 'Posted', postedText(j.posted));
-    fact(dl, 'Listed until', new Date(new Date(j.posted).getTime() + KEEP_DAYS * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }));
+    var left = KEEP_DAYS - days(j.posted);
+    fact(dl, 'On Switchremote for', left > 1 ? left + ' more days' : 'Last day today');
     if (j.source === 'Employer') fact(dl, 'Source', 'The employer, reviewed by us');
     else if (SOURCE_SITES[j.source]) {
       var s = el('a', null, j.source);
@@ -111,7 +118,7 @@
     box.append(dl);
 
     box.append(el('h2', null, 'About this job'));
-    if (j.summary) box.append(el('p', 'jd-sum', j.summary));
+    if (j.summary) box.append(el('blockquote', 'jd-sum', j.summary));
     box.append(el('p', 'jd-note', 'Open the original listing to read the full details, requirements and how to apply.'));
 
     var act = el('div', 'actions jd-actions');
