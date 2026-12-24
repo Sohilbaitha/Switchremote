@@ -21,6 +21,13 @@
     var all = j.countries.map(placeName);
     return (all.length > 4 ? all.slice(0, 3).concat((all.length - 3) + ' more countries') : all).join(', ');
   }
+  // Long country lists stay short, with the full list one tap away
+  function placesValue(j) {
+    if (j.countries.length <= 4) return 'Remote, ' + shortPlaces(j);
+    var d = el('details', 'places');
+    d.append(el('summary', null, 'Remote, ' + shortPlaces(j)), el('span', null, j.countries.map(placeName).join(', ')));
+    return d;
+  }
   function placeName(x) { return x === 'Worldwide' ? 'Any country' : x === 'Asia' ? 'Asia-Pacific' : x; }
   function days(iso) { return Math.floor((Date.now() - new Date(iso)) / 864e5); }
   function postedText(iso) {
@@ -87,35 +94,25 @@
     head.append(avatar(j), hb);
     box.append(head);
 
-    var tags = el('div', 'tags');
-    if (days(j.posted) <= 0) tags.append(el('span', 'age new', 'New'));
-    var remote = el('span', 'tag'); remote.append(el('i', 'sw'), 'Remote'); tags.append(remote);
-    if (j.kind) tags.append(el('span', 'tag', j.kind));
-    box.append(tags);
-
+    // Every job shows the same six rows in the same order. What the source does not tell us says so.
     var dl = el('dl', 'facts');
-    fact(dl, 'You can apply from', j.countries.map(placeName).join(', '));
-    fact(dl, 'Pay (as the source states it)', j.pay || '');
+    fact(dl, 'Location', placesValue(j));
+    fact(dl, 'Job type', j.kind || 'See the listing');
+    fact(dl, 'Pay', j.pay || 'See the listing');
     fact(dl, 'Posted', postedText(j.posted));
-    var left = KEEP_DAYS - days(j.posted);
-    fact(dl, 'On Switchremote for', left > 1 ? left + ' more days' : 'Last day today');
-    if (j.source === 'Employer') fact(dl, 'Listed by', 'The employer, reviewed by us');
+    fact(dl, 'Listed until', new Date(new Date(j.posted).getTime() + KEEP_DAYS * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }));
+    if (j.source === 'Employer') fact(dl, 'Source', 'The employer, reviewed by us');
     else if (SOURCE_SITES[j.source]) {
       var s = el('a', null, j.source);
       s.href = SOURCE_SITES[j.source]; s.target = '_blank';
       s.rel = j.source === 'Remote OK' ? 'noopener' : 'noopener noreferrer';
-      fact(dl, 'Found on', s);
-    } else fact(dl, 'Found on', "The company's own careers page");
+      fact(dl, 'Source', s);
+    } else fact(dl, 'Source', "The company's careers page");
     box.append(dl);
 
-    if (j.summary) {
-      box.append(el('h2', null, 'A quick look'));
-      box.append(el('blockquote', 'jd-sum', j.summary));
-      box.append(el('p', 'jd-note', 'This is a short extract from the original listing. Open the listing to read the full details, requirements and how to apply.'));
-    } else {
-      box.append(el('h2', null, 'About this job'));
-      box.append(el('p', 'jd-note', 'Open the original listing to read the full details, requirements and how to apply.'));
-    }
+    box.append(el('h2', null, 'About this job'));
+    if (j.summary) box.append(el('p', 'jd-sum', j.summary));
+    box.append(el('p', 'jd-note', 'Open the original listing to read the full details, requirements and how to apply.'));
 
     var act = el('div', 'actions jd-actions');
     var apply = el('a', 'apply', applyLabel(j));
