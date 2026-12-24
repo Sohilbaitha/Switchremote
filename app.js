@@ -177,7 +177,7 @@ function tag(text, withSwitch) {
 }
 
 function sourceTag(source) {
-  if (source === 'Employer') return tag('Posted by employer');
+  if (source === 'Employer') { const t = tag('Direct from employer'); t.classList.add('tag-emp'); return t; }
   const site = SOURCE_SITES[source];
   if (!site) return tag(source);
   const a = document.createElement('a');
@@ -277,7 +277,7 @@ function render() {
   firstPaint = false;
   rows.forEach((j, n) => {
     const card = document.createElement('article');
-    card.className = 'job';
+    card.className = j.source === 'Employer' ? 'job emp' : 'job';
     card.style.setProperty('--n', Math.min(n, 11));
     // Tapping the card (not a button or link inside it) opens the job page
     card.addEventListener('click', e => { if (!e.target.closest('a,button')) location.href = jobUrl(j); });

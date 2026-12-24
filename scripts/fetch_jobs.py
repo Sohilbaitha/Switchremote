@@ -907,6 +907,24 @@ def final_pass(all_jobs, cfg, now):
     return clean_jobs
 
 
+EMPLOYER_TOP_DAYS = 3
+
+
+def employers_first(jobs, now):
+    """Jobs sent in by employers stay at the top for their first days on the site, newest first.
+    "live" is when the job first appeared here, so time spent waiting for our review does not count."""
+    old = {}
+    try:
+        old = {j["url"]: j.get("live") for j in json.loads(OUT.read_text())["jobs"] if j.get("source") == "Employer"}
+    except Exception:
+        pass
+    for j in jobs:
+        if j.get("source") == "Employer":
+            j["live"] = old.get(j["url"]) or now.isoformat()
+    top = [j for j in jobs if j.get("live") and now - parse_date(j["live"]) < timedelta(days=EMPLOYER_TOP_DAYS)]
+    return top + [j for j in jobs if j not in top]
+
+
 def main():
     cfg = json.loads(SOURCES.read_text())
     tasks = [("Remotive", remotive), ("Jobicy", jobicy), ("Himalayas", himalayas),
@@ -994,7 +1012,7 @@ def main():
             print("Could not read old jobs:", e)
     print(f"Kept {carried} jobs from earlier refreshes, removed {closed} that have closed")
 
-    jobs = final_pass(found.values(), cfg, now)[:MAX_JOBS]
+    jobs = employers_first(final_pass(found.values(), cfg, now), now)[:MAX_JOBS]
     if (succeeded == 0 or not jobs) and OUT.exists():
         print("No sources worked or nothing matched, keeping the old file.")
         return

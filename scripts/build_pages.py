@@ -64,7 +64,7 @@ SOURCE_SITES = {"Remotive": "https://remotive.com", "Jobicy": "https://jobicy.co
 
 def source_tag(source):
     if source == "Employer":
-        return '<span class="tag">Posted by employer</span>'
+        return '<span class="tag tag-emp">Direct from employer</span>'
     site = SOURCE_SITES.get(source)
     if not site:
         return f'<span class="tag">{escape(source)}</span>'
@@ -386,7 +386,7 @@ def card(j):
     tags = "".join(f'<span class="tag">{escape(c)}</span>' for c in short_places(j.get("countries", [])))
     rel = "noopener" if j.get("source") == "Remote OK" else "noopener noreferrer nofollow"
     return (
-        '<article class="job">'
+        f'<article class="job{" emp" if j.get("source") == "Employer" else ""}">'
         f'<div class="av">{escape((j.get("company") or "?").strip()[:1].upper())}</div>'
         '<div class="body">'
         + (f'<div class="top"><h2><a href="{page_name(j)}">{escape(j["title"])}</a></h2></div>' if page_name(j)
