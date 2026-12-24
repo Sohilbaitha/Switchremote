@@ -391,3 +391,5 @@ a.chip{text-decoration:none}
 .job.emp{border:1.5px solid var(--blue);border-radius:16px}
 @media (max-width:699px){.job.emp{margin:6px -10px 10px;padding:16px 10px}}
 .tag.tag-emp,[data-theme="dark"] .tag.tag-emp{border-color:var(--blue);background:var(--blue);color:#000;font-weight:600}
+.job .actions .apply{flex:none;white-space:nowrap}
+@media (min-width:1100px){.job .actions{gap:10px}}
