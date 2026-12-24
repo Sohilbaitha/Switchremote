@@ -258,10 +258,14 @@ a.chip{text-decoration:none}
 .facts div{padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
 .facts dt{font-size:.75rem;color:var(--muted)}
 .facts dd{margin:2px 0 0;font-weight:600;color:#000;overflow-wrap:anywhere}
+.facts div:has(.places[open]){grid-column:1/-1}
+.places summary{cursor:pointer}
+.places span{display:block;margin-top:6px;font-size:.8125rem;font-weight:400;color:var(--muted)}
 .jd-sum{margin:0;padding:14px 16px;border-left:3px solid var(--blue);border-radius:0 14px 14px 0;background:var(--tint);color:#1b1b1b;font-size:.9375rem}
 .jd-note{margin:8px 0 0;font-size:.8125rem;color:var(--muted)}
 .jd-actions{flex-wrap:wrap;margin-top:22px}
 .jd-actions .apply{padding:10px 22px;font-size:.9375rem}
+@media (max-width:699px){.jd-actions .apply{flex:1 0 100%;text-align:center;justify-content:center}}
 .jd-tips{margin-top:28px;padding:4px 18px 16px;border:1px solid var(--line);border-radius:16px}
 .jd-tips h2{margin-top:16px}
 .jd-tips ul{margin:0;padding-left:20px}
