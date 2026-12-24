@@ -108,13 +108,13 @@
     fact(dl, 'Posted', postedText(j.posted));
     var left = KEEP_DAYS - days(j.posted);
     fact(dl, 'On Switchremote for', left > 1 ? left + ' more days' : 'Last day today');
-    if (j.source === 'Employer') fact(dl, 'Source', 'The employer, reviewed by us');
+    if (j.source === 'Employer') fact(dl, 'Source', 'Employer');
     else if (SOURCE_SITES[j.source]) {
       var s = el('a', null, j.source);
       s.href = SOURCE_SITES[j.source]; s.target = '_blank';
       s.rel = j.source === 'Remote OK' ? 'noopener' : 'noopener noreferrer';
       fact(dl, 'Source', s);
-    } else fact(dl, 'Source', "The company's careers page");
+    } else fact(dl, 'Source', 'Careers page');
     box.append(dl);
 
     box.append(el('h2', null, 'About this job'));
