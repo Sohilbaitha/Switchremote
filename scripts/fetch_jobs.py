@@ -768,8 +768,16 @@ def employer_sheet(url):
         posted = sheet_date(stamp)
         if posted < cutoff:
             continue
+        # Pay written inside the title, e.g. "Data Analyst Intern (paid, INR 45,000 a month)", goes in the pay line
+        pay = ""
+        m = re.search(r"\s*\(([^()]*\b(?:INR|USD|EUR|Rs\.?|IDR|PHP|VND|MYR|THB)\s*\d[^()]*)\)\s*$", title, re.I)
+        if m:
+            pay = re.sub(r"^\s*paid\s*[,:-]?\s*", "", m.group(1), flags=re.I).strip()
+            title = title[:m.start()].strip()
         yield {"title": title, "company": company, "countries": [place], "url": link,
-               "posted": posted.isoformat(), "source": "Employer"}
+               "posted": posted.isoformat(), "source": "Employer",
+               **({"pay": pay} if pay else {}),
+               **({"kind": "Internship"} if re.search(r"\bintern(ship)?\b", title, re.I) else {})}
 
 
 READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,

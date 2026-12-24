@@ -115,6 +115,7 @@ def page_name(j):
 def title_safe(t):
     """Titles shown in Google: no commas and no long dashes, only " - " and " | "."""
     t = re.sub(r"\s*[\u2013\u2014]\s*", " - ", t)
+    t = re.sub(r"(?<=\d),(?=\d{2,3}\b)", "", t)          # 45,000 stays one number: 45000
     t = re.sub(r"\s*,\s*", " - ", t)
     return re.sub(r"\s{2,}", " ", t).strip()
 
