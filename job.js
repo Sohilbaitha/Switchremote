@@ -107,7 +107,7 @@
     fact(dl, 'Pay', j.pay || 'See the listing');
     fact(dl, 'Posted', postedText(j.posted));
     fact(dl, 'Listed until', new Date(new Date(j.posted).getTime() + KEEP_DAYS * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }));
-    if (j.source === 'Employer') { var em = el('span'); em.append(el('i', 'star'), 'Employer'); fact(dl, 'Source', em); }
+    if (j.source === 'Employer') fact(dl, 'Source', 'Employer');
     else if (SOURCE_SITES[j.source]) {
       var s = el('a', null, j.source);
       s.href = SOURCE_SITES[j.source]; s.target = '_blank';
