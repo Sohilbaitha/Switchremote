@@ -484,13 +484,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Snapscale",
-  "jobs": 1,
-  "example": "Customer Service Representative (Spanish Bilingual)  - Remote",
-  "link": "https://himalayas.app/companies/snapscale/jobs/customer-service-representative-spanish-bilingual-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Spieldenner Financial Group",
   "jobs": 1,
   "example": "Entry Level Sales (WFH)",
@@ -635,6 +628,13 @@
   "jobs": 2,
   "example": "Analista DevOps Junior",
   "link": "https://himalayas.app/companies/vetta-tecnologia/jobs/analista-devops-junior?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Virtual Construction Assistants",
+  "jobs": 1,
+  "example": "Accounting Assistant (Construction)",
+  "link": "https://himalayas.app/companies/virtual-construction-assistants/jobs/accounting-assistant-construction?utm_source=api",
   "source": "Himalayas"
  },
  {
