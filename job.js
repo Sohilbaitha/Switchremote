@@ -98,7 +98,7 @@
     if (days(j.posted) <= 0) tags.append(el('span', 'age new', 'New'));
     var remote = el('span', 'tag'); remote.append(el('i', 'sw'), 'Remote'); tags.append(remote);
     if (j.kind) tags.append(el('span', 'tag', j.kind));
-    if (j.source === 'Employer') tags.append(el('span', 'tag tag-emp', 'Direct from employer'));
+    if (j.source === 'Employer') tags.append(el('span', 'tag', 'Direct from employer'));
     box.append(tags);
 
     // Every job shows the same six boxes in the same order. What the source does not tell us says so.

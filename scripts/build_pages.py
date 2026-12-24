@@ -64,7 +64,7 @@ SOURCE_SITES = {"Remotive": "https://remotive.com", "Jobicy": "https://jobicy.co
 
 def source_tag(source):
     if source == "Employer":
-        return '<span class="tag tag-emp">Direct from employer</span>'
+        return '<span class="tag">Direct from employer</span>'
     site = SOURCE_SITES.get(source)
     if not site:
         return f'<span class="tag">{escape(source)}</span>'
@@ -386,12 +386,13 @@ def card(j):
     tags = "".join(f'<span class="tag">{escape(c)}</span>' for c in short_places(j.get("countries", [])))
     rel = "noopener" if j.get("source") == "Remote OK" else "noopener noreferrer nofollow"
     return (
-        f'<article class="job{" emp" if j.get("source") == "Employer" else ""}">'
+        '<article class="job">'
         f'<div class="av">{escape((j.get("company") or "?").strip()[:1].upper())}</div>'
         '<div class="body">'
         + (f'<div class="top"><h2><a href="{page_name(j)}">{escape(j["title"])}</a></h2></div>' if page_name(j)
            else f'<div class="top"><h2>{escape(j["title"])}</h2></div>') +
         f'<p class="company">{escape(j.get("company", ""))}</p>'
+        + (f'<p class="pay">{escape(j["pay"])}</p>' if j.get("pay") else "") +
         f'<div class="tags"><span class="tag"><i class="sw"></i>Remote</span>{tags}'
         f'{source_tag(j.get("source", ""))}</div>'
         f'<div class="actions"><a class="apply" href="{escape(j["url"], quote=True)}" target="_blank" rel="{rel}">Apply now</a></div>'

@@ -387,9 +387,8 @@ a.chip{text-decoration:none}
 [data-theme="dark"] .companies .co-all a,[data-theme="dark"] .companies .co-plain{color:#ededed}
 [data-theme="dark"] .companies .co-logo{background:#0d2230;color:#6fcaff}
 
-/* Jobs sent in by the employer */
-.job.emp{border:1.5px solid var(--blue);border-radius:16px}
-@media (max-width:699px){.job.emp{margin:6px -10px 10px;padding:16px 10px}}
-.tag.tag-emp,[data-theme="dark"] .tag.tag-emp{border-color:var(--blue);background:var(--blue);color:#000;font-weight:600}
+/* Pay on the job card, only when the source states it */
+.job .pay{margin:4px 0 0;font-size:.875rem;font-weight:600;color:#000}
+[data-theme="dark"] .job .pay{color:#fff}
 .job .actions .apply{flex:none;white-space:nowrap}
 @media (min-width:1100px){.job .actions{gap:10px}}

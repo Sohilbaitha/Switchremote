@@ -177,7 +177,7 @@ function tag(text, withSwitch) {
 }
 
 function sourceTag(source) {
-  if (source === 'Employer') { const t = tag('Direct from employer'); t.classList.add('tag-emp'); return t; }
+  if (source === 'Employer') return tag('Direct from employer');
   const site = SOURCE_SITES[source];
   if (!site) return tag(source);
   const a = document.createElement('a');
@@ -277,7 +277,7 @@ function render() {
   firstPaint = false;
   rows.forEach((j, n) => {
     const card = document.createElement('article');
-    card.className = j.source === 'Employer' ? 'job emp' : 'job';
+    card.className = 'job';
     card.style.setProperty('--n', Math.min(n, 11));
     // Tapping the card (not a button or link inside it) opens the job page
     card.addEventListener('click', e => { if (!e.target.closest('a,button')) location.href = jobUrl(j); });
@@ -368,7 +368,14 @@ function render() {
       if (place === 'saved') render(); else { mark(); drawChips(); }
     });
     actions.append(apply, save, share, report);
-    body.append(top, c, tags, actions);
+    body.append(top, c);
+    if (j.pay) {
+      const pay = document.createElement('p');
+      pay.className = 'pay';
+      pay.textContent = j.pay;
+      body.append(pay);
+    }
+    body.append(tags, actions);
     card.append(av, body);
     list.append(card);
   });
