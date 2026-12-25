@@ -147,17 +147,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Esko",
+  "jobs": 1,
+  "example": "Sales Development Representative",
+  "link": "https://himalayas.app/companies/esko/jobs/sales-development-representative-2697212916?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Everience Benelux",
   "jobs": 1,
   "example": "Junior Network Engineer",
   "link": "https://himalayas.app/companies/everience-benelux/jobs/junior-network-engineer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Experience IT",
-  "jobs": 1,
-  "example": "Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2",
-  "link": "https://himalayas.app/companies/experience-it/jobs/ingeniero-a-devops-junior-100-remoto-ingles-b2?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -274,7 +274,7 @@
  },
  {
   "company": "Laserhub GmbH",
-  "jobs": 2,
+  "jobs": 1,
   "example": "CRM & Operations Intern (m/f/d)",
   "link": "https://himalayas.app/companies/laserhub-gmbh/jobs/crm-operations-intern-m-f-d?utm_source=api",
   "source": "Himalayas"
@@ -322,17 +322,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Mindfuel",
-  "jobs": 1,
-  "example": "Working Student GTM & Outreach (f/m/x)",
-  "link": "https://himalayas.app/companies/mindfuel/jobs/working-student-gtm-outreach-f-m-x?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "MJV INNOVATION",
   "jobs": 1,
   "example": "MJV Bootcamp | AI Builders",
   "link": "https://himalayas.app/companies/mjv-innovation/jobs/mjv-bootcamp-ai-builders?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Modivcare",
+  "jobs": 1,
+  "example": "Enrollment Specialist",
+  "link": "https://himalayas.app/companies/modivcare/jobs/enrollment-specialist?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -420,13 +420,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Porch Group",
-  "jobs": 1,
-  "example": "Virtual Assistant I",
-  "link": "https://himalayas.app/companies/porch-group/jobs/virtual-assistant-i?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "ProviPanda",
   "jobs": 1,
   "example": "Werkstudent (m/w/d) Recruiting & Customer Support",
@@ -452,6 +445,13 @@
   "jobs": 1,
   "example": "101 - Auxiliar de Departamento Pessoal - BARRA DA TIJUCA / RJ",
   "link": "https://himalayas.app/companies/recrutyjet-consultoria-em-recursos-humanos/jobs/101-auxiliar-de-departamento-pessoal-barra-da-tijuca-rj?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Relias Healthcare",
+  "jobs": 1,
+  "example": "Revenue Assurance Specialist I",
+  "link": "https://himalayas.app/companies/relias-healthcare/jobs/revenue-assurance-specialist-i?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -548,7 +548,7 @@
  },
  {
   "company": "teleperformance.com",
-  "jobs": 4,
+  "jobs": 3,
   "example": "Customer Service Representative",
   "link": "https://himalayas.app/companies/teleperformance-com/jobs/customer-service-representative?utm_source=api",
   "source": "Himalayas"
@@ -558,6 +558,13 @@
   "jobs": 2,
   "example": "Small Business Sales Specialist",
   "link": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "TraceAir Technologies",
+  "jobs": 1,
+  "example": "Sales Development Representative",
+  "link": "https://himalayas.app/companies/traceair-technologies/jobs/sales-development-representative?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -624,10 +631,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Vetta Tecnologia",
+  "company": "Virtuagym",
   "jobs": 1,
-  "example": "Analista DevOps Junior",
-  "link": "https://himalayas.app/companies/vetta-tecnologia/jobs/analista-devops-junior?utm_source=api",
+  "example": "Business Development Representative (German speaking)",
+  "link": "https://himalayas.app/companies/virtuagym-com/jobs/business-development-representative-german-speaking?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -635,13 +642,6 @@
   "jobs": 1,
   "example": "Accounting Assistant (Construction)",
   "link": "https://himalayas.app/companies/virtual-construction-assistants/jobs/accounting-assistant-construction?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Wesco",
-  "jobs": 1,
-  "example": "Project Coordinator (Grid Services)",
-  "link": "https://himalayas.app/companies/wesco/jobs/project-coordinator-grid-services?utm_source=api",
   "source": "Himalayas"
  },
  {
