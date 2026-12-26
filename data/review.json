@@ -42,13 +42,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Asaas",
-  "jobs": 1,
-  "example": "Analista de Pré-Vendas Júnior (Inbound)",
-  "link": "https://himalayas.app/companies/asaas/jobs/analista-de-pre-vendas-junior-inbound?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Ascension",
   "jobs": 2,
   "example": "Digital Content Intern, App Team",
@@ -77,6 +70,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "CarShine Luxury Detailing Inc.",
+  "jobs": 1,
+  "example": "Sales Coordinator (Weekend Remote) - Perfect for Students & Early-Career Profess",
+  "link": "https://himalayas.app/companies/carshine-luxury-detailing-inc/jobs/sales-coordinator-weekend-remote-perfect-for-students-early-career-profess?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Censys",
   "jobs": 1,
   "example": "Sales Development Representative, Singapore",
@@ -95,6 +95,13 @@
   "jobs": 1,
   "example": "Junior Sales Coordinator",
   "link": "https://himalayas.app/companies/centro-team/jobs/junior-sales-coordinator?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Clera",
+  "jobs": 1,
+  "example": "Associate Broker/Underwriter",
+  "link": "https://himalayas.app/companies/clera/jobs/associate-broker-underwriter?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -144,6 +151,13 @@
   "jobs": 1,
   "example": "Fiscaliste junior H/F",
   "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Efí Bank",
+  "jobs": 1,
+  "example": "Pessoa Engenheira de Cibersegurança Júnior",
+  "link": "https://himalayas.app/companies/efi-bank/jobs/pessoa-engenheira-de-ciberseguranca-junior?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -330,7 +344,7 @@
  },
  {
   "company": "MDY",
-  "jobs": 4,
+  "jobs": 3,
   "example": "Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua",
   "link": "https://himalayas.app/companies/mdy/jobs/trabaja-desde-casa-solo-atencion-al-cliente-turno-tarde-no-ventas-pagos-puntua-5679296745?utm_source=api",
   "source": "Himalayas"
@@ -347,20 +361,6 @@
   "jobs": 1,
   "example": "Enrollment Specialist",
   "link": "https://himalayas.app/companies/modivcare/jobs/enrollment-specialist?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Mondelēz International",
-  "jobs": 1,
-  "example": "Project Intern, MDS",
-  "link": "https://himalayas.app/companies/mondelez-international/jobs/project-intern-mds?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Montreal | Tecnologia e Inovação",
-  "jobs": 1,
-  "example": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
-  "link": "https://himalayas.app/companies/montreal-tecnologia-e-inovacao/jobs/desenvolvedor-java-junior-trainee-exclusiva-pcd?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -382,13 +382,6 @@
   "jobs": 1,
   "example": "Online-Nachhilfelehrer:in für die Grundschule (m/w/d)",
   "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/online-nachhilfelehrer-in-fur-die-grundschule-m-w-d?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "neotiv GmbH",
-  "jobs": 1,
-  "example": "Werkstudent:in Customer Support (w/d/m)",
-  "link": "https://himalayas.app/companies/neotiv-gmbh/jobs/werkstudent-in-customer-support-w-d-m?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -424,13 +417,6 @@
   "jobs": 2,
   "example": "Remoto con Exp gana mas de 1600/ Horarios a elegir/ Comisiones + Bono UPG - Full",
   "link": "https://himalayas.app/companies/partner-service-sac/jobs/remoto-con-exp-gana-mas-de-1600-horarios-a-elegir-comisiones-bono-upg-full-1965366178?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Piedmont Global",
-  "jobs": 1,
-  "example": "Spanish Medical Interpreters (Latin America and the Caribbean)",
-  "link": "https://himalayas.app/companies/piedmont-global/jobs/spanish-medical-interpreters-latin-america-and-the-caribbean?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -484,7 +470,7 @@
  },
  {
   "company": "Rezifi",
-  "jobs": 7,
+  "jobs": 8,
   "example": "Fresher Content Writer",
   "link": "https://himalayas.app/companies/rezifi/jobs/fresher-content-writer?utm_source=api",
   "source": "Himalayas"
@@ -670,13 +656,6 @@
   "jobs": 1,
   "example": "Customer Service Representative with German and English",
   "link": "https://himalayas.app/companies/wns-global-services/jobs/customer-service-representative-with-german-and-english?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "WPS Health Solutions",
-  "jobs": 1,
-  "example": "Cost Report Audit Intern- Summer 2027",
-  "link": "https://himalayas.app/companies/wps-health-solutions/jobs/cost-report-audit-intern-summer-2027?utm_source=api",
   "source": "Himalayas"
  },
  {
