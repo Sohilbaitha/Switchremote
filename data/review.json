@@ -42,10 +42,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Ascension",
-  "jobs": 2,
-  "example": "Digital Content Intern, App Team",
-  "link": "https://himalayas.app/companies/ascension/jobs/digital-content-intern-app-team?utm_source=api",
+  "company": "AO Central",
+  "jobs": 4,
+  "example": "Remote Client Service Representative (Training Provided)",
+  "link": "https://himalayas.app/companies/ao-central/jobs/remote-client-service-representative-training-provided?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -140,13 +140,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Distro",
-  "jobs": 1,
-  "example": "Sales-Driven Personal Assistant (Freelance)",
-  "link": "https://jobicy.com/jobs/171636-sales-driven-personal-assistant-freelance",
-  "source": "Jobicy"
- },
- {
   "company": "Dougs",
   "jobs": 1,
   "example": "Fiscaliste junior H/F",
@@ -165,6 +158,13 @@
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/elsevier/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "EMTELCO S.A.",
+  "jobs": 1,
+  "example": "Trabajo en Casa // Ventas // Medellín",
+  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -200,13 +200,6 @@
   "jobs": 1,
   "example": "Junior AI and Business Systems Associate",
   "link": "https://himalayas.app/companies/fouress-synergy/jobs/junior-ai-and-business-systems-associate?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Gainwell Technologies",
-  "jobs": 1,
-  "example": "Healthcare Customer Service Representative - Remote US",
-  "link": "https://himalayas.app/companies/gainwell-technologies/jobs/healthcare-customer-service-representative-remote-us-any-city-fl-us-99999?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -330,7 +323,7 @@
  },
  {
   "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Analista de Suporte JR - Validação",
   "link": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-validacao?utm_source=api",
   "source": "Himalayas"
@@ -382,13 +375,6 @@
   "jobs": 1,
   "example": "Online-Nachhilfelehrer:in für die Grundschule (m/w/d)",
   "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/online-nachhilfelehrer-in-fur-die-grundschule-m-w-d?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Netziah",
-  "jobs": 1,
-  "example": "Junior Video Editor (Remote – Philippines)",
-  "link": "https://himalayas.app/companies/netziah/jobs/junior-video-editor-remote-philippines?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -555,9 +541,9 @@
  },
  {
   "company": "teleperformance.com",
-  "jobs": 3,
-  "example": "Customer Service Representative",
-  "link": "https://himalayas.app/companies/teleperformance-com/jobs/customer-service-representative?utm_source=api",
+  "jobs": 2,
+  "example": "Asesor servicio / Trabajo desde casa / Estudios en contabilidad/ Contratación in",
+  "link": "https://himalayas.app/companies/teleperformance-com/jobs/asesor-servicio-trabajo-desde-casa-estudios-en-contabilidad-contratacion-in?utm_source=api",
   "source": "Himalayas"
  },
  {
