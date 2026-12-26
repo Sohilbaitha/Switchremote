@@ -1,16 +1,16 @@
 [
  {
   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "jobs": 3,
+  "jobs": 2,
   "example": "Assistant CRA FSP - Poland",
   "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/assistant-cra-fsp-poland?utm_source=api",
   "source": "Himalayas"
  },
  {
-  "company": "7COMm",
-  "jobs": 1,
-  "example": "Analista de Suporte Técnico Trainee",
-  "link": "https://himalayas.app/companies/7comm/jobs/analista-de-suporte-tecnico-trainee?utm_source=api",
+  "company": "Aaha Global LLC",
+  "jobs": 4,
+  "example": "Vertriebsassistenz - Vollzeit (German Speaking)",
+  "link": "https://himalayas.app/companies/aaha-global-llc/jobs/vertriebsassistenz-vollzeit-german-speaking?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -18,6 +18,13 @@
   "jobs": 1,
   "example": "Werkstudent:in Sales Development / B2B Vertrieb (m/w/d) – KI-Startup",
   "link": "https://himalayas.app/companies/adric/jobs/werkstudent-in-sales-development-b2b-vertrieb-m-w-d-ki-startup?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Afonso França Engenharia",
+  "jobs": 1,
+  "example": "Analista Contábil",
+  "link": "https://himalayas.app/companies/afonso-franca-engenharia/jobs/analista-contabil?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -43,7 +50,7 @@
  },
  {
   "company": "AO Central",
-  "jobs": 4,
+  "jobs": 3,
   "example": "Remote Client Service Representative (Training Provided)",
   "link": "https://himalayas.app/companies/ao-central/jobs/remote-client-service-representative-training-provided?utm_source=api",
   "source": "Himalayas"
@@ -74,6 +81,13 @@
   "jobs": 1,
   "example": "Sales Coordinator (Weekend Remote) - Perfect for Students & Early-Career Profess",
   "link": "https://himalayas.app/companies/carshine-luxury-detailing-inc/jobs/sales-coordinator-weekend-remote-perfect-for-students-early-career-profess?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "CCS - Consulta, Capacita y Selecciona",
+  "jobs": 1,
+  "example": "Aplicador de estudios estudios San Mateo Tlaltenango",
+  "link": "https://himalayas.app/companies/ccs-consulta-capacita-y-selecciona/jobs/aplicador-de-estudios-estudios-san-mateo-tlaltenango?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -147,6 +161,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Dower People",
+  "jobs": 1,
+  "example": "Analista de Reclutamiento Masivo (Remoto)",
+  "link": "https://himalayas.app/companies/dower-people/jobs/analista-de-reclutamiento-masivo-remoto?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Efí Bank",
   "jobs": 1,
   "example": "Pessoa Engenheira de Cibersegurança Júnior",
@@ -162,9 +183,9 @@
  },
  {
   "company": "EMTELCO S.A.",
-  "jobs": 1,
-  "example": "Trabajo en Casa // Ventas // Medellín",
-  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin?utm_source=api",
+  "jobs": 6,
+  "example": "Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c",
+  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-personas-con-discapacidad-fisica-trabaja-desde-casa-como-asesor-a-de-c?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -186,13 +207,6 @@
   "jobs": 1,
   "example": "Junior Network Engineer",
   "link": "https://himalayas.app/companies/everience-benelux/jobs/junior-network-engineer?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Foundever",
-  "jobs": 1,
-  "example": "Practicante de Diseño Gráfico - Solo para realizar prácticas",
-  "link": "https://himalayas.app/companies/foundever/jobs/practicante-de-diseno-grafico-solo-para-realizar-practicas?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -249,6 +263,13 @@
   "jobs": 1,
   "example": "Workspace Engineer Intern",
   "link": "https://himalayas.app/companies/insight-enterprises-inc/jobs/workspace-engineer-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Intelcia",
+  "jobs": 1,
+  "example": "Agente Call Center (Catalán o Gallego) – Trabajo Remoto 36hrs a la semana",
+  "link": "https://himalayas.app/companies/intelcia/jobs/agente-call-center-catalan-o-gallego-trabajo-remoto-36hrs-a-la-semana?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -322,13 +343,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
-  "jobs": 1,
-  "example": "Analista de Suporte JR - Validação",
-  "link": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-validacao?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Mayo Clinic",
   "jobs": 1,
   "example": "Intern-Undergraduate",
@@ -337,9 +351,9 @@
  },
  {
   "company": "MDY",
-  "jobs": 3,
-  "example": "Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua",
-  "link": "https://himalayas.app/companies/mdy/jobs/trabaja-desde-casa-solo-atencion-al-cliente-turno-tarde-no-ventas-pagos-puntua-5679296745?utm_source=api",
+  "jobs": 5,
+  "example": "Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o",
+  "link": "https://himalayas.app/companies/mdy/jobs/call-center-home-office-trabaja-desde-tu-casa-solo-atencion-al-cliente-con-o?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -455,6 +469,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "ReWorks Solutions",
+  "jobs": 1,
+  "example": "Junior Recruiter",
+  "link": "https://himalayas.app/companies/reworks-solutions/jobs/junior-recruiter?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Rezifi",
   "jobs": 8,
   "example": "Fresher Content Writer",
@@ -470,7 +491,7 @@
  },
  {
   "company": "Siigo",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Practicante de Administración y Comunicaciones / Remoto",
   "link": "https://himalayas.app/companies/siigo/jobs/practicante-de-administracion-y-comunicaciones-remoto?utm_source=api",
   "source": "Himalayas"
@@ -532,16 +553,8 @@
   "source": "Himalayas"
  },
  {
-  "company": "TeamTalent",
-  "jobs": 1,
-  "example": "¡BUSCAMOS PRACTICANTE | PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS]",
-  "link": "https://himalayas.app/companies/teamtalent/jobs/buscamos-practicante-planeacion-ingenieria-industrial-procesos?utm_source=api",
-  "source": "Himalayas",
-  "note": "name looks like a staffing or outsourcing agency"
- },
- {
   "company": "teleperformance.com",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Asesor servicio / Trabajo desde casa / Estudios en contabilidad/ Contratación in",
   "link": "https://himalayas.app/companies/teleperformance-com/jobs/asesor-servicio-trabajo-desde-casa-estudios-en-contabilidad-contratacion-in?utm_source=api",
   "source": "Himalayas"
@@ -586,6 +599,13 @@
   "jobs": 1,
   "example": "Cybersecurity & AI Intern / Working Student (m/w/d)",
   "link": "https://himalayas.app/companies/trusteq-gmbh/jobs/cybersecurity-ai-intern-working-student-m-w-d-1364537632?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Tus Media Poland",
+  "jobs": 1,
+  "example": "Nauczyciel matematyki – praca zdalna, elastyczny grafik",
+  "link": "https://himalayas.app/companies/tus-media-poland/jobs/nauczyciel-matematyki-praca-zdalna-elastyczny-grafik?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -635,6 +655,13 @@
   "jobs": 1,
   "example": "Accounting Assistant (Construction)",
   "link": "https://himalayas.app/companies/virtual-construction-assistants/jobs/accounting-assistant-construction?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Virtual Peace of Mind",
+  "jobs": 1,
+  "example": "Clinical Practicum & Internship Student",
+  "link": "https://himalayas.app/companies/virtual-peace-of-mind/jobs/clinical-practicum-internship-student?utm_source=api",
   "source": "Himalayas"
  },
  {
