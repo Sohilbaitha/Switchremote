@@ -241,12 +241,31 @@ def build_job_page(template, j, name):
                      {"@type": "ListItem", "position": 3, "name": title_safe(f"{title} at {company}"), "item": url}]},
                  ensure_ascii=False) + "</script>")
     rel = "noopener noreferrer nofollow"
+    # The same boxes and text job.js shows, written into the page itself, so search engines
+    # that do not wait for the script see the whole job and not a nearly empty page
+    posted = datetime.fromisoformat(j["posted"].replace("Z", "+00:00"))
+    day = lambda d: f"{d.day} {d.strftime('%b %Y')}"
+    facts = [("Location", ", ".join(short_places(j.get("countries", [])))),
+             ("Job type", j.get("kind") or "See the listing"),
+             ("Pay", j.get("pay") or "See the listing"),
+             ("Posted", day(posted)),
+             ("Listed until", day(posted + timedelta(days=KEEP_DAYS))),
+             ("Source", "Employer" if j.get("source") == "Employer" else "Careers page")]
     static = (f'<a class="jd-back" href="./">All jobs</a>'
-              f'<h1>{escape(title)}</h1><p class="jd-co">{escape(company)}</p>'
-              f'<p>Remote, {escape(where)}.</p>'
-              + (f'<p>{escape(j["summary"])}</p>' if j.get("summary") else "")
-              + f'<a class="apply" href="{escape(j["url"], quote=True)}" target="_blank" rel="{rel}">Apply on the company site</a>'
-              + f'<p class="jd-up"><a href="{up_page}">{escape(up_name)}</a></p>')
+              f'<div class="jd-head"><div class="av av-{int(job_id(j), 36) % 3}">{escape((company or "?").strip()[0].upper())}</div>'
+              f'<div class="jd-hb"><h1>{escape(title)}</h1><p class="company">{escape(company)}</p></div></div>'
+              '<div class="tags"><span class="tag"><i class="sw"></i>Remote</span>'
+              + (f'<span class="tag">{escape(j["kind"])}</span>' if j.get("kind") else "") + '</div>'
+              '<dl class="facts">' + "".join(f"<div><dt>{a}</dt><dd>{escape(b)}</dd></div>" for a, b in facts) + '</dl>'
+              '<h2>About this job</h2>'
+              + (f'<blockquote class="jd-sum">{escape(j["summary"])}</blockquote>' if j.get("summary") else "")
+              + '<p class="jd-note">Open the original listing to read the full details, requirements and how to apply.</p>'
+              f'<div class="actions jd-actions"><a class="apply" href="{escape(j["url"], quote=True)}" target="_blank" rel="{rel}">Apply on the company site</a></div>'
+              '<div class="jd-tips"><h2>Before you apply</h2><ul>'
+              '<li>Read the full listing first. The employer decides the final requirements.</li>'
+              '<li>Apply only on the page this button opens. We never collect applications ourselves.</li>'
+              '<li>A real employer will never ask you to pay for a job, training or equipment.</li></ul></div>'
+              f'<p class="jd-up"><a href="{up_page}">{escape(up_name)}</a></p>')
     h = swap(h, r'<p class="status">Loading this job\.\.\.</p>', static)
     h = swap(h, r'<script src="job.js"></script>', f'<script>window.SR_JOB_ID={json.dumps(job_id(j))};</script>\n<script src="job.js"></script>')
     save_page(name, h)
