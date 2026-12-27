@@ -42,6 +42,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "ARCH LATAM",
+  "jobs": 1,
+  "example": "Asistente de Finanzas/Home Office",
+  "link": "https://himalayas.app/companies/arch-latam/jobs/asistente-de-finanzas-home-office?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Atento",
   "jobs": 1,
   "example": "¡Trabaja desde casa! /Asesor de Ventas /Planilla Completa /Remoto /Call center -",
@@ -141,7 +148,7 @@
  },
  {
   "company": "EMTELCO S.A.",
-  "jobs": 11,
+  "jobs": 10,
   "example": "Buscamos Asesores de Servicio Canales Digitales Teletrabajo",
   "link": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-asesores-de-servicio-canales-digitales-teletrabajo?utm_source=api",
   "source": "Himalayas"
@@ -214,13 +221,6 @@
   "jobs": 1,
   "example": "Founding GTM (Europe)",
   "link": "https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Infleet",
-  "jobs": 1,
-  "example": "Analista de Manutenção Jr. | Agendamento",
-  "link": "https://himalayas.app/companies/infleet/jobs/analista-de-manutencao-jr-agendamento?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -301,13 +301,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Mobius Logic, Inc.",
-  "jobs": 1,
-  "example": "Computational Research & Autonomous Systems Intern (Summer 2027)",
-  "link": "https://himalayas.app/companies/mobius-logic-inc/jobs/computational-research-autonomous-systems-intern-summer-2027?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Modivcare",
   "jobs": 1,
   "example": "Enrollment Specialist",
@@ -345,8 +338,8 @@
  {
   "company": "NTT DATA",
   "jobs": 2,
-  "example": "Analista BackOffice horario españa - ciudades principales",
-  "link": "https://himalayas.app/companies/nttdata/jobs/analista-backoffice-horario-espana-ciudades-principales?utm_source=api",
+  "example": "Ingeniero de Datos Junior",
+  "link": "https://himalayas.app/companies/nttdata/jobs/ingeniero-de-datos-junior?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -364,17 +357,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "PAR Servicios Integrales",
-  "jobs": 1,
-  "example": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
-  "link": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Partner Service SAC",
   "jobs": 3,
-  "example": "Solo Tramitador de portabilidad / Concretar la venta remoto / Back office - Capa",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/solo-tramitador-de-portabilidad-concretar-la-venta-remoto-back-office-capa?utm_source=api",
+  "example": "Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/solo-tramitador-de-portabilidad-concretar-la-venta-remoto-turno-tarde-full-y?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -522,6 +508,13 @@
   "jobs": 1,
   "example": "Intern - Business Analyst",
   "link": "https://himalayas.app/companies/vertis-digital/jobs/intern-business-analyst?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Viasano Salud",
+  "jobs": 1,
+  "example": "Administrativa/o de Call Turnos y Reclamos",
+  "link": "https://himalayas.app/companies/viasano-salud/jobs/administrativa-o-de-call-turnos-y-reclamos?utm_source=api",
   "source": "Himalayas"
  },
  {
