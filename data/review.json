@@ -28,13 +28,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "AmeriSave Mortgage Corp.",
-  "jobs": 1,
-  "example": "Mortgage Loan Officer - Entry Level (SAFE Passed Required)",
-  "link": "https://himalayas.app/companies/amerisave-mortgage-corp/jobs/mortgage-loan-officer-entry-level-safe-passed-required?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Anna-Maria Witzgall",
   "jobs": 1,
   "example": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote",
@@ -53,13 +46,6 @@
   "jobs": 1,
   "example": "¡Trabaja desde casa! /Asesor de Ventas /Planilla Completa /Remoto /Call center -",
   "link": "https://himalayas.app/companies/atento/jobs/trabaja-desde-casa-asesor-de-ventas-planilla-completa-remoto-call-center?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Augusta Health",
-  "jobs": 1,
-  "example": "Coder I (PRN)",
-  "link": "https://himalayas.app/companies/augusta-health/jobs/coder-i-prn?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -155,9 +141,9 @@
  },
  {
   "company": "EMTELCO S.A.",
-  "jobs": 9,
-  "example": "Ventas Call Center // Teletrabajo // 235780",
-  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/ventas-call-center-teletrabajo-235780?utm_source=api",
+  "jobs": 11,
+  "example": "Buscamos Asesores de Servicio Canales Digitales Teletrabajo",
+  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-asesores-de-servicio-canales-digitales-teletrabajo?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -211,7 +197,7 @@
  },
  {
   "company": "Grupo Ceta",
-  "jobs": 1,
+  "jobs": 2,
   "example": "Clasificador Aduanero Eventual GBA CABA",
   "link": "https://himalayas.app/companies/grupo-ceta/jobs/clasificador-aduanero-eventual-gba-caba?utm_source=api",
   "source": "Himalayas"
@@ -228,6 +214,13 @@
   "jobs": 1,
   "example": "Founding GTM (Europe)",
   "link": "https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Infleet",
+  "jobs": 1,
+  "example": "Analista de Manutenção Jr. | Agendamento",
+  "link": "https://himalayas.app/companies/infleet/jobs/analista-de-manutencao-jr-agendamento?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -308,6 +301,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Mobius Logic, Inc.",
+  "jobs": 1,
+  "example": "Computational Research & Autonomous Systems Intern (Summer 2027)",
+  "link": "https://himalayas.app/companies/mobius-logic-inc/jobs/computational-research-autonomous-systems-intern-summer-2027?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Modivcare",
   "jobs": 1,
   "example": "Enrollment Specialist",
@@ -343,6 +343,13 @@
   "source": "Jobicy"
  },
  {
+  "company": "NTT DATA",
+  "jobs": 2,
+  "example": "Analista BackOffice horario españa - ciudades principales",
+  "link": "https://himalayas.app/companies/nttdata/jobs/analista-backoffice-horario-espana-ciudades-principales?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "One World Global Services",
   "jobs": 2,
   "example": "Cantonese interpreter",
@@ -357,10 +364,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "PAR Servicios Integrales",
+  "jobs": 1,
+  "example": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
+  "link": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Partner Service SAC",
-  "jobs": 2,
-  "example": "Trabaja desde casa / Asesor financieron Alfin - Remoto/ Con experiencia !",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/trabaja-desde-casa-asesor-financieron-alfin-remoto-con-experiencia?utm_source=api",
+  "jobs": 3,
+  "example": "Solo Tramitador de portabilidad / Concretar la venta remoto / Back office - Capa",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/solo-tramitador-de-portabilidad-concretar-la-venta-remoto-back-office-capa?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -424,13 +438,6 @@
   "jobs": 1,
   "example": "Desarrollador Java/Quarkus Junior",
   "link": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Stay U-nique",
-  "jobs": 1,
-  "example": "Asistente de Compras",
-  "link": "https://himalayas.app/companies/stay-u-nique/jobs/asistente-de-compras?utm_source=api",
   "source": "Himalayas"
  },
  {
