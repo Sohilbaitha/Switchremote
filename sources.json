@@ -61,7 +61,11 @@
     "https://careers.smartrecruiters.com/Canva",
     "https://careers.smartrecruiters.com/Freshworks",
     "https://apply.workable.com/bjak-1",
-    "https://apply.workable.com/proarch-3"
+    "https://apply.workable.com/proarch-3",
+    "https://job-boards.greenhouse.io/dropbox",
+    "https://job-boards.greenhouse.io/grafanalabs",
+    "https://job-boards.greenhouse.io/jamf",
+    "https://apply.workable.com/360dialog-gmbh"
   ],
   "sheet": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQqZkwYt_DpIDUXIZtepwwSxzNdZWzCqWB48ysDd9mox7pyDhziRU8qaeiLZ2HYwtBeBiD_4d99Yxn/pub?gid=1560256108&single=true&output=csv",
   "blocked_companies": [
@@ -154,9 +158,14 @@
     "interview-kickstart": "interviewkickstart.com",
     "bjak-1": "bjak.my",
     "proarch-3": "proarch.com",
-    "apollo": "apollo.io"
+    "apollo": "apollo.io",
+    "dropbox": "dropbox.com",
+    "grafanalabs": "grafana.com",
+    "jamf": "jamf.com",
+    "360dialog-gmbh": "360dialog.com"
   },
   "approved_companies": [
+    "360dialog",
     "Accenture",
     "Acquia",
     "Adobe",
@@ -246,6 +255,7 @@
     "Google",
     "GoTo",
     "Grab",
+    "Grafana Labs",
     "Grammarly",
     "Groww",
     "HackerRank",
@@ -263,6 +273,7 @@
     "Infosys",
     "Intercom",
     "Interview Kickstart",
+    "Jamf",
     "JetBrains",
     "Jollibee",
     "JumpCloud",
@@ -295,6 +306,7 @@
     "OpenTable",
     "Oracle",
     "Outright International",
+    "Panda Technology",
     "Papaya Global",
     "PayMongo",
     "PayPal",

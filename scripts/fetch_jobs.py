@@ -146,6 +146,8 @@ def tidy_title(title):
     at the start and "(Lagos, NG, 101001)" or "(IN, India, Virtual, APAC)" at the end."""
     t = re.sub(r"^[A-Z]{2,4}_\d{4,}_\s*", "", title.strip())
     t = re.sub(r"\s*\((?:[^()]*, [A-Z]{2}, [\d-]{3,}|[A-Z]{2}, [A-Z][a-z][^()]*, (?:Virtual|APAC|EMEA|NOAM|LATAM)[^()]*)\)$", "", t)
+    t = re.sub(r"\s*\|\s*(?:fully |100% )?remote\s*$", "", t, flags=re.I)   # every job here is remote
+    t = re.sub(r"\s+\|\s+", " - ", t)
     return t.strip() or title.strip()
 
 
@@ -161,7 +163,7 @@ def has(text, words):
 
 def clean(text):
     """Plain text of the whole listing (not cut short), so the checks can read all of it."""
-    return re.sub(r"<[^>]+>", " ", html.unescape(text or ""))
+    return html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(text or ""))).replace("\xa0", " ")
 
 
 def countries_for(location):
@@ -238,6 +240,9 @@ HARD_EXP = re.compile(
     r"(?![^.;\n]{0,70}\b(a plus|preferred|nice to have|not required|not necessary|desirable|"
     r"advantage|bonus|helpful|welcome|optional)\b)|"
     r"\bexperience\s+(is\s+)?(required|a must|mandatory|essential)\b", re.I)
+# On-the-job experience asked for in other words: never a fresher job, even if the listing says "early career"
+JOB_EXP = re.compile(r"\bexperience\s+(?:\w+\s+){0,2}in an?\s+(?:company|professional|commercial|corporate|production)\s+"
+                     r"(?:setting|environment)\b(?![^.;\n]{0,40}\b(?:a plus|preferred|nice to have|not required)\b)", re.I)
 # Listings posted by an agency for another company (the real employer is hidden or is "the client")
 CLIENT_JOB = re.compile(
     r"\babout the client\b|\bour client(?!s)\b|\bon behalf of (our|a|the|their|its) clients?\b|"
@@ -270,6 +275,8 @@ def fresher_ok(title, text, level=""):
     title, text = title or "", text or ""
     explicit = bool(EXPLICIT.search(title + " " + text))
     title_fresh = has(title.lower(), FRESHER)
+    if JOB_EXP.search(text):
+        return False
     years = exp_years(text)
     if years is not None and years >= 3:
         return False
@@ -616,7 +623,7 @@ NAMES = {"automatticcareers": "Automattic", "wikimedia": "Wikimedia Foundation",
          "helpscout": "Help Scout",
          "hotjar": "Hotjar",
          "xendit": "Xendit",
-         "paymongo": "PayMongo", "preply": "Preply", "canva": "Canva", "freshworks": "Freshworks"}
+         "paymongo": "PayMongo", "preply": "Preply", "canva": "Canva", "freshworks": "Freshworks", "360dialog-gmbh": "360dialog"}
 
 
 def nice(slug, fallback=None):
@@ -650,6 +657,8 @@ def ashby(slug):
     for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")["jobs"]:
         if j.get("isListed") is False:
             continue   # Ashby: unlisted jobs are for direct links only, not for job lists
+        if (j.get("workplaceType") or "").lower() in ("hybrid", "onsite"):
+            continue   # "isRemote" can be true for a job that still has office days
         places = [j.get("location") or ""]
         for s in j.get("secondaryLocations") or []:
             places.append(s.get("location", "") if isinstance(s, dict) else str(s))
@@ -669,11 +678,15 @@ def workable(slug):
             raise
         time.sleep(30)   # asked too often: wait as requested and try once more
         d = get(url)
+    # A job open in several countries comes as one row per country with the same link: join them
+    rows = {}
     for j in d.get("jobs", []):
         loc = ", ".join(x for x in [j.get("city"), j.get("state"), j.get("country")] if x)
         if j.get("telecommuting"):
             loc += " remote"
-        yield make(j["title"], nice(slug, d.get("name")), loc, j.get("url") or j.get("shortlink"),
+        rows.setdefault(j.get("url") or j.get("shortlink"), (j, []))[1].append(loc)
+    for link, (j, places) in rows.items():
+        yield make(j["title"], nice(slug, d.get("name")), ", ".join(places), link,
                    j.get("published_on") or j.get("created_at"), "Company site",
                    clean(j.get("description")) + " " + clean(j.get("requirements")),
                    need_remote=True, kind=j.get("employment_type"))

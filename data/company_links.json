@@ -1,4 +1,8 @@
 {
+ "360dialog": {
+  "domain": "360dialog.com",
+  "careers": "https://apply.workable.com/360dialog-gmbh/"
+ },
  "Accenture": {
   "domain": "accenture.com",
   "careers": "https://www.accenture.com/in-en/careers"
@@ -351,6 +355,10 @@
   "domain": "grab.com",
   "careers": "https://www.grab.careers/"
  },
+ "Grafana Labs": {
+  "domain": "grafana.com",
+  "careers": "https://grafana.com/careers/"
+ },
  "Grammarly": {
   "domain": "grammarly.com",
   "careers": "https://www.grammarly.com/jobs"
@@ -418,6 +426,10 @@
  "Interview Kickstart": {
   "domain": "interviewkickstart.com",
   "careers": "https://interviewkickstart.com/careers"
+ },
+ "Jamf": {
+  "domain": "jamf.com",
+  "careers": "https://www.jamf.com/about/careers/"
  },
  "JetBrains": {
   "domain": "jetbrains.com",
