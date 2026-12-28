@@ -1,12 +1,5 @@
 [
  {
-  "company": "#VEMPRAIT4US",
-  "jobs": 2,
-  "example": "Estágio em Segurança da Informação – GRC",
-  "link": "https://himalayas.app/companies/vemprait4us/jobs/estagio-em-seguranca-da-informacao-grc?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
   "jobs": 1,
   "example": "Assistant CRA FSP - Poland",
@@ -49,17 +42,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Assurant",
+  "jobs": 2,
+  "example": "Summer 2027 Intern: Employee Relations & People Partner Intern",
+  "link": "https://himalayas.app/companies/assurant/jobs/summer-2027-intern-employee-relations-people-partner-intern-9507807967?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Beneficiar Entidad Cooperativa",
   "jobs": 1,
   "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
   "link": "https://himalayas.app/companies/beneficiar-entidad-cooperativa/jobs/auxiliar-de-monitoreo-de-servicios-y-transacciones?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "bewerbeo",
-  "jobs": 1,
-  "example": "Logistik- / Speditionskaufmann (m/w/d)",
-  "link": "https://himalayas.app/companies/bewerbeo/jobs/logistik-speditionskaufmann-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -183,13 +176,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Ewing Outdoor Supply",
-  "jobs": 1,
-  "example": "NALP Career Fair-Nationwide Openings",
-  "link": "https://himalayas.app/companies/ewing-outdoor-supply/jobs/nalp-career-fair-nationwide-openings?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "FOURESS SYNERGY",
   "jobs": 1,
   "example": "Junior AI and Business Systems Associate",
@@ -289,9 +275,9 @@
  },
  {
   "company": "MDY",
-  "jobs": 1,
-  "example": "Asesor Cross Selling /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima y prov",
-  "link": "https://himalayas.app/companies/mdy/jobs/asesor-cross-selling-r-e-m-o-t-o-full-time-exccelentes-comisiones-lima-y-prov?utm_source=api",
+  "jobs": 2,
+  "example": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
+  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-4215959244?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -313,6 +299,13 @@
   "jobs": 1,
   "example": "Enrollment Specialist",
   "link": "https://himalayas.app/companies/modivcare/jobs/enrollment-specialist?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Mondelēz International",
+  "jobs": 1,
+  "example": "Project Intern, MDS",
+  "link": "https://himalayas.app/companies/mondelez-international/jobs/project-intern-mds?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -367,9 +360,16 @@
  {
   "company": "Partner Service SAC",
   "jobs": 7,
-  "example": "Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-de-ventas-rubro-financiero-para-alfin-capa-corta-sab-hasta-las-3pm?utm_source=api",
+  "example": "¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/campana-ventas-123-remoto-turnos-tarde-full-time-y-semi-full-comisiones?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "PerfectServe",
+  "jobs": 1,
+  "example": "Support Specialist - Tier 1 - US Remote",
+  "link": "https://jobicy.com/jobs/172406-support-specialist-tier-1-us-remote",
+  "source": "Jobicy"
  },
  {
   "company": "Pick Up Consultores SPA",
@@ -407,13 +407,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Rentbrella",
-  "jobs": 1,
-  "example": "Não encontrou uma vaga pra você? Deixe seu currículo aqui!",
-  "link": "https://himalayas.app/companies/rentbrella/jobs/nao-encontrou-uma-vaga-pra-voce-deixe-seu-curriculo-aqui?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "ReWorks Solutions",
   "jobs": 1,
   "example": "Junior Recruiter",
@@ -439,13 +432,6 @@
   "jobs": 2,
   "example": "Aprendiz de Comunicaciones / Remoto",
   "link": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "smava",
-  "jobs": 1,
-  "example": "Kundenberater - Kreditabsicherung im Homeoffice (w/m/d)",
-  "link": "https://himalayas.app/companies/smava/jobs/kundenberater-kreditabsicherung-im-homeoffice-w-m-d?utm_source=api",
   "source": "Himalayas"
  },
  {
