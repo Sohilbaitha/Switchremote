@@ -1,5 +1,12 @@
 [
  {
+  "company": "#VEMPRAIT4US",
+  "jobs": 2,
+  "example": "Estágio em Segurança da Informação – GRC",
+  "link": "https://himalayas.app/companies/vemprait4us/jobs/estagio-em-seguranca-da-informacao-grc?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
   "jobs": 1,
   "example": "Assistant CRA FSP - Poland",
@@ -21,6 +28,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Allara Health",
+  "jobs": 3,
+  "example": "Remote Registered Dietitian (1099) | Training Provided",
+  "link": "https://himalayas.app/companies/allara-health/jobs/remote-registered-dietitian-1099-training-provided-1956323141?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "AO Central",
   "jobs": 4,
   "example": "Remote Client Services Trainee",
@@ -35,17 +49,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Assist World",
-  "jobs": 1,
-  "example": "Marketing & Social Media Assistant",
-  "link": "https://himalayas.app/companies/assist-world/jobs/marketing-social-media-assistant?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Beneficiar Entidad Cooperativa",
   "jobs": 1,
   "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
   "link": "https://himalayas.app/companies/beneficiar-entidad-cooperativa/jobs/auxiliar-de-monitoreo-de-servicios-y-transacciones?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "bewerbeo",
+  "jobs": 1,
+  "example": "Logistik- / Speditionskaufmann (m/w/d)",
+  "link": "https://himalayas.app/companies/bewerbeo/jobs/logistik-speditionskaufmann-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -127,6 +141,27 @@
   "source": "Himalayas"
  },
  {
+  "company": "Deeter Analytics",
+  "jobs": 1,
+  "example": "Junior Quantitative Researcher",
+  "link": "https://himalayas.app/companies/deeter-analytics/jobs/junior-quantitative-researcher?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Dougs",
+  "jobs": 1,
+  "example": "Fiscaliste junior H/F",
+  "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Eastwood &#038; Cleef",
+  "jobs": 1,
+  "example": "Medical Writing Fellow – Value-Based Care",
+  "link": "https://jobicy.com/jobs/172322-medical-writing-fellow-value-based-care",
+  "source": "Jobicy"
+ },
+ {
   "company": "Efí Bank",
   "jobs": 1,
   "example": "Pessoa Engenheira de Cibersegurança Júnior",
@@ -142,7 +177,7 @@
  },
  {
   "company": "EMTELCO S.A.",
-  "jobs": 5,
+  "jobs": 6,
   "example": "Asesor Comercial // Medellín",
   "link": "https://himalayas.app/companies/emtelco-s-a/jobs/asesor-comercial-medellin?utm_source=api",
   "source": "Himalayas"
@@ -204,13 +239,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "HIGHSCALE",
-  "jobs": 1,
-  "example": "Junior Video Editor",
-  "link": "https://himalayas.app/companies/highscale/jobs/junior-video-editor-5488587163?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "HypeOn AI",
   "jobs": 1,
   "example": "Founding GTM (Europe)",
@@ -254,9 +282,9 @@
  },
  {
   "company": "LeTueLezioni",
-  "jobs": 6,
-  "example": "Insegnante di Francese - Part Time",
-  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-di-francese-part-time-7561564695?utm_source=api",
+  "jobs": 5,
+  "example": "Insegnante per Aiuto Compiti | 2027",
+  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-aiuto-compiti-2027?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -264,13 +292,6 @@
   "jobs": 1,
   "example": "Asesor Cross Selling /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima y prov",
   "link": "https://himalayas.app/companies/mdy/jobs/asesor-cross-selling-r-e-m-o-t-o-full-time-exccelentes-comisiones-lima-y-prov?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Milestone",
-  "jobs": 1,
-  "example": "Junior Attorney (Probate)",
-  "link": "https://himalayas.app/companies/milestoneseventh/jobs/junior-attorney-probate?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -316,13 +337,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Nebius",
-  "jobs": 1,
-  "example": "Service Desk Technician Tier 1",
-  "link": "https://jobicy.com/jobs/171912-service-desk-technician-tier-1",
-  "source": "Jobicy"
- },
- {
   "company": "NTT DATA",
   "jobs": 4,
   "example": "Desarrollador Cobol - Mainframe",
@@ -352,9 +366,9 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 5,
-  "example": "Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-telefonico-trabaja-desde-casa-remoto-bonos-y-comisiones-ilimitadas-5878932345?utm_source=api",
+  "jobs": 6,
+  "example": "Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/remoto-gana-1230-comisiones-descansa-domingo-l-a-v-9am-a-6pm-capacitacion-de-8341236926?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -369,13 +383,6 @@
   "jobs": 1,
   "example": "Werkstudent (m/w/d) Recruiting & Customer Support",
   "link": "https://himalayas.app/companies/provipanda/jobs/werkstudent-m-w-d-recruiting-customer-support?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Qualcomm",
-  "jobs": 1,
-  "example": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
-  "link": "https://himalayas.app/companies/qualcomm/jobs/fy27-intern-business-development-sales-intern-colombia-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -397,6 +404,13 @@
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/relx/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Rentbrella",
+  "jobs": 1,
+  "example": "Não encontrou uma vaga pra você? Deixe seu currículo aqui!",
+  "link": "https://himalayas.app/companies/rentbrella/jobs/nao-encontrou-uma-vaga-pra-voce-deixe-seu-curriculo-aqui?utm_source=api",
   "source": "Himalayas"
  },
  {
