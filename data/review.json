@@ -14,13 +14,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "360dialog",
-  "jobs": 1,
-  "example": "Junior Software Engineer | Remote",
-  "link": "https://himalayas.app/companies/360dialog/jobs/junior-software-engineer-remote?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "adric",
   "jobs": 1,
   "example": "Werkstudent:in Sales Development / B2B Vertrieb (m/w/d) – KI-Startup",
@@ -37,7 +30,7 @@
  {
   "company": "Allara Health",
   "jobs": 3,
-  "example": "Remote Registered Dietitian (1099) | Training Provided",
+  "example": "Remote Registered Dietitian (1099) - Training Provided",
   "link": "https://himalayas.app/companies/allara-health/jobs/remote-registered-dietitian-1099-training-provided-1956323141?utm_source=api",
   "source": "Himalayas"
  },
@@ -199,7 +192,7 @@
  {
   "company": "GEPPETTO SOLUCOES EDUCACIONAIS LTDA",
   "jobs": 1,
-  "example": "Analista de School Experience | Júnior",
+  "example": "Analista de School Experience - Júnior",
   "link": "https://himalayas.app/companies/geppetto-solucoes-educacionais-ltda/jobs/analista-de-school-experience-junior?utm_source=api",
   "source": "Himalayas"
  },
@@ -234,14 +227,14 @@
  {
   "company": "Infleet",
   "jobs": 1,
-  "example": "Analista de Manutenção Jr. | Agendamento",
+  "example": "Analista de Manutenção Jr. - Agendamento",
   "link": "https://himalayas.app/companies/infleet/jobs/analista-de-manutencao-jr-agendamento?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "Intetics",
   "jobs": 1,
-  "example": "1289 | Data Entry Specialist - Day shift - 14:00-22:00",
+  "example": "1289 - Data Entry Specialist - Day shift - 14:00-22:00",
   "link": "https://himalayas.app/companies/intetics/jobs/1289-data-entry-specialist-day-shift-14-00-22-00?utm_source=api",
   "source": "Himalayas"
  },
@@ -262,14 +255,14 @@
  {
   "company": "Kodland",
   "jobs": 1,
-  "example": "APAC | Roblox  ( Philippines,Indonesia,Malaysia )",
+  "example": "APAC - Roblox  ( Philippines,Indonesia,Malaysia )",
   "link": "https://himalayas.app/companies/kodland/jobs/apac-roblox-philippines-indonesia-malaysia?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "LeTueLezioni",
   "jobs": 5,
-  "example": "Insegnante per Aiuto Compiti | 2027",
+  "example": "Insegnante per Aiuto Compiti - 2027",
   "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-aiuto-compiti-2027?utm_source=api",
   "source": "Himalayas"
  },
@@ -283,7 +276,7 @@
  {
   "company": "MJV INNOVATION",
   "jobs": 1,
-  "example": "MJV Bootcamp | AI Builders",
+  "example": "MJV Bootcamp - AI Builders",
   "link": "https://himalayas.app/companies/mjv-innovation/jobs/mjv-bootcamp-ai-builders?utm_source=api",
   "source": "Himalayas"
  },
@@ -341,13 +334,6 @@
   "jobs": 2,
   "example": "Cantonese interpreter",
   "link": "https://himalayas.app/companies/one-world-global-services/jobs/cantonese-interpreter-7881485178?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Panda Technology",
-  "jobs": 1,
-  "example": "Service Desk Technician (Entry-Level, Remote)",
-  "link": "https://himalayas.app/companies/panda-technology/jobs/service-desk-technician-entry-level-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -451,7 +437,7 @@
  {
   "company": "t.serv AG",
   "jobs": 1,
-  "example": "Junior SAP HCM Developer | Technical Consultant (m/w/d)",
+  "example": "Junior SAP HCM Developer - Technical Consultant (m/w/d)",
   "link": "https://himalayas.app/companies/t-serv-ag/jobs/junior-sap-hcm-developer-technical-consultant-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
