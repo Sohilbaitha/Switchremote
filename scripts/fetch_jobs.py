@@ -907,6 +907,20 @@ def final_pass(all_jobs, cfg, now):
     return clean_jobs
 
 
+def page_gone(job):
+    """True only when the apply page itself says the job is gone (404 or 410).
+    Any other answer, or none, keeps the job. Himalayas has its own check and refuses this one."""
+    if job.get("source") == "Himalayas":
+        return False
+    try:
+        with urllib.request.urlopen(urllib.request.Request(job["url"], headers=HEADERS), timeout=20):
+            return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except Exception:
+        return False
+
+
 def main():
     cfg = json.loads(SOURCES.read_text())
     tasks = [("Remotive", remotive), ("Jobicy", jobicy), ("Himalayas", himalayas),
@@ -995,6 +1009,10 @@ def main():
     print(f"Kept {carried} jobs from earlier refreshes, removed {closed} that have closed")
 
     jobs = final_pass(found.values(), cfg, now)[:MAX_JOBS]
+    gone = [j for j in jobs if page_gone(j)]
+    for j in gone:
+        print("CLOSED", j["company"], "-", j["title"])
+    jobs = [j for j in jobs if j not in gone]
     if (succeeded == 0 or not jobs) and OUT.exists():
         print("No sources worked or nothing matched, keeping the old file.")
         return
