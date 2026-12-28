@@ -7,6 +7,20 @@
   "source": "Himalayas"
  },
  {
+  "company": "23DATA GmbH",
+  "jobs": 1,
+  "example": "Junior ETL-Developer / Business Analyst m/w/d - Remote - deutschlandweit",
+  "link": "https://himalayas.app/companies/23data-gmbh/jobs/junior-etl-developer-business-analyst-m-w-d-remote-deutschlandweit?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "360dialog",
+  "jobs": 1,
+  "example": "Junior Software Engineer | Remote",
+  "link": "https://himalayas.app/companies/360dialog/jobs/junior-software-engineer-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "adric",
   "jobs": 1,
   "example": "Werkstudent:in Sales Development / B2B Vertrieb (m/w/d) – KI-Startup",
@@ -39,13 +53,6 @@
   "jobs": 1,
   "example": "Asistente de Finanzas/Home Office",
   "link": "https://himalayas.app/companies/arch-latam/jobs/asistente-de-finanzas-home-office?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Assurant",
-  "jobs": 2,
-  "example": "Summer 2027 Intern: Employee Relations & People Partner Intern",
-  "link": "https://himalayas.app/companies/assurant/jobs/summer-2027-intern-employee-relations-people-partner-intern-9507807967?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -139,13 +146,6 @@
   "example": "Fiscaliste junior H/F",
   "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
   "source": "Himalayas"
- },
- {
-  "company": "Eastwood &#038; Cleef",
-  "jobs": 1,
-  "example": "Medical Writing Fellow – Value-Based Care",
-  "link": "https://jobicy.com/jobs/172322-medical-writing-fellow-value-based-care",
-  "source": "Jobicy"
  },
  {
   "company": "Efí Bank",
@@ -275,9 +275,9 @@
  },
  {
   "company": "MDY",
-  "jobs": 2,
-  "example": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
-  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-4215959244?utm_source=api",
+  "jobs": 4,
+  "example": "R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa",
+  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-crosseling-turno-tarde-gana-s-1830-trabaja-desde-casa-1247200554?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -359,7 +359,7 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 7,
+  "jobs": 6,
   "example": "¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones",
   "link": "https://himalayas.app/companies/partner-service-sac/jobs/campana-ventas-123-remoto-turnos-tarde-full-time-y-semi-full-comisiones?utm_source=api",
   "source": "Himalayas"
@@ -390,13 +390,6 @@
   "jobs": 1,
   "example": "Philippines Market Explorer (Internship)",
   "link": "https://himalayas.app/companies/reapra-pte-ltd/jobs/philippines-market-explorer-internship?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Relias Healthcare",
-  "jobs": 1,
-  "example": "Revenue Assurance Specialist I",
-  "link": "https://himalayas.app/companies/relias-healthcare/jobs/revenue-assurance-specialist-i?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -439,6 +432,13 @@
   "jobs": 1,
   "example": "Desarrollador Java/Quarkus Junior",
   "link": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "SPIRIT/21",
+  "jobs": 1,
+  "example": "SAP Public Cloud Consultant (w/m/d) - intern",
+  "link": "https://himalayas.app/companies/spirit-21/jobs/sap-public-cloud-consultant-w-m-d-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
