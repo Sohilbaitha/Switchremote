@@ -35,6 +35,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Assist World",
+  "jobs": 1,
+  "example": "Marketing & Social Media Assistant",
+  "link": "https://himalayas.app/companies/assist-world/jobs/marketing-social-media-assistant?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Beneficiar Entidad Cooperativa",
   "jobs": 1,
   "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
@@ -120,13 +127,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Dougs",
-  "jobs": 1,
-  "example": "Fiscaliste junior H/F",
-  "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Efí Bank",
   "jobs": 1,
   "example": "Pessoa Engenheira de Cibersegurança Júnior",
@@ -142,7 +142,7 @@
  },
  {
   "company": "EMTELCO S.A.",
-  "jobs": 6,
+  "jobs": 5,
   "example": "Asesor Comercial // Medellín",
   "link": "https://himalayas.app/companies/emtelco-s-a/jobs/asesor-comercial-medellin?utm_source=api",
   "source": "Himalayas"
@@ -204,6 +204,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "HIGHSCALE",
+  "jobs": 1,
+  "example": "Junior Video Editor",
+  "link": "https://himalayas.app/companies/highscale/jobs/junior-video-editor-5488587163?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "HypeOn AI",
   "jobs": 1,
   "example": "Founding GTM (Europe)",
@@ -247,16 +254,23 @@
  },
  {
   "company": "LeTueLezioni",
-  "jobs": 5,
-  "example": "Insegnante per Aiuto Compiti | 2027",
-  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-aiuto-compiti-2027?utm_source=api",
+  "jobs": 6,
+  "example": "Insegnante di Francese - Part Time",
+  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-di-francese-part-time-7561564695?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "MDY",
-  "jobs": 3,
-  "example": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
-  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca?utm_source=api",
+  "jobs": 1,
+  "example": "Asesor Cross Selling /R.E.M.O.T.O/Full Time/Exccelentes comisiones - Lima y prov",
+  "link": "https://himalayas.app/companies/mdy/jobs/asesor-cross-selling-r-e-m-o-t-o-full-time-exccelentes-comisiones-lima-y-prov?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Milestone",
+  "jobs": 1,
+  "example": "Junior Attorney (Probate)",
+  "link": "https://himalayas.app/companies/milestoneseventh/jobs/junior-attorney-probate?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -338,9 +352,9 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 4,
-  "example": "Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-financiero-alfin-banco-trabajo-remoto-descansa-domingo-y-feriados?utm_source=api",
+  "jobs": 5,
+  "example": "Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-telefonico-trabaja-desde-casa-remoto-bonos-y-comisiones-ilimitadas-5878932345?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -355,6 +369,13 @@
   "jobs": 1,
   "example": "Werkstudent (m/w/d) Recruiting & Customer Support",
   "link": "https://himalayas.app/companies/provipanda/jobs/werkstudent-m-w-d-recruiting-customer-support?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Qualcomm",
+  "jobs": 1,
+  "example": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
+  "link": "https://himalayas.app/companies/qualcomm/jobs/fy27-intern-business-development-sales-intern-colombia-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -383,13 +404,6 @@
   "jobs": 1,
   "example": "Junior Recruiter",
   "link": "https://himalayas.app/companies/reworks-solutions/jobs/junior-recruiter?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Samsara",
-  "jobs": 1,
-  "example": "Account Development Representative - Canada",
-  "link": "https://himalayas.app/companies/samsara/jobs/account-development-representative-canada-7383460802?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -425,13 +439,6 @@
   "jobs": 1,
   "example": "Paid opportunity - Object Photography Collection (Mobile-Friendly)",
   "link": "https://himalayas.app/companies/summa-linguae-technologies/jobs/paid-opportunity-object-photography-collection-mobile-friendly?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "SVH Travel",
-  "jobs": 2,
-  "example": "Customer Support - WFH",
-  "link": "https://himalayas.app/companies/svh-travel/jobs/customer-support-wfh?utm_source=api",
   "source": "Himalayas"
  },
  {
