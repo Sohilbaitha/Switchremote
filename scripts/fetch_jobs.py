@@ -369,10 +369,13 @@ def pay_of(low, high, currency="USD", period="year"):
     currency = re.sub(r"[^A-Za-z]", "", str(currency or "USD")).upper()[:3] or "USD"
     per = {"year": "a year", "yearly": "a year", "annual": "a year", "month": "a month",
            "monthly": "a month", "week": "a week", "weekly": "a week", "hour": "an hour",
-           "hourly": "an hour"}.get(str(period or "year").lower(), "a year")
+           "hourly": "an hour"}.get(str(period or "year").lower())
+    if not per:
+        return ""   # a period we do not know: better no pay than a wrong one
     if per == "a year" and max(low, high) < 1000:
         return ""   # a yearly figure this small is a data mistake at the source
-    amount = f"{low:,.0f} to {high:,.0f}" if 0 < low < high else f"{(high or low):,.0f}"
+    num = lambda x: f"{x:,.0f}" if x == int(x) else f"{x:,.2f}"
+    amount = f"{num(low)} to {num(high)}" if 0 < low < high else num(high or low)
     return f"{currency} {amount} {per}"
 
 
@@ -490,7 +493,9 @@ def himalayas_job(j):
                 clean(j.get("description") or j.get("excerpt")) + " " + level,
                 logo=j.get("companyLogo") or "", level=level, expires=j.get("expiryDate"),
                 about=clean(j.get("excerpt") or j.get("description")), kind=j.get("employmentType"),
-                pay=pay_of(j.get("minSalary"), j.get("maxSalary"), j.get("currency") or j.get("salaryCurrency")))
+                # The source says if the amount is per hour, month or year. Without that we show no pay.
+                pay=pay_of(j.get("minSalary"), j.get("maxSalary"), j.get("currency") or j.get("salaryCurrency"),
+                           j["salaryPeriod"]) if j.get("salaryPeriod") else "")
 
 
 def himalayas():
