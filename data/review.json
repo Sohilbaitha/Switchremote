@@ -99,13 +99,6 @@
   "note": "name looks like a staffing or outsourcing agency"
  },
  {
-  "company": "Clear Demand",
-  "jobs": 1,
-  "example": "Machine Learning Engineer - Internship",
-  "link": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Clera",
   "jobs": 1,
   "example": "Associate Broker/Underwriter",
@@ -187,6 +180,13 @@
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/esko/jobs/sales-development-representative-2697212916?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Ewing Outdoor Supply",
+  "jobs": 1,
+  "example": "NALP Career Fair-Nationwide Openings",
+  "link": "https://himalayas.app/companies/ewing-outdoor-supply/jobs/nalp-career-fair-nationwide-openings?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -366,9 +366,9 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 6,
-  "example": "Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/remoto-gana-1230-comisiones-descansa-domingo-l-a-v-9am-a-6pm-capacitacion-de-8341236926?utm_source=api",
+  "jobs": 7,
+  "example": "Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-de-ventas-rubro-financiero-para-alfin-capa-corta-sab-hasta-las-3pm?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -439,6 +439,13 @@
   "jobs": 2,
   "example": "Aprendiz de Comunicaciones / Remoto",
   "link": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "smava",
+  "jobs": 1,
+  "example": "Kundenberater - Kreditabsicherung im Homeoffice (w/m/d)",
+  "link": "https://himalayas.app/companies/smava/jobs/kundenberater-kreditabsicherung-im-homeoffice-w-m-d?utm_source=api",
   "source": "Himalayas"
  },
  {
