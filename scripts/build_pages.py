@@ -167,6 +167,20 @@ def where_text(j):
     return "in " + ", ".join(short_places(c))
 
 
+PAY_LINE = re.compile(r"^([A-Z]{3}) ([\d,]+)(?: to ([\d,]+))? (?:a|an) (year|month|week|hour)$")
+
+
+def base_salary(pay):
+    """Salary data for Google, only when the source states a clear amount. Never a guess."""
+    m = PAY_LINE.match((pay or "").strip())
+    if not m:
+        return None
+    low, high = (int(x.replace(",", "")) if x else None for x in (m.group(2), m.group(3)))
+    value = {"@type": "QuantitativeValue", "unitText": m.group(4).upper()}
+    value.update({"minValue": low, "maxValue": high} if high else {"value": low})
+    return {"@type": "MonetaryAmount", "currency": m.group(1), "value": value}
+
+
 def job_ld(j):
     """Google Jobs data, built only from facts in the listing."""
     title = short_title(j)
@@ -211,6 +225,9 @@ def job_ld(j):
         if key in kind.lower():
             ld["employmentType"] = value
             break
+    salary = base_salary(j.get("pay"))
+    if salary:
+        ld["baseSalary"] = salary
     return ld
 
 
