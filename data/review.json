@@ -7,13 +7,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "23DATA GmbH",
-  "jobs": 1,
-  "example": "Junior ETL-Developer / Business Analyst m/w/d - Remote - deutschlandweit",
-  "link": "https://himalayas.app/companies/23data-gmbh/jobs/junior-etl-developer-business-analyst-m-w-d-remote-deutschlandweit?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "adric",
   "jobs": 1,
   "example": "Werkstudent:in Sales Development / B2B Vertrieb (m/w/d) – KI-Startup",
@@ -70,13 +63,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Censys",
-  "jobs": 1,
-  "example": "Sales Development Representative, Singapore",
-  "link": "https://himalayas.app/companies/censys/jobs/sales-development-representative-singapore?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Central Ailos",
   "jobs": 1,
   "example": "Analista de Crédito I- Foco em Políticas de Crédito",
@@ -100,7 +86,7 @@
  },
  {
   "company": "Conduent",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Remote - Customer Service Representative",
   "link": "https://himalayas.app/companies/conduent/jobs/remote-customer-service-representative?utm_source=api",
   "source": "Himalayas"
@@ -131,13 +117,6 @@
   "jobs": 1,
   "example": "Junior Quantitative Researcher",
   "link": "https://himalayas.app/companies/deeter-analytics/jobs/junior-quantitative-researcher?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Dougs",
-  "jobs": 1,
-  "example": "Fiscaliste junior H/F",
-  "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -204,6 +183,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Give",
+  "jobs": 1,
+  "example": "Creative Intern",
+  "link": "https://himalayas.app/companies/give/jobs/creative-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Grupo Ceta",
   "jobs": 3,
   "example": "Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS",
@@ -250,6 +236,13 @@
   "jobs": 1,
   "example": "Klantenservice Medewerker (Volledig thuis of hybride)",
   "link": "https://himalayas.app/companies/klant-contact-diensten/jobs/klantenservice-medewerker-volledig-thuis-of-hybride?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "knowmad mood",
+  "jobs": 1,
+  "example": "Junior AI Developer - Remoto",
+  "link": "https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto-3059261424?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -302,13 +295,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Motorola Solutions",
-  "jobs": 1,
-  "example": "Junior Product Owner – Command Center Voice Software",
-  "link": "https://himalayas.app/companies/motorola-solutions/jobs/junior-product-owner-command-center-voice-software?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Motu Novu LLC",
   "jobs": 1,
   "example": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
@@ -327,6 +313,13 @@
   "jobs": 4,
   "example": "Desarrollador Cobol - Mainframe",
   "link": "https://himalayas.app/companies/nttdata/jobs/desarrollador-cobol-mainframe?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Nuvant Consulting Group",
+  "jobs": 1,
+  "example": "Client Account Representative",
+  "link": "https://himalayas.app/companies/nuvant-consulting-group/jobs/client-account-representative-1577012509?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -351,24 +344,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "PerfectServe",
-  "jobs": 1,
-  "example": "Support Specialist - Tier 1 - US Remote",
-  "link": "https://jobicy.com/jobs/172406-support-specialist-tier-1-us-remote",
-  "source": "Jobicy"
- },
- {
   "company": "Pick Up Consultores SPA",
   "jobs": 1,
   "example": "Asistente Reclutamiento y Selección Reemplazo Remoto",
   "link": "https://himalayas.app/companies/pick-up-consultores-spa/jobs/asistente-reclutamiento-y-seleccion-reemplazo-remoto?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "ProviPanda",
-  "jobs": 1,
-  "example": "Werkstudent (m/w/d) Recruiting & Customer Support",
-  "link": "https://himalayas.app/companies/provipanda/jobs/werkstudent-m-w-d-recruiting-customer-support?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -414,31 +393,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Softtek",
-  "jobs": 1,
-  "example": "Desarrollador Java/Quarkus Junior",
-  "link": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "SPIRIT/21",
-  "jobs": 1,
-  "example": "SAP Public Cloud Consultant (w/m/d) - intern",
-  "link": "https://himalayas.app/companies/spirit-21/jobs/sap-public-cloud-consultant-w-m-d-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Summa Linguae Technologies",
   "jobs": 1,
   "example": "Paid opportunity - Object Photography Collection (Mobile-Friendly)",
   "link": "https://himalayas.app/companies/summa-linguae-technologies/jobs/paid-opportunity-object-photography-collection-mobile-friendly?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "t.serv AG",
-  "jobs": 1,
-  "example": "Junior SAP HCM Developer - Technical Consultant (m/w/d)",
-  "link": "https://himalayas.app/companies/t-serv-ag/jobs/junior-sap-hcm-developer-technical-consultant-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -502,13 +460,6 @@
   "jobs": 1,
   "example": "Onboarding Specialist, Hotels (APAC, Full-time Contract)",
   "link": "https://himalayas.app/companies/valsoft-corporation/jobs/onboarding-specialist-hotels-apac-full-time-contract?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Vertis Digital",
-  "jobs": 1,
-  "example": "Intern - Business Analyst",
-  "link": "https://himalayas.app/companies/vertis-digital/jobs/intern-business-analyst?utm_source=api",
   "source": "Himalayas"
  },
  {
