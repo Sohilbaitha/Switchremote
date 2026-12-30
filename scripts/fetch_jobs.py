@@ -222,6 +222,9 @@ EXP_NEAR = re.compile(r"experience|\bexp\b|background|track record|worked|workin
 NOT_EXP = re.compile(r"^\W*(old|of age|ago|in business|in the (market|business)|of (history|growth|operations?|"
                      r"excellence|innovation|service)|contract|fixed|program|programme|course|degree|"
                      r"diploma|warranty|anniversary)", re.I)
+# "2-4 years in operations, warehouse or billing roles": experience asked for without the word itself
+YEARS_IN = re.compile(r"^\s*(?:of\s+\w+\s+)?(?:in|as)\s+(?!business\b|the (?:market|business)\b|a row\b|operation\b|existence\b|our\b|total\b)", re.I)
+YEARS_ASK = re.compile(r"(?:\bat least|\bminimum(?: of)?|\bmin\.?)\W*$", re.I)
 UP_TO = re.compile(r"(up ?to|less than|under|below|maximum( of)?|max\.?|no more than|not more than)\W*$", re.I)
 # The listing itself says freshers are welcome
 EXPLICIT = re.compile(
@@ -259,7 +262,8 @@ def exp_years(text):
         raw = m.group(1).lower()
         n = _WORDS.get(raw, int(raw) if raw.isdigit() else 0)
         before, after = text[max(0, m.start() - 60):m.start()], text[m.end():m.end() + 70]
-        if n > 10 or NOT_EXP.match(after) or not EXP_NEAR.search(before + " " + after):
+        asked = YEARS_IN.match(after) and (re.search(r"\d\s*(?:\+|plus|-|\u2013|\u2014|to\b)", m.group(0)) or YEARS_ASK.search(before))
+        if n > 10 or NOT_EXP.match(after) or not (asked or EXP_NEAR.search(before + " " + after)):
             continue   # company history ("25 years in business"), age, degree length and so on
         found.append(0 if UP_TO.search(before) else n)
     return min(found) if found else None
