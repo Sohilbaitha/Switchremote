@@ -21,13 +21,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Afonso França Engenharia",
-  "jobs": 1,
-  "example": "Analista Contábil",
-  "link": "https://himalayas.app/companies/afonso-franca-engenharia/jobs/analista-contabil?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Allara Health",
   "jobs": 3,
   "example": "Remote Registered Dietitian (1099) - Training Provided",
@@ -42,6 +35,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "CareSource",
+  "jobs": 1,
+  "example": "2027 Summer Internship Program - IT Encounter modernization and Automation",
+  "link": "https://himalayas.app/companies/caresource/jobs/2027-summer-internship-program-it-encounter-modernization-and-automation?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "CarShine Luxury Detailing Inc.",
   "jobs": 1,
   "example": "Sales Coordinator (Weekend Remote) - Perfect for Students & Early-Career Profess",
@@ -53,13 +53,6 @@
   "jobs": 1,
   "example": "Aplicador de estudios estudios San Mateo Tlaltenango",
   "link": "https://himalayas.app/companies/ccs-consulta-capacita-y-selecciona/jobs/aplicador-de-estudios-estudios-san-mateo-tlaltenango?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Central Ailos",
-  "jobs": 1,
-  "example": "Analista de Crédito I- Foco em Políticas de Crédito",
-  "link": "https://himalayas.app/companies/central-ailos/jobs/analista-de-credito-i-foco-em-politicas-de-credito?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -88,6 +81,13 @@
   "jobs": 1,
   "example": "Ejecutivo comercial ventas pago diario - Horario flexible comision sin tope",
   "link": "https://himalayas.app/companies/consubanco-s-a-institucion-de-banca-multiple/jobs/ejecutivo-comercial-ventas-pago-diario-horario-flexible-comision-sin-tope?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Deal Group",
+  "jobs": 1,
+  "example": "Assistente de Monitoração - Noturno",
+  "link": "https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -156,9 +156,9 @@
  },
  {
   "company": "GEA Internacional",
-  "jobs": 7,
-  "example": "Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800",
-  "link": "https://himalayas.app/companies/gea-internacional/jobs/trabaja-en-casa-teleoperador-claro-peru-sin-experiencia-gana-mas-de-s-1800?utm_source=api",
+  "jobs": 8,
+  "example": "Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más",
+  "link": "https://himalayas.app/companies/gea-internacional/jobs/trabajo-remoto-atencion-al-cliente-sin-experiencia-claro-peru-gana-mas?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -246,6 +246,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Liberty Mutual",
+  "jobs": 1,
+  "example": "Global Risk Solutions Claims Specialist Development Program (January, June 2027)",
+  "link": "https://himalayas.app/companies/liberty-mutual/jobs/global-risk-solutions-claims-specialist-development-program-january-june-2027?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
   "jobs": 1,
   "example": "Analista de Suporte JR - Atendimento - Exclusiva para pessoas com deficiência",
@@ -316,6 +323,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Principia",
+  "jobs": 1,
+  "example": "Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop",
+  "link": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "REAPRA PTE. LTD.",
   "jobs": 1,
   "example": "Philippines Market Explorer (Internship)",
@@ -334,6 +348,20 @@
   "jobs": 1,
   "example": "Junior Recruiter",
   "link": "https://himalayas.app/companies/reworks-solutions/jobs/junior-recruiter?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Rezifi",
+  "jobs": 1,
+  "example": "Junior React Developer",
+  "link": "https://himalayas.app/companies/rezifi/jobs/junior-react-developer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Salescode.ai",
+  "jobs": 1,
+  "example": "SDR Middle East (Remote)",
+  "link": "https://himalayas.app/companies/salescode-ai/jobs/sdr-middle-east-remote?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -379,6 +407,27 @@
   "source": "Himalayas"
  },
  {
+  "company": "Taiwan Semiconductor Manufacturing",
+  "jobs": 1,
+  "example": "2026 TSMC Virtual Series Registration",
+  "link": "https://himalayas.app/companies/taiwan-semiconductor-manufacturing/jobs/2026-tsmc-virtual-series-registration-phoenix-az-us-85083?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "TCC",
+  "jobs": 1,
+  "example": "Auxiliar Digitación - Agencia de Aduanas",
+  "link": "https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "teleperformance.com",
+  "jobs": 1,
+  "example": "Healthcare Sales - Remote",
+  "link": "https://himalayas.app/companies/teleperformance-com/jobs/healthcare-sales-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "TGP",
   "jobs": 1,
   "example": "SDR Colombia",
@@ -414,6 +463,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "TRUSTCORP SAC",
+  "jobs": 1,
+  "example": "Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para",
+  "link": "https://himalayas.app/companies/trustcorp-sac/jobs/call-center-ventas-turno-tarde-fijo-clientes-interesados-trabajo-remoto-para-7084412580?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "TRUSTEQ GmbH",
   "jobs": 1,
   "example": "Cybersecurity & AI Intern / Working Student (m/w/d)",
@@ -422,9 +478,9 @@
  },
  {
   "company": "Tusclasesparticulares",
-  "jobs": 2,
-  "example": "Profesor/a de Matemáticas - Con/sin Experiencia",
-  "link": "https://himalayas.app/companies/tusclasesparticulares/jobs/profesor-a-de-matematicas-con-sin-experiencia?utm_source=api",
+  "jobs": 3,
+  "example": "Auxiliar Administrativo - Clases de Matemáticas",
+  "link": "https://himalayas.app/companies/tusclasesparticulares/jobs/auxiliar-administrativo-clases-de-matematicas?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -453,6 +509,13 @@
   "jobs": 1,
   "example": "Business Development Representative (German speaking)",
   "link": "https://himalayas.app/companies/virtuagym-com/jobs/business-development-representative-german-speaking?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Wavestone",
+  "jobs": 1,
+  "example": "Stage - Cybersécurité des SI industriels et innovation : quelles solutions émerg",
+  "link": "https://himalayas.app/companies/wavestone/jobs/stage-cybersecurite-des-si-industriels-et-innovation-quelles-solutions-emerg?utm_source=api",
   "source": "Himalayas"
  },
  {
