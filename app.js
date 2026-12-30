@@ -10,9 +10,8 @@ const PLACES = [
   ['Indonesia', '\u{1F1EE}\u{1F1E9} Indonesia'],
   ['Vietnam', '\u{1F1FB}\u{1F1F3} Vietnam'],
   ['Malaysia', '\u{1F1F2}\u{1F1FE} Malaysia'],
-  ['Thailand', '\u{1F1F9}\u{1F1ED} Thailand'],
-  // Jobs open to people in any country
-  ['Worldwide', '\u{1F30D} Anywhere']
+  ['Thailand', '\u{1F1F9}\u{1F1ED} Thailand']
+  // Jobs open to any country show under "All jobs" and on every country, so they need no button of their own
 ];
 const POST_URL = 'post-a-job.html';
 const BOOKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg>';
@@ -218,7 +217,7 @@ function otherCountries() {
 function drawChips() {
   chipsEl.replaceChildren();
   // The home and internships pages show every country that has jobs right now
-  const places = HOME && !INTERN_PAGE ? PLACES : [...PLACES.slice(0, -1), ...otherCountries(), PLACES[PLACES.length - 1]];
+  const places = HOME && !INTERN_PAGE ? PLACES : [...PLACES, ...otherCountries()];
   const base = INTERN_PAGE ? [['Internships', 'All internships'], ...places.slice(1)] : places;
   const all = saved.size ? [base[0], ['saved', 'Saved'], ...base.slice(1)] : base;
   all.forEach(([value, label]) => {
