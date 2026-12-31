@@ -1,9 +1,23 @@
 [
  {
+  "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+  "jobs": 1,
+  "example": "Assistant CRA FSP - Poland",
+  "link": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/assistant-cra-fsp-poland?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "7COMm",
   "jobs": 1,
   "example": "Analista de Qualidade (QA) Júnior",
   "link": "https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "ActiveProspect",
+  "jobs": 1,
+  "example": "Business Development Representative",
+  "link": "https://himalayas.app/companies/activeprospect/jobs/business-development-representative?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -21,17 +35,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Appetizer Labs",
+  "jobs": 1,
+  "example": "Werkstudent B2B Sales & Neukundengewinnung (m/w/d)",
+  "link": "https://himalayas.app/companies/appetizer-labs/jobs/werkstudent-b2b-sales-neukundengewinnung-m-w-d?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Aprende Institute",
   "jobs": 1,
   "example": "Docente virtual de Organización de Eventos - Jornada AM",
   "link": "https://himalayas.app/companies/aprende-institute/jobs/docente-virtual-de-organizacion-de-eventos-jornada-am?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "AsiaLocalize",
-  "jobs": 1,
-  "example": "Cantonese OPI\\VRI Interpretation Vacancy",
-  "link": "https://himalayas.app/companies/asialocalize/jobs/cantonese-opi-vri-interpretation-vacancy-6271036229?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -43,9 +57,9 @@
  },
  {
   "company": "Atento",
-  "jobs": 1,
-  "example": "¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet",
-  "link": "https://himalayas.app/companies/atento/jobs/trabaja-desde-casa-atencion-al-cliente-movistar-part-time-planilla-complet?utm_source=api",
+  "jobs": 3,
+  "example": "Solo Atención al Cliente/No Ventas/Turno Tarde Noche/Full Remoto/Asesor con o si",
+  "link": "https://himalayas.app/companies/atento/jobs/solo-atencion-al-cliente-no-ventas-turno-tarde-noche-full-remoto-asesor-con-o-si?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -53,6 +67,13 @@
   "jobs": 1,
   "example": "CSR I- SCA-Remote",
   "link": "https://himalayas.app/companies/axon-river-llc/jobs/csr-i-sca-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Beneficiar Entidad Cooperativa",
+  "jobs": 1,
+  "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
+  "link": "https://himalayas.app/companies/beneficiar-entidad-cooperativa/jobs/auxiliar-de-monitoreo-de-servicios-y-transacciones?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -77,10 +98,24 @@
   "source": "Himalayas"
  },
  {
+  "company": "CCS - Consulta, Capacita y Selecciona",
+  "jobs": 1,
+  "example": "Aplicador de estudios estudios San Mateo Tlaltenango",
+  "link": "https://himalayas.app/companies/ccs-consulta-capacita-y-selecciona/jobs/aplicador-de-estudios-estudios-san-mateo-tlaltenango?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Censys",
   "jobs": 1,
   "example": "Sales Development Representative, Singapore",
   "link": "https://himalayas.app/companies/censys/jobs/sales-development-representative-singapore?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Change",
+  "jobs": 1,
+  "example": "Klantadviseur bij Eneco in Huis 18 Januari 2027 Turkije",
+  "link": "https://himalayas.app/companies/change/jobs/klantadviseur-bij-eneco-in-huis-18-januari-2027-turkije?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -95,13 +130,6 @@
   "jobs": 1,
   "example": "Actuarial Analyst Intern",
   "link": "https://himalayas.app/companies/coalition/jobs/actuarial-analyst-intern-3879985974?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Cologix, Inc.",
-  "jobs": 2,
-  "example": "Summer Internship - Billing Financial Systems",
-  "link": "https://himalayas.app/companies/cologix-inc/jobs/summer-internship-billing-financial-systems?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -126,6 +154,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Customer Analytics International",
+  "jobs": 1,
+  "example": "Strategic Consulting Intern / Associate - Customer Operations & Sales",
+  "link": "https://himalayas.app/companies/customer-analytics-international/jobs/strategic-consulting-intern-associate-customer-operations-sales?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Deal Group",
   "jobs": 1,
   "example": "Assistente de Monitoração - Noturno",
@@ -134,9 +169,9 @@
  },
  {
   "company": "Deccan AI",
-  "jobs": 11,
-  "example": "Instrumental Musicians & Music Creators – Remote Recording Opportunity",
-  "link": "https://himalayas.app/companies/deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity?utm_source=api",
+  "jobs": 2,
+  "example": "Native Australian English Speakers - Remote Freelance Audio Project",
+  "link": "https://himalayas.app/companies/deccan-ai/jobs/native-australian-english-speakers-remote-freelance-audio-project?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -144,6 +179,20 @@
   "jobs": 1,
   "example": "Bezahltes Pflichtpraktikum Vertrieb (m/w/d) - Chat & Telefon - Tierversicherung",
   "link": "https://himalayas.app/companies/die-tierversicherer/jobs/bezahltes-pflichtpraktikum-vertrieb-m-w-d-chat-telefon-tierversicherung?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Direcional Engenharia (Trainee Direcional 2026)",
+  "jobs": 1,
+  "example": "DESENVOLVEDOR JR",
+  "link": "https://himalayas.app/companies/direcional-engenharia-trainee-direcional-2026/jobs/desenvolvedor-jr?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Dougs",
+  "jobs": 1,
+  "example": "Fiscaliste junior H/F",
+  "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -161,6 +210,28 @@
   "source": "Himalayas"
  },
  {
+  "company": "Everience Benelux",
+  "jobs": 1,
+  "example": "Junior Network Engineer",
+  "link": "https://himalayas.app/companies/everience-benelux/jobs/junior-network-engineer?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "FFG FINANZCHECK Finanzportale GmbH",
+  "jobs": 2,
+  "example": "Call Center Agent - Kreditabsicherung im Homeoffice (w/m/d)",
+  "link": "https://himalayas.app/companies/ffg-finanzcheck-finanzportale-gmbh/jobs/call-center-agent-kreditabsicherung-im-homeoffice-w-m-d-8914305094?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Fisher Agencies American Income",
+  "jobs": 1,
+  "example": "RECENT GRADS -Entry Level Sales Representative",
+  "link": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/recent-grads-entry-level-sales-representative?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
+ },
+ {
   "company": "Foundever",
   "jobs": 1,
   "example": "Customer Service Advisor - French (Any Location, Any Location, MA)",
@@ -172,6 +243,13 @@
   "jobs": 1,
   "example": "Junior AI and Business Systems Associate",
   "link": "https://himalayas.app/companies/fouress-synergy/jobs/junior-ai-and-business-systems-associate?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Franciscan Missionaries of Our Lady Health System",
+  "jobs": 1,
+  "example": "Imaging Assistant",
+  "link": "https://himalayas.app/companies/franciscan-missionaries-of-our-lady-health-system/jobs/imaging-assistant?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -190,9 +268,9 @@
  },
  {
   "company": "GEA Internacional",
-  "jobs": 2,
-  "example": "Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más",
-  "link": "https://himalayas.app/companies/gea-internacional/jobs/trabajo-remoto-atencion-al-cliente-sin-experiencia-claro-peru-gana-mas?utm_source=api",
+  "jobs": 1,
+  "example": "Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula",
+  "link": "https://himalayas.app/companies/gea-internacional/jobs/asesor-de-ventas-trabaja-desde-casa-turno-manana-gana-hasta-s-2500-postula-2052338380?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -211,7 +289,7 @@
  },
  {
   "company": "Grupo Ceta",
-  "jobs": 2,
+  "jobs": 3,
   "example": "Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS",
   "link": "https://himalayas.app/companies/grupo-ceta/jobs/call-center-atencion-al-cliente-zona-norte-para-campana-de-electrodomesticos?utm_source=api",
   "source": "Himalayas"
@@ -245,10 +323,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Infleet",
+  "company": "Intetics",
   "jobs": 1,
-  "example": "Analista de Manutenção Jr. - Agendamento",
-  "link": "https://himalayas.app/companies/infleet/jobs/analista-de-manutencao-jr-agendamento?utm_source=api",
+  "example": "1289 - Data Entry Specialist - Day shift - 14:00-22:00",
+  "link": "https://himalayas.app/companies/intetics/jobs/1289-data-entry-specialist-day-shift-14-00-22-00?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Jerry",
+  "jobs": 1,
+  "example": "Legal Operations Associate, Compliance & Automation",
+  "link": "https://himalayas.app/companies/jerry/jobs/legal-operations-associate-compliance-automation-6503682834?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -259,10 +344,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Klant Contact Diensten",
+  "jobs": 1,
+  "example": "Klantenservice Medewerker (Volledig thuis of hybride)",
+  "link": "https://himalayas.app/companies/klant-contact-diensten/jobs/klantenservice-medewerker-volledig-thuis-of-hybride?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Konecta Brasil",
-  "jobs": 3,
-  "example": "Lima / Teletrabajo Atc cross Turno tarde S/1230 + bonos Te entregamos Pc",
-  "link": "https://himalayas.app/companies/konecta-brasil/jobs/lima-teletrabajo-atc-cross-turno-tarde-s-1230-bonos-te-entregamos-pc?utm_source=api",
+  "jobs": 5,
+  "example": "¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac",
+  "link": "https://himalayas.app/companies/konecta-brasil/jobs/hoy-trabaja-desde-casa-atencion-al-cliente-turno-pm-te-damos-la-pc-capac?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -274,9 +366,9 @@
  },
  {
   "company": "LeTueLezioni",
-  "jobs": 2,
-  "example": "Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time",
-  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-il-sostegno-scolastico-e-l-aiuto-compiti-part-time-1226185510?utm_source=api",
+  "jobs": 5,
+  "example": "Insegnante per Aiuto Compiti - 2027",
+  "link": "https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-aiuto-compiti-2027?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -303,15 +395,22 @@
  {
   "company": "MDY",
   "jobs": 4,
-  "example": "Asesor Cross Selling A.T.C /R.E.M.O.T.O/Full Time/Excelentes comisiones/ Todo Li",
-  "link": "https://himalayas.app/companies/mdy/jobs/asesor-cross-selling-a-t-c-r-e-m-o-t-o-full-time-excelentes-comisiones-todo-li?utm_source=api",
+  "example": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
+  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-2391438040?utm_source=api",
   "source": "Himalayas"
  },
  {
+  "company": "MKS2 Technologies",
+  "jobs": 1,
+  "example": "Junior DataOps Engineer",
+  "link": "https://jobicy.com/jobs/173634-junior-dataops-engineer",
+  "source": "Jobicy"
+ },
+ {
   "company": "Nachhilfeunterricht",
-  "jobs": 2,
-  "example": "Online-Nachhilfe geben: Nebenjob im Homeoffice (m/w/d)",
-  "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/online-nachhilfe-geben-nebenjob-im-homeoffice-m-w-d?utm_source=api",
+  "jobs": 4,
+  "example": "Quereinsteiger für Online-Unterricht (m/w/d)",
+  "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/quereinsteiger-fur-online-unterricht-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -322,17 +421,45 @@
   "source": "Himalayas"
  },
  {
+  "company": "NTT DATA",
+  "jobs": 1,
+  "example": "Desarrollador Cobol - Mainframe",
+  "link": "https://himalayas.app/companies/nttdata/jobs/desarrollador-cobol-mainframe?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Nuvant Consulting Group",
+  "jobs": 1,
+  "example": "Remote Account Advisor",
+  "link": "https://himalayas.app/companies/nuvant-consulting-group/jobs/remote-account-advisor?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "One World Global Services",
-  "jobs": 3,
-  "example": "Mexico: Spanish Interpreter",
-  "link": "https://himalayas.app/companies/one-world-global-services/jobs/mexico-spanish-interpreter-1652936771?utm_source=api",
+  "jobs": 2,
+  "example": "Cantonese interpreter",
+  "link": "https://himalayas.app/companies/one-world-global-services/jobs/cantonese-interpreter-7881485178?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "PAR Servicios Integrales",
+  "jobs": 1,
+  "example": "Analista de Talento Humano",
+  "link": "https://himalayas.app/companies/par-servicios-integrales/jobs/analista-de-talento-humano?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 4,
-  "example": "Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / pago",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/inicia-manana-mismo-asesor-de-upgrade-desde-casa-remoto-turno-manana-pago?utm_source=api",
+  "jobs": 3,
+  "example": "¡Ingreso Inmediato! Asesores de Ventas Claro – Preventiva Móvil FT / Semi FT - ¡",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/ingreso-inmediato-asesores-de-ventas-claro-preventiva-movil-ft-semi-ft?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "PERSONE",
+  "jobs": 1,
+  "example": "Consultor de Vendas I – vendas Seguro (Remoto) - home office",
+  "link": "https://himalayas.app/companies/persone/jobs/consultor-de-vendas-i-vendas-seguro-remoto-home-office?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -347,13 +474,6 @@
   "jobs": 1,
   "example": "Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop",
   "link": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "PureCars",
-  "jobs": 1,
-  "example": "Account Coordinator, Enterprise",
-  "link": "https://himalayas.app/companies/purecars/jobs/account-coordinator-enterprise?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -379,7 +499,7 @@
  },
  {
   "company": "Rezifi",
-  "jobs": 1,
+  "jobs": 6,
   "example": "Junior React Developer",
   "link": "https://himalayas.app/companies/rezifi/jobs/junior-react-developer?utm_source=api",
   "source": "Himalayas"
@@ -392,6 +512,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Satellite Office",
+  "jobs": 1,
+  "example": "L1 Service Desk Agent",
+  "link": "https://himalayas.app/companies/satellite-office/jobs/l1-service-desk-agent?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "SEIDOR",
   "jobs": 1,
   "example": "Service Support – Junior (Service Desk)",
@@ -399,17 +526,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Seja Globalweb",
-  "jobs": 1,
-  "example": "ANALISTA DE REQUISITOS PL",
-  "link": "https://himalayas.app/companies/seja-globalweb/jobs/analista-de-requisitos-pl?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Siigo",
-  "jobs": 2,
-  "example": "Aprendiz de Comunicaciones / Remoto",
-  "link": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
+  "jobs": 3,
+  "example": "Practicante de Administración y Comunicaciones / Remoto",
+  "link": "https://himalayas.app/companies/siigo/jobs/practicante-de-administracion-y-comunicaciones-remoto?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -427,10 +547,24 @@
   "source": "Himalayas"
  },
  {
+  "company": "Softtek",
+  "jobs": 1,
+  "example": "Desarrollador Java/Quarkus Junior",
+  "link": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Stanford Health Care",
   "jobs": 1,
   "example": "Patient Financial Clearance Representative I",
   "link": "https://himalayas.app/companies/stanford-health-care/jobs/patient-financial-clearance-representative-i-6031577910?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "START Center for Cancer Research",
+  "jobs": 1,
+  "example": "Regulatory Operations Specialist",
+  "link": "https://himalayas.app/companies/start-center-for-cancer-research/jobs/regulatory-operations-specialist-516777652?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -449,9 +583,9 @@
  },
  {
   "company": "teleperformance.com",
-  "jobs": 2,
-  "example": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
-  "link": "https://himalayas.app/companies/teleperformance-com/jobs/tecnico-a-auxiliar-administrativo-sector-salud-trabajo-desde-casa-pms?utm_source=api",
+  "jobs": 3,
+  "example": "Representante de servicio al cliente oferta desde casa en Bogotá BP - Impulsa tu",
+  "link": "https://himalayas.app/companies/teleperformance-com/jobs/representante-de-servicio-al-cliente-oferta-desde-casa-en-bogota-bp-impulsa-tu?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -476,6 +610,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Trimble",
+  "jobs": 1,
+  "example": "Junior Invoice Auditor Freight Audit",
+  "link": "https://himalayas.app/companies/trimble/jobs/junior-invoice-auditor-freight-audit?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Trinzic",
   "jobs": 1,
   "example": "Software Application Developer Intern for GOES-R Series Satellites",
@@ -483,10 +624,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "TRUSTCORP SAC",
+  "company": "TRUSTEQ GmbH",
   "jobs": 1,
-  "example": "Call Center Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para",
-  "link": "https://himalayas.app/companies/trustcorp-sac/jobs/call-center-ventas-turno-tarde-fijo-clientes-interesados-trabajo-remoto-para-7084412580?utm_source=api",
+  "example": "Cybersecurity & AI Intern / Working Student (m/w/d)",
+  "link": "https://himalayas.app/companies/trusteq-gmbh/jobs/cybersecurity-ai-intern-working-student-m-w-d-1364537632?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -509,6 +650,13 @@
   "example": "Associate Systems Admin",
   "link": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
   "source": "Remote OK"
+ },
+ {
+  "company": "Vertis Digital",
+  "jobs": 1,
+  "example": "Intern - Business Analyst",
+  "link": "https://himalayas.app/companies/vertis-digital/jobs/intern-business-analyst?utm_source=api",
+  "source": "Himalayas"
  },
  {
   "company": "Viasano Salud",
@@ -553,8 +701,15 @@
   "source": "Himalayas"
  },
  {
+  "company": "WNS Global Services",
+  "jobs": 1,
+  "example": "Customer Service Representative with German and English",
+  "link": "https://himalayas.app/companies/wns-global-services/jobs/customer-service-representative-with-german-and-english?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "World Wildlife Fund",
-  "jobs": 3,
+  "jobs": 2,
   "example": "Wildlife and Conservation Tourism Intern",
   "link": "https://himalayas.app/companies/wwfus/jobs/wildlife-and-conservation-tourism-intern?utm_source=api",
   "source": "Himalayas"
