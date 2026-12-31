@@ -7,13 +7,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "7COMm",
-  "jobs": 1,
-  "example": "Analista de Qualidade (QA) Júnior",
-  "link": "https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "ActiveProspect",
   "jobs": 1,
   "example": "Business Development Representative",
@@ -64,7 +57,7 @@
  },
  {
   "company": "Atento",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Solo Atención al Cliente/No Ventas/Turno Tarde Noche/Full Remoto/Asesor con o si",
   "link": "https://himalayas.app/companies/atento/jobs/solo-atencion-al-cliente-no-ventas-turno-tarde-noche-full-remoto-asesor-con-o-si?utm_source=api",
   "source": "Himalayas"
@@ -77,17 +70,17 @@
   "source": "Himalayas"
  },
  {
+  "company": "Bemol",
+  "jobs": 1,
+  "example": "BEMOL SERVIÇOS FINANCEIROS - Trainee de Cobrança",
+  "link": "https://himalayas.app/companies/bemol/jobs/bemol-servicos-financeiros-trainee-de-cobranca?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Beneficiar Entidad Cooperativa",
   "jobs": 1,
   "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
   "link": "https://himalayas.app/companies/beneficiar-entidad-cooperativa/jobs/auxiliar-de-monitoreo-de-servicios-y-transacciones?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Bikmo",
-  "jobs": 1,
-  "example": "CX Agent - German and English speaking",
-  "link": "https://himalayas.app/companies/bikmo/jobs/cx-agent-german-and-english-speaking?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -98,10 +91,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Burt Intelligence",
+  "company": "Brown & Brown Insurance",
   "jobs": 1,
-  "example": "Solutions Engineer (Junior) Philippines",
-  "link": "https://himalayas.app/companies/burtcorp/jobs/solutions-engineer-junior-philippines?utm_source=api",
+  "example": "Specific Stop Loss Claim Auditor Intern",
+  "link": "https://himalayas.app/companies/brown-brown-insurance/jobs/specific-stop-loss-claim-auditor-intern-6406434302?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -116,13 +109,6 @@
   "jobs": 1,
   "example": "Sales Coordinator (Weekend Remote) - Perfect for Students & Early-Career Profess",
   "link": "https://himalayas.app/companies/carshine-luxury-detailing-inc/jobs/sales-coordinator-weekend-remote-perfect-for-students-early-career-profess?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "CCS - Consulta, Capacita y Selecciona",
-  "jobs": 1,
-  "example": "Aplicador de estudios estudios San Mateo Tlaltenango",
-  "link": "https://himalayas.app/companies/ccs-consulta-capacita-y-selecciona/jobs/aplicador-de-estudios-estudios-san-mateo-tlaltenango?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -316,13 +302,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Grupo TecnoSpeed 💙",
-  "jobs": 1,
-  "example": "Estágio em Consultoria Técnica",
-  "link": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "HeyEla AI AG",
   "jobs": 1,
   "example": "Founder Associate Intern (AI-First Startup)",
@@ -358,6 +337,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Jobsity",
+  "jobs": 1,
+  "example": "Junior Go-to-Market (GTM) Operations Intern",
+  "link": "https://himalayas.app/companies/jobsity/jobs/junior-go-to-market-gtm-operations-intern?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "Kaplan",
   "jobs": 1,
   "example": "Student Brand Ambassador",
@@ -373,7 +359,7 @@
  },
  {
   "company": "Konecta Brasil",
-  "jobs": 4,
+  "jobs": 3,
   "example": "¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac",
   "link": "https://himalayas.app/companies/konecta-brasil/jobs/hoy-trabaja-desde-casa-atencion-al-cliente-turno-pm-te-damos-la-pc-capac?utm_source=api",
   "source": "Himalayas"
@@ -400,24 +386,17 @@
   "source": "Jobicy"
  },
  {
-  "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
-  "jobs": 1,
-  "example": "Analista de Suporte JR - Atendimento - Exclusiva para pessoas com deficiência",
-  "link": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "MDY",
-  "jobs": 5,
-  "example": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
-  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-2391438040?utm_source=api",
+  "jobs": 6,
+  "example": "Trabajo desde Casa / A.T.C / Sin experiencia Previa - Turno mañana",
+  "link": "https://himalayas.app/companies/mdy/jobs/trabajo-desde-casa-a-t-c-sin-experiencia-previa-turno-manana?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "Nachhilfeunterricht",
   "jobs": 4,
   "example": "Quereinsteiger für Online-Unterricht (m/w/d)",
-  "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/quereinsteiger-fur-online-unterricht-m-w-d-9951382688?utm_source=api",
+  "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/quereinsteiger-fur-online-unterricht-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -425,13 +404,6 @@
   "jobs": 1,
   "example": "Adjuncts - Cultural Anthropology",
   "link": "https://himalayas.app/companies/northampton-community-college/jobs/adjuncts-cultural-anthropology?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "NTT DATA",
-  "jobs": 1,
-  "example": "Desarrollador Cobol - Mainframe",
-  "link": "https://himalayas.app/companies/nttdata/jobs/desarrollador-cobol-mainframe?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -464,9 +436,9 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 2,
-  "example": "Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / pago",
-  "link": "https://himalayas.app/companies/partner-service-sac/jobs/inicia-manana-mismo-asesor-de-upgrade-desde-casa-remoto-turno-manana-pago?utm_source=api",
+  "jobs": 3,
+  "example": "Trabajo Remoto/ Desde casa/ Asesores para Upgrade/ 6 Horas/ 8 Horas/ Ingreso fác",
+  "link": "https://himalayas.app/companies/partner-service-sac/jobs/trabajo-remoto-desde-casa-asesores-para-upgrade-6-horas-8-horas-ingreso-fac-921424881?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -533,6 +505,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "Satellite Office",
+  "jobs": 1,
+  "example": "L1 Service Desk Agent",
+  "link": "https://himalayas.app/companies/satellite-office/jobs/l1-service-desk-agent?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "SEIDOR",
   "jobs": 1,
   "example": "Service Support – Junior (Service Desk)",
@@ -572,6 +551,13 @@
   "jobs": 1,
   "example": "Data Analyst Junior 2013",
   "link": "https://himalayas.app/companies/softgic/jobs/data-analyst-junior-2013?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Stefanini",
+  "jobs": 1,
+  "example": "ANALISTA REDES JR",
+  "link": "https://himalayas.app/companies/stefanini/jobs/analista-redes-jr?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -628,6 +614,13 @@
   "jobs": 1,
   "example": "Call Center Ventas Internet turno Mañana/ Descansa Domingos/ Remoto - Planilla c",
   "link": "https://himalayas.app/companies/trustcorp-sac/jobs/call-center-ventas-internet-turno-manana-descansa-domingos-remoto-planilla-c-2759482308?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "TRUSTEQ GmbH",
+  "jobs": 1,
+  "example": "Cybersecurity & AI Intern / Working Student (m/w/d)",
+  "link": "https://himalayas.app/companies/trusteq-gmbh/jobs/cybersecurity-ai-intern-working-student-m-w-d-1364537632?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -691,13 +684,6 @@
   "jobs": 1,
   "example": "Talent Operations Associate (Intern)",
   "link": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "wex",
-  "jobs": 1,
-  "example": "Customer Service Specialist - NAM, multiple shifts available!",
-  "link": "https://himalayas.app/companies/wex/jobs/customer-service-specialist-nam-multiple-shifts-available?utm_source=api",
   "source": "Himalayas"
  },
  {
