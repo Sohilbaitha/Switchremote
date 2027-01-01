@@ -485,6 +485,16 @@ def save_page(name, html):
     CHANGED.add(name)
 
 
+def set_year():
+    """Keep the year in every footer current. Not a content change, so sitemap dates stay as they are."""
+    year = f"&copy; {datetime.now(timezone(timedelta(hours=5, minutes=30))).year} Switchremote"
+    for path in ROOT.glob("*.html"):
+        html = path.read_text(encoding="utf-8")
+        new = re.sub(r"&copy; \d{4} Switchremote", year, html)
+        if new != html:
+            path.write_text(new, encoding="utf-8")
+
+
 def swap(html, pattern, new):
     """Replace exactly one match, or stop: a silent miss would publish a wrong page."""
     out, n = re.subn(pattern, lambda m: new, html, count=1, flags=re.S)
@@ -641,6 +651,7 @@ def update_counts():
 
 
 def main():
+    set_year()
     update_counts()
     template = (ROOT / "index.html").read_text(encoding="utf-8")
     jobs = json.loads((ROOT / "data" / "jobs.json").read_text()).get("jobs", [])
