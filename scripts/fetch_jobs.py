@@ -242,7 +242,16 @@ HARD_EXP = re.compile(
     r"(?<!no )(?<!without )(?<!any )\b(previous|prior|proven|demonstrated)\s+(work(ing)?\s+)?experience\b"
     r"(?![^.;\n]{0,70}\b(a plus|preferred|nice to have|not required|not necessary|desirable|"
     r"advantage|bonus|helpful|welcome|optional)\b)|"
-    r"\bexperience\s+(is\s+)?(required|a must|mandatory|essential)\b", re.I)
+    r"\bexperience\s+(is\s+)?(required|a must|mandatory|essential)\b|"
+    r"\b(?:and|with|have|has|having) experience in working (?:on|with)\b"
+    r"(?![^.;\n]{0,70}\b(?:a plus|preferred|nice to have|not required|added advantage|bonus)\b)", re.I)
+# Years of experience asked in other languages (Spanish, Portuguese, French, German, Dutch, Italian,
+# Polish, Indonesian, Vietnamese). The English checks cannot read these.
+OTHER_YEARS = re.compile(
+    r"(\d{1,2})\s*(?:\+|(?:-|\u2013|a|\u00e0|bis|tot|do|sampai|\u0111\u1ebfn)\s*\d{1,2})?\s*\+?\s*"
+    r"(?:a\u00f1os?|anos?|ans?|jahren?|jaar|anni|anno|lat|lata|rok|tahun|n\u0103m)\b", re.I)
+OTHER_EXP = re.compile(r"experiencia|experi\u00eancia|exp\u00e9rience|erfahrung|ervaring|esperienza|do\u015bwiadcz|"
+                       r"pengalaman|kinh nghi\u1ec7m", re.I)
 # On-the-job experience asked for in other words: never a fresher job, even if the listing says "early career"
 JOB_EXP = re.compile(r"\bexperience\s+(?:\w+\s+){0,2}in an?\s+(?:company|professional|commercial|corporate|production)\s+"
                      r"(?:setting|environment)\b(?![^.;\n]{0,40}\b(?:a plus|preferred|nice to have|not required)\b)", re.I)
@@ -269,6 +278,23 @@ def exp_years(text):
     return min(found) if found else None
 
 
+def other_language_years(text):
+    """Fewest years of experience asked for in a listing that is not in English, or None."""
+    found = []
+    for m in OTHER_YEARS.finditer(text or ""):
+        near = re.split(r"[.;\n]", text[max(0, m.start() - 50):m.start()])[-1] + " " + \
+            re.split(r"[.;\n]", text[m.end():m.end() + 50])[0]
+        if int(m.group(1)) <= 10 and OTHER_EXP.search(near):
+            found.append(int(m.group(1)))
+    return min(found) if found else None
+
+
+def unreadable(text):
+    """Mostly in a script the checks cannot read (Japanese, Arabic...), so its demands cannot be judged."""
+    letters = [c for c in text or "" if c.isalpha()]
+    return sum(ord(c) >= 0x250 and not 0x1E00 <= ord(c) < 0x1F00 for c in letters) * 5 > len(letters)
+
+
 def fresher_ok(title, text, level=""):
     """True only when a fresher can really apply. Reads the title and the whole listing.
     - 3 or more years asked: never.
@@ -279,7 +305,7 @@ def fresher_ok(title, text, level=""):
     title, text = title or "", text or ""
     explicit = bool(EXPLICIT.search(title + " " + text))
     title_fresh = has(title.lower(), FRESHER)
-    if JOB_EXP.search(text):
+    if JOB_EXP.search(text) or unreadable(text) or (other_language_years(text) or 0) >= 2:
         return False
     years = exp_years(text)
     if years is not None and years >= 3:
