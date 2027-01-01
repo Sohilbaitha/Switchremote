@@ -21,13 +21,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "American Income Life Insurance Company",
-  "jobs": 2,
-  "example": "Benefits Enrollment Agent - WFH - No Experience Required",
-  "link": "https://himalayas.app/companies/american-income-life-insurance-company/jobs/benefits-enrollment-agent-wfh-no-experience-required?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Appetizer Labs",
   "jobs": 1,
   "example": "Werkstudent B2B Sales & Neukundengewinnung (m/w/d)",
@@ -57,9 +50,16 @@
  },
  {
   "company": "Atento",
+  "jobs": 2,
+  "example": "Trabajo remoto para lima o provincia/con o sin experiencia/comisiones ilimitadas",
+  "link": "https://himalayas.app/companies/atento/jobs/trabajo-remoto-para-lima-o-provincia-con-o-sin-experiencia-comisiones-ilimitadas-9778627509?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Aurora Healthcare",
   "jobs": 1,
-  "example": "Solo Atención al Cliente/No Ventas/Turno Tarde Noche/Full Remoto/Asesor con o si",
-  "link": "https://himalayas.app/companies/atento/jobs/solo-atencion-al-cliente-no-ventas-turno-tarde-noche-full-remoto-asesor-con-o-si?utm_source=api",
+  "example": "HIM Operations Specialist I",
+  "link": "https://himalayas.app/companies/aurora-healthcare/jobs/him-operations-specialist-i?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -81,13 +81,6 @@
   "jobs": 1,
   "example": "Auxiliar de Monitoreo de Servicios y Transacciones",
   "link": "https://himalayas.app/companies/beneficiar-entidad-cooperativa/jobs/auxiliar-de-monitoreo-de-servicios-y-transacciones?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Blackbaud",
-  "jobs": 1,
-  "example": "Business Development Representative",
-  "link": "https://himalayas.app/companies/blackbaud/jobs/business-development-representative?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -175,13 +168,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Deal Group",
-  "jobs": 1,
-  "example": "Assistente de Monitoração - Noturno",
-  "link": "https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Deccan AI",
   "jobs": 3,
   "example": "Native Korean Speakers - Remote Freelance Project",
@@ -203,10 +189,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Dougs",
+  "company": "Dreaming On A Star",
   "jobs": 1,
-  "example": "Fiscaliste junior H/F",
-  "link": "https://himalayas.app/companies/dougs/jobs/fiscaliste-junior-h-f?utm_source=api",
+  "example": "Dream Intern",
+  "link": "https://himalayas.app/companies/dreaming-on-a-star/jobs/dream-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -214,6 +200,13 @@
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/elsevier/jobs/sales-development-representative?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "EMTELCO S.A.",
+  "jobs": 1,
+  "example": "Asesor Comercial // Medellín",
+  "link": "https://himalayas.app/companies/emtelco-s-a/jobs/asesor-comercial-medellin?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -237,13 +230,6 @@
   "link": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/recent-grads-entry-level-sales-representative?utm_source=api",
   "source": "Himalayas",
   "note": "name looks like a staffing or outsourcing agency"
- },
- {
-  "company": "Foundever",
-  "jobs": 1,
-  "example": "Customer Service Advisor - French (Any Location, Any Location, MA)",
-  "link": "https://himalayas.app/companies/foundever/jobs/customer-service-advisor-french-any-location-any-location-ma?utm_source=api",
-  "source": "Himalayas"
  },
  {
   "company": "FOURESS SYNERGY",
@@ -302,6 +288,13 @@
   "source": "Himalayas"
  },
  {
+  "company": "GXO Logistics",
+  "jobs": 1,
+  "example": "Customer Service Rep",
+  "link": "https://himalayas.app/companies/gxo-logistics/jobs/customer-service-rep-remote-on-ca-99999?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "HeyEla AI AG",
   "jobs": 1,
   "example": "Founder Associate Intern (AI-First Startup)",
@@ -330,24 +323,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "Jerry",
+  "company": "Intuitive",
   "jobs": 1,
-  "example": "Legal Operations Associate, Compliance & Automation",
-  "link": "https://himalayas.app/companies/jerry/jobs/legal-operations-associate-compliance-automation-6503682834?utm_source=api",
+  "example": "Strategic Funding & Patient Access Intern",
+  "link": "https://himalayas.app/companies/intuitive/jobs/strategic-funding-patient-access-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
   "company": "Jobsity",
-  "jobs": 1,
-  "example": "Junior Go-to-Market (GTM) Operations Intern",
-  "link": "https://himalayas.app/companies/jobsity/jobs/junior-go-to-market-gtm-operations-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Kaplan",
-  "jobs": 1,
-  "example": "Student Brand Ambassador",
-  "link": "https://himalayas.app/companies/kaplan/jobs/student-brand-ambassador?utm_source=api",
+  "jobs": 2,
+  "example": "Go-to-Market (GTM) Operations Intern",
+  "link": "https://himalayas.app/companies/jobsity/jobs/go-to-market-gtm-operations-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -360,8 +346,8 @@
  {
   "company": "Konecta Brasil",
   "jobs": 3,
-  "example": "¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac",
-  "link": "https://himalayas.app/companies/konecta-brasil/jobs/hoy-trabaja-desde-casa-atencion-al-cliente-turno-pm-te-damos-la-pc-capac?utm_source=api",
+  "example": "Piura/ Trabaja Remoto!!/ Full time 10am a 7pm/Asesor al comercial/Planilla Compl",
+  "link": "https://himalayas.app/companies/konecta-brasil/jobs/piura-trabaja-remoto-full-time-10am-a-7pm-asesor-al-comercial-planilla-compl-7405520231?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -387,9 +373,16 @@
  },
  {
   "company": "MDY",
-  "jobs": 6,
-  "example": "Trabajo desde Casa / A.T.C / Sin experiencia Previa - Turno mañana",
-  "link": "https://himalayas.app/companies/mdy/jobs/trabajo-desde-casa-a-t-c-sin-experiencia-previa-turno-manana?utm_source=api",
+  "jobs": 8,
+  "example": "R.E.M.O.T.O /Asesor de Cross Selling y A.T.C /Full Time/Comisiones ilimitadas -",
+  "link": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-asesor-de-cross-selling-y-a-t-c-full-time-comisiones-ilimitadas?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Mitratech",
+  "jobs": 1,
+  "example": "Sales Development Representative, Legal Solutions",
+  "link": "https://himalayas.app/companies/mitratech/jobs/sales-development-representative-legal-solutions?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -400,10 +393,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "Northampton Community College",
+  "company": "NTT DATA",
   "jobs": 1,
-  "example": "Adjuncts - Cultural Anthropology",
-  "link": "https://himalayas.app/companies/northampton-community-college/jobs/adjuncts-cultural-anthropology?utm_source=api",
+  "example": "Desarrollador Cobol - Mainframe",
+  "link": "https://himalayas.app/companies/nttdata/jobs/desarrollador-cobol-mainframe?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -436,9 +429,16 @@
  },
  {
   "company": "Partner Service SAC",
-  "jobs": 3,
+  "jobs": 1,
   "example": "Trabajo Remoto/ Desde casa/ Asesores para Upgrade/ 6 Horas/ 8 Horas/ Ingreso fác",
   "link": "https://himalayas.app/companies/partner-service-sac/jobs/trabajo-remoto-desde-casa-asesores-para-upgrade-6-horas-8-horas-ingreso-fac-921424881?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Penn Mutual",
+  "jobs": 1,
+  "example": "Law Intern - Summer 2027",
+  "link": "https://himalayas.app/companies/penn-mutual/jobs/law-intern-summer-2027?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -460,13 +460,6 @@
   "jobs": 1,
   "example": "Teleoperador/a comercial B2B",
   "link": "https://himalayas.app/companies/plasp-events/jobs/teleoperador-a-comercial-b2b?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Principia",
-  "jobs": 1,
-  "example": "Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop",
-  "link": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -526,13 +519,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Siigo",
-  "jobs": 1,
-  "example": "Aprendiz de Comunicaciones / Remoto",
-  "link": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "smava",
   "jobs": 1,
   "example": "Quereinsteiger im Vertrieb Homeoffice (w/m/d)",
@@ -576,9 +562,9 @@
  },
  {
   "company": "teleperformance.com",
-  "jobs": 3,
-  "example": "Representante de servicio al cliente oferta desde casa en Bogotá BP - Impulsa tu",
-  "link": "https://himalayas.app/companies/teleperformance-com/jobs/representante-de-servicio-al-cliente-oferta-desde-casa-en-bogota-bp-impulsa-tu?utm_source=api",
+  "jobs": 1,
+  "example": "Técnico (a) Auxiliar administrativo / Sector salud / Trabajo desde casa PMS",
+  "link": "https://himalayas.app/companies/teleperformance-com/jobs/tecnico-a-auxiliar-administrativo-sector-salud-trabajo-desde-casa-pms?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -604,9 +590,9 @@
  },
  {
   "company": "Trimble",
-  "jobs": 1,
-  "example": "Junior Invoice Auditor Freight Audit",
-  "link": "https://himalayas.app/companies/trimble/jobs/junior-invoice-auditor-freight-audit?utm_source=api",
+  "jobs": 2,
+  "example": "Junior Rate Maintenance Specialist Freight Audit",
+  "link": "https://himalayas.app/companies/trimble/jobs/junior-rate-maintenance-specialist-freight-audit?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -617,10 +603,10 @@
   "source": "Himalayas"
  },
  {
-  "company": "TRUSTEQ GmbH",
+  "company": "Tunymedia GmbH",
   "jobs": 1,
-  "example": "Cybersecurity & AI Intern / Working Student (m/w/d)",
-  "link": "https://himalayas.app/companies/trusteq-gmbh/jobs/cybersecurity-ai-intern-working-student-m-w-d-1364537632?utm_source=api",
+  "example": "Deine Karriere am Telefon: AnfragenmanagerIn werden!",
+  "link": "https://himalayas.app/companies/tunymedia-gmbh/jobs/deine-karriere-am-telefon-anfragenmanagerin-werden?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -673,13 +659,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "VivSoft Technologies",
-  "jobs": 1,
-  "example": "Junior Salesforce Developer",
-  "link": "https://himalayas.app/companies/vivsoft-technologies/jobs/junior-salesforce-developer?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Weekday",
   "jobs": 1,
   "example": "Talent Operations Associate (Intern)",
@@ -709,7 +688,7 @@
  },
  {
   "company": "World Wildlife Fund",
-  "jobs": 2,
+  "jobs": 1,
   "example": "Wildlife and Conservation Tourism Intern",
   "link": "https://himalayas.app/companies/wwfus/jobs/wildlife-and-conservation-tourism-intern?utm_source=api",
   "source": "Himalayas"
