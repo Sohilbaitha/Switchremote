@@ -1,5 +1,12 @@
 [
  {
+  "company": "1KOMMA5˚",
+  "jobs": 1,
+  "example": "Mitarbeiter in der Netzanmeldung (m/w/d) - 1KOMMA5° Handwerk - Remote",
+  "link": "https://himalayas.app/companies/1komma5/jobs/mitarbeiter-in-der-netzanmeldung-m-w-d-1komma5-handwerk-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "All Set",
   "jobs": 1,
   "example": "Pessoa Analista de Dados Júnior",
@@ -8,9 +15,16 @@
  },
  {
   "company": "American Income Life Insurance Company",
-  "jobs": 5,
-  "example": "Customer Service Rep - Work From Hom",
-  "link": "https://himalayas.app/companies/american-income-life-insurance-company/jobs/customer-service-rep-work-from-hom?utm_source=api",
+  "jobs": 7,
+  "example": "Sales Representative Agent - Remote",
+  "link": "https://himalayas.app/companies/american-income-life-insurance-company/jobs/sales-representative-agent-remote?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Analogue Insight",
+  "jobs": 1,
+  "example": "Digital Design Engineer (Graduate)",
+  "link": "https://himalayas.app/companies/analogue-insight/jobs/digital-design-engineer-graduate?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -50,9 +64,9 @@
  },
  {
   "company": "Avary.ai",
-  "jobs": 3,
-  "example": "Full-Stack Software Engineer Intern",
-  "link": "https://himalayas.app/companies/avary-ai/jobs/full-stack-software-engineer-intern?utm_source=api",
+  "jobs": 4,
+  "example": "Data Analyst Intern",
+  "link": "https://himalayas.app/companies/avary-ai/jobs/data-analyst-intern?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -60,13 +74,6 @@
   "jobs": 1,
   "example": "BEMOL SERVIÇOS FINANCEIROS - Trainee de Cobrança",
   "link": "https://himalayas.app/companies/bemol/jobs/bemol-servicos-financeiros-trainee-de-cobranca?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Boulevard",
-  "jobs": 1,
-  "example": "Sales Development Representative",
-  "link": "https://himalayas.app/companies/boulevard/jobs/sales-development-representative-1025740412?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -109,13 +116,6 @@
   "jobs": 1,
   "example": "Business Development Representative",
   "link": "https://himalayas.app/companies/cin7/jobs/business-development-representative?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "Classavo",
-  "jobs": 1,
-  "example": "Classavo Student Ambassador '27",
-  "link": "https://himalayas.app/companies/classavo/jobs/classavo-student-ambassador-27?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -168,13 +168,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "Digital Career Institute",
-  "jobs": 2,
-  "example": "Sales Development Representative (SDR) - Türkisch / Arabisch / Russisch / Farsi",
-  "link": "https://himalayas.app/companies/digital-career-institute/jobs/sales-development-representative-sdr-turkisch-arabisch-russisch-farsi?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Direcional Engenharia (Trainee Direcional 2026)",
   "jobs": 1,
   "example": "DESENVOLVEDOR JR",
@@ -203,11 +196,26 @@
   "source": "Himalayas"
  },
  {
+  "company": "EVANG S.A.C.",
+  "jobs": 1,
+  "example": "Practicante Programa Trainee BDR - Área Comercial B2B",
+  "link": "https://himalayas.app/companies/evang-s-a-c/jobs/practicante-programa-trainee-bdr-area-comercial-b2b?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
   "company": "FFG FINANZCHECK Finanzportale GmbH",
   "jobs": 2,
   "example": "Call Center Agent - Kreditabsicherung im Homeoffice (w/m/d)",
   "link": "https://himalayas.app/companies/ffg-finanzcheck-finanzportale-gmbh/jobs/call-center-agent-kreditabsicherung-im-homeoffice-w-m-d-8914305094?utm_source=api",
   "source": "Himalayas"
+ },
+ {
+  "company": "Fisher Agencies American Income",
+  "jobs": 1,
+  "example": "Remote Leadership Development & Client Support Associate",
+  "link": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/remote-leadership-development-client-support-associate?utm_source=api",
+  "source": "Himalayas",
+  "note": "name looks like a staffing or outsourcing agency"
  },
  {
   "company": "FOURESS SYNERGY",
@@ -351,9 +359,9 @@
  },
  {
   "company": "MDY",
-  "jobs": 6,
-  "example": "Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa",
-  "link": "https://himalayas.app/companies/mdy/jobs/call-center-home-office-con-o-sin-experiencia-solo-atc-claro-full-time-pa?utm_source=api",
+  "jobs": 5,
+  "example": "Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato",
+  "link": "https://himalayas.app/companies/mdy/jobs/oportunidad-laboral-remota-atencion-al-cliente-full-time-ingreso-inmediato?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -361,6 +369,13 @@
   "jobs": 4,
   "example": "Nebenjob als Sprachlehrer von zu Hause (m/w/d)",
   "link": "https://himalayas.app/companies/nachhilfeunterricht/jobs/nebenjob-als-sprachlehrer-von-zu-hause-m-w-d?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "NTT DATA",
+  "jobs": 1,
+  "example": "Bootcamp QA LAB (Sólo provincias) - Remoto",
+  "link": "https://himalayas.app/companies/nttdata/jobs/bootcamp-qa-lab-solo-provincias-remoto?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -399,10 +414,17 @@
   "source": "Himalayas"
  },
  {
-  "company": "plasp events",
+  "company": "PMPG",
   "jobs": 1,
-  "example": "Teleoperador/a comercial B2B",
-  "link": "https://himalayas.app/companies/plasp-events/jobs/teleoperador-a-comercial-b2b?utm_source=api",
+  "example": "Finanzbuchhalter (m/w/d) in Euskirchen - 100% remote möglich",
+  "link": "https://himalayas.app/companies/pmpg/jobs/finanzbuchhalter-m-w-d-in-euskirchen-100-remote-moglich?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "Purdue University",
+  "jobs": 1,
+  "example": "Purdue Global Adjunct Faculty, Graduate Addictions REMOTE (Remote/Virtual, IN, U",
+  "link": "https://himalayas.app/companies/purdue-university/jobs/purdue-global-adjunct-faculty-graduate-addictions-remote-remote-virtual-in-u?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -417,13 +439,6 @@
   "jobs": 1,
   "example": "Sales Development Representative",
   "link": "https://himalayas.app/companies/relx/jobs/sales-development-representative?utm_source=api",
-  "source": "Himalayas"
- },
- {
-  "company": "resonads GmbH",
-  "jobs": 1,
-  "example": "Direct Response Copywriter - Vollzeit (m/w/d)",
-  "link": "https://himalayas.app/companies/resonads-gmbh/jobs/direct-response-copywriter-vollzeit-m-w-d?utm_source=api",
   "source": "Himalayas"
  },
  {
@@ -484,13 +499,6 @@
   "source": "Himalayas"
  },
  {
-  "company": "SPIRIT/21",
-  "jobs": 1,
-  "example": "SAP Public Cloud Consultant (w/m/d) - intern",
-  "link": "https://himalayas.app/companies/spirit-21/jobs/sap-public-cloud-consultant-w-m-d-intern?utm_source=api",
-  "source": "Himalayas"
- },
- {
   "company": "Stefanini",
   "jobs": 1,
   "example": "ANALISTA REDES JR",
@@ -530,6 +538,13 @@
   "jobs": 1,
   "example": "Junior Rate Maintenance Specialist Freight Audit",
   "link": "https://himalayas.app/companies/trimble/jobs/junior-rate-maintenance-specialist-freight-audit?utm_source=api",
+  "source": "Himalayas"
+ },
+ {
+  "company": "TSMG",
+  "jobs": 1,
+  "example": "Team Coordinator",
+  "link": "https://himalayas.app/companies/tsmg/jobs/team-coordinator-4046034719?utm_source=api",
   "source": "Himalayas"
  },
  {
